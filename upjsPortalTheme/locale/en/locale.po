@@ -1,0 +1,254 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: upjsPortalTheme 1.0.0\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.themes.upjsPortal.name"
+msgstr "UPJŠ Portal of Scientific Journals"
+
+msgid "plugins.themes.upjsPortal.description"
+msgstr "Look of the portal (site) home page listing all UPJŠ scientific journals. Child of the OJS Default theme."
+
+msgid "plugins.themes.upjsPortal.option.accent.label"
+msgstr "Portal accent colour"
+
+msgid "plugins.themes.upjsPortal.option.accent.description"
+msgstr "Dark blue of the banner, buttons and footer. Also used as the stripe colour of journals without an assigned faculty."
+
+msgid "plugins.themes.upjsPortal.option.gold.label"
+msgstr "Gold colour"
+
+msgid "plugins.themes.upjsPortal.option.gold.description"
+msgstr "Top bar, banner motto, Search button and gold accents."
+
+msgid "plugins.themes.upjsPortal.option.topbar.label"
+msgstr "Text of the gold top bar"
+
+msgid "plugins.themes.upjsPortal.option.topbar.description"
+msgstr "Empty = “University Library – ŠafárikPress Publishing”."
+
+msgid "plugins.themes.upjsPortal.option.portalName.label"
+msgstr "Name next to the logo"
+
+msgid "plugins.themes.upjsPortal.option.portalName.description"
+msgstr "Empty = “Portal of Scientific Journals”. Upload the logo in Site Settings › Appearance › Logo."
+
+msgid "plugins.themes.upjsPortal.option.eyebrow.label"
+msgstr "Banner – small heading above the title"
+
+msgid "plugins.themes.upjsPortal.option.eyebrow.description"
+msgstr "Empty = “Scholarly publishing at UPJŠ”."
+
+msgid "plugins.themes.upjsPortal.option.heroTitle.label"
+msgstr "Banner – main heading"
+
+msgid "plugins.themes.upjsPortal.option.heroTitle.description"
+msgstr "Empty = “UPJŠ Scientific Journals”."
+
+msgid "plugins.themes.upjsPortal.option.heroSubtitle.label"
+msgstr "Banner – subtitle"
+
+msgid "plugins.themes.upjsPortal.option.heroSubtitle.description"
+msgstr "Empty = “Official portal of the scientific journals of Pavol Jozef Šafárik University in Košice”."
+
+msgid "plugins.themes.upjsPortal.option.heroTagline.label"
+msgstr "Banner – gold italic line"
+
+msgid "plugins.themes.upjsPortal.option.heroTagline.description"
+msgstr "Short slogan in the other language. Empty = “Veda z Košíc, otvorená pre všetkých”."
+
+msgid "plugins.themes.upjsPortal.option.motto.label"
+msgstr "Banner – motto on the right"
+
+msgid "plugins.themes.upjsPortal.option.motto.description"
+msgstr "Separate the words with a vertical bar, e.g. Science | Knowledge | Open Access."
+
+msgid "plugins.themes.upjsPortal.option.banner.label"
+msgstr "Banner background"
+
+msgid "plugins.themes.upjsPortal.option.banner.description"
+msgstr "The photo is always covered by a blue gradient in the accent colour."
+
+msgid "plugins.themes.upjsPortal.option.banner.photo"
+msgstr "Photo of the UPJŠ rectorate (included in the theme)"
+
+msgid "plugins.themes.upjsPortal.option.banner.homepage"
+msgstr "Homepage image from Site Settings › Appearance"
+
+msgid "plugins.themes.upjsPortal.option.banner.plain"
+msgstr "No photo – accent colour only"
+
+msgid "plugins.themes.upjsPortal.option.features.label"
+msgstr "Feature strip under the banner"
+
+msgid "plugins.themes.upjsPortal.option.features.description"
+msgstr "Up to 4 lines: Title | text. Empty = the four default items."
+
+msgid "plugins.themes.upjsPortal.option.faculties.label"
+msgstr "Faculties and their colours"
+
+msgid "plugins.themes.upjsPortal.option.faculties.description"
+msgstr "One line per faculty: code | name SK | name EN | #colour. The colour is shown as a stripe next to all journals of the faculty."
+
+msgid "plugins.themes.upjsPortal.option.fields.label"
+msgstr "Fields"
+
+msgid "plugins.themes.upjsPortal.option.fields.description"
+msgstr "One line per field: code | name SK | name EN. Fields without journals are hidden."
+
+msgid "plugins.themes.upjsPortal.option.journals.label"
+msgstr "Journal assignment"
+
+msgid "plugins.themes.upjsPortal.option.journals.description"
+msgstr "One line per journal: journal path in the URL | faculty code | field codes separated by commas, e.g. gcass | PF | geo. Journals without a faculty get the portal accent colour."
+
+msgid "plugins.themes.upjsPortal.option.boxAuthors.label"
+msgstr "Sidebar – “Publish with us” box"
+
+msgid "plugins.themes.upjsPortal.option.boxAuthors.description"
+msgstr "A bold first line becomes the box heading. Empty = default text."
+
+msgid "plugins.themes.upjsPortal.option.boxOpen.label"
+msgstr "Sidebar – “Open science” box"
+
+msgid "plugins.themes.upjsPortal.option.boxOpen.description"
+msgstr "A bold first line becomes the box heading. Empty = default text."
+
+msgid "plugins.themes.upjsPortal.default.topbar"
+msgstr "University Library – ŠafárikPress Publishing"
+
+msgid "plugins.themes.upjsPortal.default.portalName"
+msgstr "Portal of Scientific Journals"
+
+msgid "plugins.themes.upjsPortal.default.eyebrow"
+msgstr "Scholarly publishing at UPJŠ"
+
+msgid "plugins.themes.upjsPortal.default.heroTitle"
+msgstr "UPJŠ Scientific Journals"
+
+msgid "plugins.themes.upjsPortal.default.heroSubtitle"
+msgstr "Official portal of the scientific journals of Pavol Jozef Šafárik University in Košice"
+
+msgid "plugins.themes.upjsPortal.default.heroTagline"
+msgstr "Veda z Košíc, otvorená pre všetkých"
+
+msgid "plugins.themes.upjsPortal.default.motto"
+msgstr "Science | Knowledge | Open Access"
+
+msgid "plugins.themes.upjsPortal.default.features"
+msgstr ""
+"Science and research | journals of the faculties\n"
+"Current issues | in open access\n"
+"International authors | and reviewers\n"
+"Open access | to scientific knowledge"
+
+msgid "plugins.themes.upjsPortal.default.boxAuthors"
+msgstr "<p><strong>Publish with us</strong></p><p>Choose a journal by field, read its author guidelines and submit your manuscript through OJS.</p><p><a href=\"#up-journals\">Choose a journal →</a></p>"
+
+msgid "plugins.themes.upjsPortal.default.boxOpen"
+msgstr "<p><strong>Open science at UPJŠ</strong></p><p>The university supports open-access scientific journals published by ŠafárikPress.</p><p><a href=\"https://www.upjs.sk/en/\">www.upjs.sk →</a></p>"
+
+msgid "plugins.themes.upjsPortal.default.footer"
+msgstr "<div class=\"up-footer__col\"><h2>UPJŠ Portal of Scientific Journals</h2><p>Published by ŠafárikPress, the publishing house of Pavol Jozef Šafárik University in Košice.</p></div><div class=\"up-footer__col\"><h2>For authors</h2><p>Author guidelines are available on each journal’s website under “Guidelines”.</p></div><div class=\"up-footer__col\"><h2>University</h2><p><a href=\"https://www.upjs.sk/en/\">www.upjs.sk</a><br>UPJŠ University Library – ŠafárikPress</p></div>"
+
+msgid "plugins.themes.upjsPortal.issue.volume"
+msgstr "Vol. {$volume}"
+
+msgid "plugins.themes.upjsPortal.issue.number"
+msgstr "No. {$number}"
+
+msgid "plugins.themes.upjsPortal.fields.other"
+msgstr "Other"
+
+msgid "plugins.themes.upjsPortal.languages"
+msgstr "Language"
+
+msgid "plugins.themes.upjsPortal.menu"
+msgstr "Menu"
+
+msgid "plugins.themes.upjsPortal.search.label"
+msgstr "Search articles in all journals"
+
+msgid "plugins.themes.upjsPortal.search.placeholder"
+msgstr "Search articles in all journals – title, author, keyword"
+
+msgid "plugins.themes.upjsPortal.search.button"
+msgstr "Search"
+
+msgid "plugins.themes.upjsPortal.features.label"
+msgstr "What the portal offers"
+
+msgid "plugins.themes.upjsPortal.latest.title"
+msgstr "Latest issues"
+
+msgid "plugins.themes.upjsPortal.view.title"
+msgstr "View"
+
+msgid "plugins.themes.upjsPortal.view.az"
+msgstr "A–Z"
+
+msgid "plugins.themes.upjsPortal.view.fields"
+msgstr "By field"
+
+msgid "plugins.themes.upjsPortal.fields.title"
+msgstr "Fields"
+
+msgid "plugins.themes.upjsPortal.journals.all"
+msgstr "All journals"
+
+msgid "plugins.themes.upjsPortal.journals.title"
+msgstr "Journals"
+
+msgid "plugins.themes.upjsPortal.journals.sortedAz"
+msgstr "sorted A to Z"
+
+msgid "plugins.themes.upjsPortal.journals.sortedFields"
+msgstr "grouped by field"
+
+msgid "plugins.themes.upjsPortal.journals.filtered"
+msgstr "Field: {$name}"
+
+msgid "plugins.themes.upjsPortal.journals.showAll"
+msgstr "Show all journals"
+
+msgid "plugins.themes.upjsPortal.journals.none"
+msgstr "No journals have been published on the portal yet."
+
+msgid "plugins.themes.upjsPortal.letters.label"
+msgstr "Jump to letter"
+
+msgid "plugins.themes.upjsPortal.letters.all"
+msgstr "All"
+
+msgid "plugins.themes.upjsPortal.journal.current"
+msgstr "Current issue"
+
+msgid "plugins.themes.upjsPortal.journal.visit"
+msgstr "Journal website"
+
+msgid "plugins.themes.upjsPortal.journal.archive"
+msgstr "Archive"
+
+msgid "plugins.themes.upjsPortal.journal.guidelines"
+msgstr "Guidelines"
+
+msgid "plugins.themes.upjsPortal.journal.issn"
+msgstr "ISSN {$issn}"
+
+msgid "plugins.themes.upjsPortal.journal.eissn"
+msgstr "eISSN {$issn}"
+
+msgid "plugins.themes.upjsPortal.journal.noIssue"
+msgstr "no issue yet"
+
+msgid "plugins.themes.upjsPortal.journal.currentOf"
+msgstr "Current issue of {$name}"
+
+msgid "plugins.themes.upjsPortal.footer.copyright"
+msgstr "© {$year} Pavol Jozef Šafárik University in Košice"
+
+msgid "plugins.themes.upjsPortal.footer.platform"
+msgstr "Open Journal Systems platform"

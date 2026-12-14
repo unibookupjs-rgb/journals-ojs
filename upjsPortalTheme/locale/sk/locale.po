@@ -1,0 +1,254 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: upjsPortalTheme 1.0.0\n"
+"Language: sk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.themes.upjsPortal.name"
+msgstr "Portál vedeckých časopisov UPJŠ"
+
+msgid "plugins.themes.upjsPortal.description"
+msgstr "Vzhľad hlavnej stránky portálu (rozcestníka) vedeckých časopisov UPJŠ. Odvodená od predvolenej témy OJS."
+
+msgid "plugins.themes.upjsPortal.option.accent.label"
+msgstr "Akcentová farba portálu"
+
+msgid "plugins.themes.upjsPortal.option.accent.description"
+msgstr "Tmavomodrá farba banera, tlačidiel a päty. Použije sa aj ako farba pásika pri časopisoch, ktoré nemajú priradenú fakultu."
+
+msgid "plugins.themes.upjsPortal.option.gold.label"
+msgstr "Zlatá farba"
+
+msgid "plugins.themes.upjsPortal.option.gold.description"
+msgstr "Horný pás, motto v baneri, tlačidlo Hľadať a zlaté akcenty."
+
+msgid "plugins.themes.upjsPortal.option.topbar.label"
+msgstr "Text v hornom zlatom páse"
+
+msgid "plugins.themes.upjsPortal.option.topbar.description"
+msgstr "Prázdne = „Univerzitná knižnica – Vydavateľstvo ŠafárikPress“."
+
+msgid "plugins.themes.upjsPortal.option.portalName.label"
+msgstr "Názov vedľa loga"
+
+msgid "plugins.themes.upjsPortal.option.portalName.description"
+msgstr "Prázdne = „Portál vedeckých časopisov“. Logo sa nahráva v Nastaveniach portálu › Vzhľad › Logo."
+
+msgid "plugins.themes.upjsPortal.option.eyebrow.label"
+msgstr "Banner – malý nadpis nad titulkom"
+
+msgid "plugins.themes.upjsPortal.option.eyebrow.description"
+msgstr "Prázdne = „Vedecké publikovanie na UPJŠ“."
+
+msgid "plugins.themes.upjsPortal.option.heroTitle.label"
+msgstr "Banner – hlavný nadpis"
+
+msgid "plugins.themes.upjsPortal.option.heroTitle.description"
+msgstr "Prázdne = „Vedecké časopisy UPJŠ“."
+
+msgid "plugins.themes.upjsPortal.option.heroSubtitle.label"
+msgstr "Banner – podnadpis"
+
+msgid "plugins.themes.upjsPortal.option.heroSubtitle.description"
+msgstr "Prázdne = „Oficiálny portál vedeckých časopisov Univerzity Pavla Jozefa Šafárika v Košiciach“."
+
+msgid "plugins.themes.upjsPortal.option.heroTagline.label"
+msgstr "Banner – zlatý riadok kurzívou"
+
+msgid "plugins.themes.upjsPortal.option.heroTagline.description"
+msgstr "Krátky slogan v druhom jazyku. Prázdne = „Research from Košice, open to everyone“."
+
+msgid "plugins.themes.upjsPortal.option.motto.label"
+msgstr "Banner – motto vpravo"
+
+msgid "plugins.themes.upjsPortal.option.motto.description"
+msgstr "Slová oddeľte zvislou čiarou, napr. Veda | Poznanie | Otvorený prístup."
+
+msgid "plugins.themes.upjsPortal.option.banner.label"
+msgstr "Pozadie banera"
+
+msgid "plugins.themes.upjsPortal.option.banner.description"
+msgstr "Fotografia je vždy prekrytá modrým prechodom v akcentovej farbe."
+
+msgid "plugins.themes.upjsPortal.option.banner.photo"
+msgstr "Fotografia rektorátu UPJŠ (súčasť témy)"
+
+msgid "plugins.themes.upjsPortal.option.banner.homepage"
+msgstr "Obrázok domovskej stránky z Nastavení portálu › Vzhľad"
+
+msgid "plugins.themes.upjsPortal.option.banner.plain"
+msgstr "Bez fotografie – iba akcentová farba"
+
+msgid "plugins.themes.upjsPortal.option.features.label"
+msgstr "Pás s výhodami pod banerom"
+
+msgid "plugins.themes.upjsPortal.option.features.description"
+msgstr "Najviac 4 riadky v tvare: Nadpis | text. Prázdne = predvolené štyri položky."
+
+msgid "plugins.themes.upjsPortal.option.faculties.label"
+msgstr "Fakulty a ich farby"
+
+msgid "plugins.themes.upjsPortal.option.faculties.description"
+msgstr "Jeden riadok = jedna fakulta: kód | názov SK | názov EN | #farba. Farba sa zobrazí ako pásik pri všetkých časopisoch fakulty."
+
+msgid "plugins.themes.upjsPortal.option.fields.label"
+msgstr "Odbory"
+
+msgid "plugins.themes.upjsPortal.option.fields.description"
+msgstr "Jeden riadok = jeden odbor: kód | názov SK | názov EN. Odbory bez časopisu sa nezobrazia."
+
+msgid "plugins.themes.upjsPortal.option.journals.label"
+msgstr "Priradenie časopisov"
+
+msgid "plugins.themes.upjsPortal.option.journals.description"
+msgstr "Jeden riadok = jeden časopis: cesta časopisu v URL | kód fakulty | kódy odborov oddelené čiarkou. Napr. gcass | PF | geo. Časopis bez fakulty má pásik v akcentovej farbe portálu."
+
+msgid "plugins.themes.upjsPortal.option.boxAuthors.label"
+msgstr "Bočný panel – box „Publikujte u nás“"
+
+msgid "plugins.themes.upjsPortal.option.boxAuthors.description"
+msgstr "Prvý riadok tučne sa zobrazí ako nadpis boxu. Prázdne = predvolený text."
+
+msgid "plugins.themes.upjsPortal.option.boxOpen.label"
+msgstr "Bočný panel – box „Otvorená veda“"
+
+msgid "plugins.themes.upjsPortal.option.boxOpen.description"
+msgstr "Prvý riadok tučne sa zobrazí ako nadpis boxu. Prázdne = predvolený text."
+
+msgid "plugins.themes.upjsPortal.default.topbar"
+msgstr "Univerzitná knižnica – Vydavateľstvo ŠafárikPress"
+
+msgid "plugins.themes.upjsPortal.default.portalName"
+msgstr "Portál vedeckých časopisov"
+
+msgid "plugins.themes.upjsPortal.default.eyebrow"
+msgstr "Vedecké publikovanie na UPJŠ"
+
+msgid "plugins.themes.upjsPortal.default.heroTitle"
+msgstr "Vedecké časopisy UPJŠ"
+
+msgid "plugins.themes.upjsPortal.default.heroSubtitle"
+msgstr "Oficiálny portál vedeckých časopisov Univerzity Pavla Jozefa Šafárika v Košiciach"
+
+msgid "plugins.themes.upjsPortal.default.heroTagline"
+msgstr "Research from Košice, open to everyone"
+
+msgid "plugins.themes.upjsPortal.default.motto"
+msgstr "Veda | Poznanie | Otvorený prístup"
+
+msgid "plugins.themes.upjsPortal.default.features"
+msgstr ""
+"Veda a výskum | vedecké časopisy fakúlt\n"
+"Aktuálne čísla | v otvorenom prístupe\n"
+"Medzinárodní autori | a recenzenti\n"
+"Otvorený prístup | k vedeckým poznatkom"
+
+msgid "plugins.themes.upjsPortal.default.boxAuthors"
+msgstr "<p><strong>Publikujte u nás</strong></p><p>Vyberte časopis podľa odboru, prečítajte si jeho pokyny pre autorov a odošlite rukopis cez systém OJS.</p><p><a href=\"#up-journals\">Vybrať časopis →</a></p>"
+
+msgid "plugins.themes.upjsPortal.default.boxOpen"
+msgstr "<p><strong>Otvorená veda na UPJŠ</strong></p><p>Univerzita podporuje vydávanie vedeckých časopisov v otvorenom prístupe vo vydavateľstve ŠafárikPress.</p><p><a href=\"https://www.upjs.sk\">www.upjs.sk →</a></p>"
+
+msgid "plugins.themes.upjsPortal.default.footer"
+msgstr "<div class=\"up-footer__col\"><h2>Portál vedeckých časopisov UPJŠ</h2><p>Vydáva ŠafárikPress, vydavateľstvo Univerzity Pavla Jozefa Šafárika v Košiciach.</p></div><div class=\"up-footer__col\"><h2>Pre autorov</h2><p>Pokyny pre autorov nájdete na stránke každého časopisu v časti „Pokyny“.</p></div><div class=\"up-footer__col\"><h2>Univerzita</h2><p><a href=\"https://www.upjs.sk\">www.upjs.sk</a><br>Univerzitná knižnica UPJŠ – ŠafárikPress</p></div>"
+
+msgid "plugins.themes.upjsPortal.issue.volume"
+msgstr "Ročník {$volume}"
+
+msgid "plugins.themes.upjsPortal.issue.number"
+msgstr "č. {$number}"
+
+msgid "plugins.themes.upjsPortal.fields.other"
+msgstr "Ostatné"
+
+msgid "plugins.themes.upjsPortal.languages"
+msgstr "Jazyk"
+
+msgid "plugins.themes.upjsPortal.menu"
+msgstr "Menu"
+
+msgid "plugins.themes.upjsPortal.search.label"
+msgstr "Hľadať články vo všetkých časopisoch"
+
+msgid "plugins.themes.upjsPortal.search.placeholder"
+msgstr "Hľadať články vo všetkých časopisoch – názov, autor, kľúčové slovo"
+
+msgid "plugins.themes.upjsPortal.search.button"
+msgstr "Hľadať"
+
+msgid "plugins.themes.upjsPortal.features.label"
+msgstr "Čo portál ponúka"
+
+msgid "plugins.themes.upjsPortal.latest.title"
+msgstr "Najnovšie čísla"
+
+msgid "plugins.themes.upjsPortal.view.title"
+msgstr "Zobraziť"
+
+msgid "plugins.themes.upjsPortal.view.az"
+msgstr "A–Z"
+
+msgid "plugins.themes.upjsPortal.view.fields"
+msgstr "Podľa odborov"
+
+msgid "plugins.themes.upjsPortal.fields.title"
+msgstr "Odbory"
+
+msgid "plugins.themes.upjsPortal.journals.all"
+msgstr "Všetky časopisy"
+
+msgid "plugins.themes.upjsPortal.journals.title"
+msgstr "Časopisy"
+
+msgid "plugins.themes.upjsPortal.journals.sortedAz"
+msgstr "zoradené od A po Z"
+
+msgid "plugins.themes.upjsPortal.journals.sortedFields"
+msgstr "zoskupené podľa odborov"
+
+msgid "plugins.themes.upjsPortal.journals.filtered"
+msgstr "Odbor: {$name}"
+
+msgid "plugins.themes.upjsPortal.journals.showAll"
+msgstr "Zobraziť všetky časopisy"
+
+msgid "plugins.themes.upjsPortal.journals.none"
+msgstr "Na portáli zatiaľ nie sú zverejnené žiadne časopisy."
+
+msgid "plugins.themes.upjsPortal.letters.label"
+msgstr "Prejsť na písmeno"
+
+msgid "plugins.themes.upjsPortal.letters.all"
+msgstr "Všetky"
+
+msgid "plugins.themes.upjsPortal.journal.current"
+msgstr "Aktuálne číslo"
+
+msgid "plugins.themes.upjsPortal.journal.visit"
+msgstr "Stránka časopisu"
+
+msgid "plugins.themes.upjsPortal.journal.archive"
+msgstr "Archív"
+
+msgid "plugins.themes.upjsPortal.journal.guidelines"
+msgstr "Pokyny"
+
+msgid "plugins.themes.upjsPortal.journal.issn"
+msgstr "ISSN {$issn}"
+
+msgid "plugins.themes.upjsPortal.journal.eissn"
+msgstr "eISSN {$issn}"
+
+msgid "plugins.themes.upjsPortal.journal.noIssue"
+msgstr "zatiaľ bez čísla"
+
+msgid "plugins.themes.upjsPortal.journal.currentOf"
+msgstr "Aktuálne číslo časopisu {$name}"
+
+msgid "plugins.themes.upjsPortal.footer.copyright"
+msgstr "© {$year} Univerzita Pavla Jozefa Šafárika v Košiciach"
+
+msgid "plugins.themes.upjsPortal.footer.platform"
+msgstr "Platforma Open Journal Systems"

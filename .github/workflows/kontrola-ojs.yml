@@ -1,0 +1,41 @@
+name: Kontrola OJS
+
+# Raz týždenne (pondelok ráno) a kedykoľvek ručne: Actions › Kontrola OJS › Run workflow
+on:
+  schedule:
+    - cron: "17 5 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  kontrola:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Porovnať šablóny tém s jadrom OJS
+        run: bash kontrola/skontroluj.sh
+
+      - name: Založiť alebo aktualizovať Issue
+        if: hashFiles('vystup/treba-konat') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh label create kontrola-ojs --color BC9937 --description "Automatická kontrola tém OJS" 2>/dev/null || true
+          IFS='|' read -r verzia pocet < vystup/treba-konat
+          titulok="Kontrola OJS: najnovšia ${verzia//_/.}, zmenené šablóny: ${pocet}"
+          odtlacok=$(grep -v '^# Kontrola tém OJS' vystup/sprava.md | sha256sum | cut -c1-12)
+          { cat vystup/sprava.md; echo; echo "<!-- odtlacok:${odtlacok} -->"; } > vystup/telo.md
+          cislo=$(gh issue list --label kontrola-ojs --state open --json number --jq '.[0].number // empty')
+          if [ -z "$cislo" ]; then
+            gh issue create --title "$titulok" --label kontrola-ojs --body-file vystup/telo.md
+          elif gh issue view "$cislo" --json body --jq .body | grep -q "odtlacok:${odtlacok}"; then
+            echo "Bez novej zmeny, Issue #$cislo ostáva."
+          else
+            gh issue edit "$cislo" --title "$titulok" --body-file vystup/telo.md
+            gh issue comment "$cislo" --body "Kontrola našla novú zmenu – popis Issue je aktualizovaný."
+          fi

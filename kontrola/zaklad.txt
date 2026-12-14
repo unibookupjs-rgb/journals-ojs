@@ -1,0 +1,5 @@
+# Verzia jadra OJS, z ktorej vychádzajú šablóny tém (porovnávací základ).
+# repozitár PKP | značka alebo commit, voči ktorému boli témy robené
+ojs | 3_5_0-5
+pkp-lib | 3_5_0-5
+citationStyleLanguage | 015002124962ec447a196e76d5283b4af149086b

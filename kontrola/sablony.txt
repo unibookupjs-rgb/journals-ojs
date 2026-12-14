@@ -1,0 +1,20 @@
+# téma | šablóna v téme | repozitár PKP | cesta v repozitári PKP
+upjsPortalTheme | frontend/components/footer.tpl | pkp-lib | templates/frontend/components/footer.tpl
+upjsPortalTheme | frontend/components/header.tpl | pkp-lib | templates/frontend/components/header.tpl
+upjsPortalTheme | frontend/pages/indexSite.tpl | ojs | templates/frontend/pages/indexSite.tpl
+gcassTheme | frontend/components/breadcrumbs.tpl | pkp-lib | templates/frontend/components/breadcrumbs.tpl
+gcassTheme | frontend/components/breadcrumbs_article.tpl | ojs | templates/frontend/components/breadcrumbs_article.tpl
+gcassTheme | frontend/components/breadcrumbs_issue.tpl | ojs | templates/frontend/components/breadcrumbs_issue.tpl
+gcassTheme | frontend/components/footer.tpl | pkp-lib | templates/frontend/components/footer.tpl
+gcassTheme | frontend/components/header.tpl | pkp-lib | templates/frontend/components/header.tpl
+gcassTheme | frontend/objects/article_details.tpl | ojs | templates/frontend/objects/article_details.tpl
+gcassTheme | frontend/objects/article_summary.tpl | ojs | templates/frontend/objects/article_summary.tpl
+gcassTheme | frontend/objects/galley_link.tpl | ojs | templates/frontend/objects/galley_link.tpl
+gcassTheme | frontend/objects/issue_summary.tpl | ojs | templates/frontend/objects/issue_summary.tpl
+gcassTheme | frontend/objects/issue_toc.tpl | ojs | templates/frontend/objects/issue_toc.tpl
+gcassTheme | frontend/pages/article.tpl | ojs | templates/frontend/pages/article.tpl
+gcassTheme | frontend/pages/indexJournal.tpl | ojs | templates/frontend/pages/indexJournal.tpl
+gcassTheme | frontend/pages/issue.tpl | ojs | templates/frontend/pages/issue.tpl
+gcassTheme | frontend/pages/issueArchive.tpl | ojs | templates/frontend/pages/issueArchive.tpl
+gcassTheme | frontend/pages/search.tpl | ojs | templates/frontend/pages/search.tpl
+gcassTheme | plugins/generic/citationStyleLanguage/templates/citationblock.tpl | citationStyleLanguage | templates/citationblock.tpl
