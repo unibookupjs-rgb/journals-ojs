@@ -6,7 +6,7 @@ Vydavateľstvo ŠafárikPress Univerzitnej knižnice UPJŠ.
 | Priečinok | Téma | Kde sa používa | Verzia |
 |---|---|---|---|
 | `upjsPortalTheme/` | Portál vedeckých časopisov UPJŠ | hlavná stránka portálu (celý web) | 1.0.1 |
-| `gcassTheme/` | Geographia Cassoviensis | časopis GC | *doplniť verziu z portálu* |
+| `gcassTheme/` | Geographia Cassoviensis | časopis GC | 1.1.2 – **historická, na portáli beží 1.3.0** (doplniť) |
 
 Obsah priečinkov je presne to, čo je nainštalované v `plugins/themes/` na journals.upjs.sk.
 

@@ -1,0 +1,420 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+msgid "plugins.themes.gcass.name"
+msgstr "Geographia Cassoviensis"
+
+msgid "plugins.themes.gcass.description"
+msgstr "Child theme of the Default theme for Geographia Cassoviensis."
+
+msgid "plugins.themes.gcass.option.topbar.label"
+msgstr "Top bar text"
+
+msgid "plugins.themes.gcass.option.topbar.description"
+msgstr "Institution name shown in the header top bar. If empty, the theme default is used."
+
+msgid "plugins.themes.gcass.option.subtitle.label"
+msgstr "Header subtitle"
+
+msgid "plugins.themes.gcass.option.subtitle.description"
+msgstr "Short subtitle under the journal name in the map header. If empty, the theme default is used."
+
+msgid "plugins.themes.gcass.topbar"
+msgstr "Pavol Jozef Šafárik University in Košice"
+
+msgid "plugins.themes.gcass.subtitle"
+msgstr "Scientific journal of geography and regional development"
+
+msgid "plugins.themes.gcass.languages"
+msgstr "Language"
+
+msgid "plugins.themes.gcass.menu"
+msgstr "Menu"
+
+msgid "plugins.themes.gcass.search"
+msgstr "Search"
+
+msgid "plugins.themes.gcass.home"
+msgstr "Home"
+
+msgid "plugins.themes.gcass.archive"
+msgstr "Archive"
+
+msgid "plugins.themes.gcass.article"
+msgstr "Article"
+
+msgid "plugins.themes.gcass.currentIssue"
+msgstr "Current issue"
+
+msgid "plugins.themes.gcass.viewIssue"
+msgstr "View issue"
+
+msgid "plugins.themes.gcass.articlesInIssue"
+msgstr "Articles in this issue"
+
+msgid "plugins.themes.gcass.volume"
+msgstr "Volume"
+
+msgid "plugins.themes.gcass.number"
+msgstr "Issue"
+
+msgid "plugins.themes.gcass.published"
+msgstr "Published"
+
+msgid "plugins.themes.gcass.pages"
+msgstr "Pages"
+
+msgid "plugins.themes.gcass.language"
+msgstr "Language"
+
+msgid "plugins.themes.gcass.downloadPdf"
+msgstr "Download PDF"
+
+msgid "plugins.themes.gcass.cite"
+msgstr "Cite article"
+
+msgid "plugins.themes.gcass.articleMenu"
+msgstr "Article page contents"
+
+msgid "plugins.themes.gcass.bibliographicDetails"
+msgstr "Bibliographic details"
+
+msgid "plugins.themes.gcass.license"
+msgstr "Licence"
+
+msgid "plugins.themes.gcass.relatedArticles"
+msgstr "Related articles"
+
+msgid "plugins.themes.gcass.citation"
+msgstr "How to cite"
+
+msgid "plugins.themes.gcass.exportCitation"
+msgstr "Export citation"
+
+msgid "plugins.themes.gcass.abstract"
+msgstr "Abstract"
+
+msgid "plugins.themes.gcass.keywords"
+msgstr "Keywords"
+
+msgid "plugins.themes.gcass.references"
+msgstr "References"
+
+msgid "plugins.themes.gcass.archiveTitle"
+msgstr "Issue archive"
+
+msgid "plugins.themes.gcass.archiveLead"
+msgstr "All published issues in one place."
+
+msgid "plugins.themes.gcass.archiveSearch"
+msgstr "Search the archive"
+
+msgid "plugins.themes.gcass.filterYear"
+msgstr "Year of publication"
+
+msgid "plugins.themes.gcass.allYears"
+msgstr "All years"
+
+msgid "plugins.themes.gcass.show"
+msgstr "Show"
+
+msgid "plugins.themes.gcass.issuesShown"
+msgstr "Issues shown: %d"
+
+
+msgid "plugins.themes.gcass.authorArticles"
+msgstr "All articles by {$name}"
+
+msgid "plugins.themes.gcass.keywordArticles"
+msgstr "Articles with the keyword “{$keyword}”"
+
+msgid "plugins.themes.gcass.searchTitle"
+msgstr "Search"
+
+msgid "plugins.themes.gcass.searchResultsFor"
+msgstr "Search results: “{$term}”"
+
+msgid "plugins.themes.gcass.searchFor"
+msgstr "Search for"
+
+msgid "plugins.themes.gcass.searchPlaceholder"
+msgstr "Search term"
+
+msgid "plugins.themes.gcass.advancedFilters"
+msgstr "Advanced search"
+
+msgid "plugins.themes.gcass.dateFrom"
+msgstr "Published after"
+
+msgid "plugins.themes.gcass.dateTo"
+msgstr "Published before"
+
+msgid "plugins.themes.gcass.year"
+msgstr "Year"
+
+msgid "plugins.themes.gcass.month"
+msgstr "Month"
+
+msgid "plugins.themes.gcass.day"
+msgstr "Day"
+
+msgid "plugins.themes.gcass.searchAuthor"
+msgstr "Author"
+
+msgid "plugins.themes.gcass.searchResults"
+msgstr "Search results"
+
+msgid "plugins.themes.gcass.resultsFound"
+msgstr "Articles found: {$count}"
+
+msgid "plugins.themes.gcass.noResults"
+msgstr "No articles found."
+
+msgid "plugins.themes.gcass.fullText"
+msgstr "full text"
+
+msgid "plugins.themes.gcass.option.logoMode.label"
+msgstr "Logo in the header"
+
+msgid "plugins.themes.gcass.option.logoMode.description"
+msgstr "Upload the logo in Settings › Website › Appearance › Logo. Without a logo only the text title is shown."
+
+msgid "plugins.themes.gcass.option.logoMode.beside"
+msgstr "Logo beside the journal name"
+
+msgid "plugins.themes.gcass.option.logoMode.logo"
+msgstr "Logo only (the logo contains the journal name)"
+
+msgid "plugins.themes.gcass.option.headerBackground.label"
+msgstr "Header background"
+
+msgid "plugins.themes.gcass.option.headerBackground.description"
+msgstr "Background of the band with the journal name. The map is part of the theme; your own image comes from Appearance › Homepage image (do not upload the logo there, it belongs in the Logo field)."
+
+msgid "plugins.themes.gcass.option.headerBackground.navy"
+msgstr "Dark blue colour"
+
+msgid "plugins.themes.gcass.option.headerBackground.image"
+msgstr "Own homepage image tinted dark blue"
+
+msgid "plugins.themes.gcass.option.headerBackground.map"
+msgstr "Map supplied with the theme, tinted dark blue (recommended)"
+
+msgid "plugins.themes.gcass.journalFacts"
+msgstr "Journal details"
+
+msgid "plugins.themes.gcass.facts.publisher"
+msgstr "Publisher"
+
+msgid "plugins.themes.gcass.facts.issn"
+msgstr "ISSN"
+
+msgid "plugins.themes.gcass.facts.eissn"
+msgstr "eISSN"
+
+msgid "plugins.themes.gcass.facts.address"
+msgstr "Editorial office"
+
+msgid "plugins.themes.gcass.facts.email"
+msgstr "E-mail"
+
+msgid "plugins.themes.gcass.archiveIssues.one"
+msgstr "{$count} issue"
+
+msgid "plugins.themes.gcass.archiveIssues.few"
+msgstr "{$count} issues"
+
+msgid "plugins.themes.gcass.archiveIssues.many"
+msgstr "{$count} issues"
+
+msgid "plugins.themes.gcass.archiveExpandAll"
+msgstr "Expand all years"
+
+msgid "plugins.themes.gcass.archiveCollapse"
+msgstr "Collapse older years"
+
+msgid "plugins.themes.gcass.archiveIssueContents"
+msgstr "Table of contents"
+
+msgid "plugins.themes.gcass.archiveVolume"
+msgstr "Vol. {$volume}"
+
+# --- 1.0.7 ---
+
+msgid "plugins.themes.gcass.topbar.issnPrint"
+msgstr "ISSN {$issn} (print)"
+
+msgid "plugins.themes.gcass.topbar.issnOnline"
+msgstr "ISSN {$issn} (online)"
+
+msgid "plugins.themes.gcass.hero.kicker"
+msgstr "Peer-reviewed scientific journal · since 2007"
+
+msgid "plugins.themes.gcass.hero.volume"
+msgstr "Volume {$volume}"
+
+msgid "plugins.themes.gcass.hero.toc"
+msgstr "Table of contents"
+
+msgid "plugins.themes.gcass.indexing.label"
+msgstr "Indexing & metrics"
+
+msgid "plugins.themes.gcass.indexing.since"
+msgstr "since {$year}"
+
+msgid "plugins.themes.gcass.indexing.sinceClarivate"
+msgstr "Clarivate, since {$year}"
+
+msgid "plugins.themes.gcass.footer.university"
+msgstr "Pavol Jozef Šafárik University in Košice"
+
+msgid "plugins.themes.gcass.footer.publisher"
+msgstr "ŠafárikPress Publishing House of the University Library, UPJŠ"
+
+msgid "plugins.themes.gcass.footer.ojs"
+msgstr "The journal runs on <a href=\"https://pkp.sfu.ca/software/ojs/\">Open Journal Systems (OJS)</a>, open-source software developed by the <a href=\"https://pkp.sfu.ca/\">Public Knowledge Project (PKP)</a>."
+
+# --- 1.1.0 ---
+
+msgid "plugins.themes.gcass.home.aboutKicker"
+msgstr "Scope"
+
+msgid "plugins.themes.gcass.home.aboutTitle"
+msgstr "About the Journal"
+
+msgid "plugins.themes.gcass.home.aboutFallback"
+msgstr "Geographia Cassoviensis is a peer-reviewed scientific journal published twice a year by Pavol Jozef Šafárik University in Košice. It publishes original and current research results in geography and related disciplines."
+
+msgid "plugins.themes.gcass.home.aboutMore"
+msgstr "More about the journal"
+
+msgid "plugins.themes.gcass.home.periodicityLabel"
+msgstr "Frequency"
+
+msgid "plugins.themes.gcass.home.periodicity"
+msgstr "2 issues per year – 30 June and 31 December"
+
+msgid "plugins.themes.gcass.home.reviewKicker"
+msgstr "For authors"
+
+msgid "plugins.themes.gcass.home.reviewTitle"
+msgstr "Review process"
+
+msgid "plugins.themes.gcass.home.guidelines"
+msgstr "Author guidelines"
+
+msgid "plugins.themes.gcass.home.step1.title"
+msgstr "Submission"
+
+msgid "plugins.themes.gcass.home.step1.text"
+msgstr "Manuscript prepared with the template and sent to the editorial office."
+
+msgid "plugins.themes.gcass.home.step2.title"
+msgstr "Editorial check"
+
+msgid "plugins.themes.gcass.home.step2.text"
+msgstr "Check of scope and formal requirements."
+
+msgid "plugins.themes.gcass.home.step3.title"
+msgstr "Peer review"
+
+msgid "plugins.themes.gcass.home.step3.text"
+msgstr "At least two independent reviewers."
+
+msgid "plugins.themes.gcass.home.step4.title"
+msgstr "Decision"
+
+msgid "plugins.themes.gcass.home.step4.text"
+msgstr "Decision of the editor-in-chief and revisions by the authors."
+
+msgid "plugins.themes.gcass.home.step5.title"
+msgstr "Acceptance"
+
+msgid "plugins.themes.gcass.home.step5.text"
+msgstr "Final acceptance and inclusion in an issue."
+
+msgid "plugins.themes.gcass.submit"
+msgstr "Submit a manuscript"
+
+msgid "plugins.themes.gcass.issue.whole"
+msgstr "Whole issue"
+
+msgid "plugins.themes.gcass.issue.archiveButton"
+msgstr "Issue archive"
+
+msgid "plugins.themes.gcass.issue.issuedOn"
+msgstr "Published {$date}"
+
+msgid "plugins.themes.gcass.issue.contents"
+msgstr "Table of contents"
+
+msgid "plugins.themes.gcass.issue.wholePdf"
+msgstr "Whole issue (PDF)"
+
+msgid "plugins.themes.gcass.issue.facts"
+msgstr "Issue details"
+
+msgid "plugins.themes.gcass.issue.onlineIssn"
+msgstr "Online ISSN"
+
+msgid "plugins.themes.gcass.archive.stats"
+msgstr "{$volumes} volumes · {$issues} issues"
+
+msgid "plugins.themes.gcass.archive.latest"
+msgstr "Latest issues"
+
+msgid "plugins.themes.gcass.archive.current"
+msgstr "Current"
+
+msgid "plugins.themes.gcass.archive.older"
+msgstr "Earlier volumes"
+
+msgid "plugins.themes.gcass.footer.about"
+msgstr "Peer-reviewed scientific journal published by Pavol Jozef Šafárik University in Košice since 2007."
+
+msgid "plugins.themes.gcass.footer.journal"
+msgstr "Journal"
+
+msgid "plugins.themes.gcass.footer.board"
+msgstr "Editorial Board"
+
+msgid "plugins.themes.gcass.footer.ethics"
+msgstr "Publication ethics"
+
+msgid "plugins.themes.gcass.footer.openAccess"
+msgstr "Open access and licence"
+
+msgid "plugins.themes.gcass.footer.privacy"
+msgstr "Privacy statement"
+
+msgid "plugins.themes.gcass.footer.authors"
+msgstr "For authors"
+
+msgid "plugins.themes.gcass.footer.review"
+msgstr "Peer review"
+
+msgid "plugins.themes.gcass.footer.contact"
+msgstr "Contact"
+
+msgid "plugins.themes.gcass.footer.contactPage"
+msgstr "Contact the editorial office"
+
+msgid "plugins.themes.gcass.footer.portal"
+msgstr "UPJŠ Scientific Journals Portal"
+
+msgid "plugins.themes.gcass.hero.submitKicker"
+msgstr "For authors"
+
+msgid "plugins.themes.gcass.hero.submitTitle"
+msgstr "Submit a<br>manuscript"
+
+msgid "plugins.themes.gcass.hero.submitGo"
+msgstr "Start submission"
+
+msgid "plugins.themes.gcass.facts.publisherValue"
+msgstr "Pavol Jozef Šafárik University in Košice – ŠafárikPress Publishing House of the University Library, UPJŠ"
