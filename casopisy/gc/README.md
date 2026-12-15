@@ -5,7 +5,8 @@ Web: https://journals.upjs.sk/index.php/gcass/ (SK, EN)
 | Priečinok | Čo to je | Stav na serveri |
 |---|---|---|
 | `gcTheme/` | téma **GC** – plugin `plugins/themes/gcTheme` | **aktívna**, verzia 1.3.1 (15. 12. 2026) |
-| `gcassTheme/` | pôvodná téma „Geographia Cassoviensis“ – `plugins/themes/gcassTheme` | nainštalovaná, nepoužívaná (záloha), 1.3.0 |
+| `gcassTheme/` | pôvodná téma „Geographia Cassoviensis“ – `plugins/themes/gcassTheme` | nainštalovaná, vypnutá (záloha), 1.3.0 |
+| `archiv/gc2/` | staršia téma „GC2 – Geographia Cassoviensis“ – `plugins/themes/gc2` | nainštalovaná, vypnutá; archív bez PHP, 1.0.0 |
 | `styl-casopisu/gcass.css` | štýl časopisu (*Nastavenia › Webová stránka › Vzhľad › Štýl časopisu*) | nahratý, zhodný so serverom |
 | `docs/GC-1.3.0-REKONSTRUKCIA.md` | ako sa zrekonštruovala verzia 1.3.0 a čo je overené | – |
 | `overenie/` | test PHP pluginu, SHA-256 manifest verzie 1.3.0 | – |
@@ -31,6 +32,8 @@ Návrat na pôvodnú tému: *Vzhľad › Téma* → „Geographia Cassoviensis�
 5. Skontrolovať titulku, číslo, článok, vyhľadávanie a stránky O časopise v SK aj EN.
 
 ## História
+
+**15. 12. 2026:** nepoužívané témy v časopisoch GC a SIC vypnuté (nie odinštalované): GC2, pôvodná gcassTheme, Bootstrap 3, Klasická, Rukopis, Health Sciences, Immersion, Material, Pragma. Zapnuté ostali len Predvolená téma a aktívna téma časopisu. GC2 zálohovaná do `archiv/gc2/`.
 
 | Verzia | Dátum | Zmena |
 |---|---|---|

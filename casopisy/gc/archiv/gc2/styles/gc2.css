@@ -1,0 +1,522 @@
+/**
+ * GC2 – téma pre Geographia Cassoviensis (OJS 3.5, child theme Default theme)
+ * Vydavateľstvo ŠafárikPress Univerzitnej knižnice UPJŠ
+ * Farby: navy #13285a, žltá #E2D467, svetlosivá #e7e8ea, mapa (svetlá) z obálky časopisu
+ */
+
+:root {
+	--gc2-navy: #13285a;
+	--gc2-navy-2: #0e1f47;
+	--gc2-yellow: #E2D467;
+	--gc2-yellow-dark: #b8a93a;
+	--gc2-grey: #e7e8ea;
+	--gc2-grey-2: #f2f3f4;
+	--gc2-line: #d8dadf;
+	--gc2-ink: #1d2433;
+	--gc2-muted: #636a76;
+	--gc2-cond: "Barlow Condensed", "Arial Narrow", Arial, sans-serif;
+	--gc2-sans: "Barlow", Arial, sans-serif;
+}
+
+/* ---------- Základ ---------- */
+body {
+	font-family: var(--gc2-sans);
+	color: var(--gc2-ink);
+	font-size: 16px;
+	line-height: 1.55;
+	background: #fff;
+}
+a { color: var(--gc2-navy); }
+a:hover, a:focus { color: var(--gc2-navy-2); }
+
+.gc2-wrap {
+	position: relative;
+	width: 100%;
+	margin: 0 auto;
+	padding-left: 1rem;
+	padding-right: 1rem;
+	box-sizing: border-box;
+}
+@media (min-width: 768px)  { .gc2-wrap { width: 728px; padding-left: 0; padding-right: 0; } }
+@media (min-width: 992px)  { .gc2-wrap { width: 952px; } }
+@media (min-width: 1200px) { .gc2-wrap { width: 1160px; } }
+
+/* ---------- Hlavička ---------- */
+.pkp_structure_head {
+	background: #fff !important;   /* prebije obrázok hlavičky z nastavení Default theme */
+	border-bottom: none;
+	position: relative;
+}
+
+.gc2-topbar {
+	background: var(--gc2-navy);
+	color: #c9d1e3;
+	font-size: 13px;
+	line-height: 1;
+}
+.gc2-topbar .gc2-wrap {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	min-height: 36px;
+	gap: 1rem;
+}
+.gc2-topbar__info span { margin-right: 1.5rem; white-space: nowrap; }
+.gc2-lang { display: flex; gap: 2px; margin: 0; padding: 0; list-style: none; }
+.gc2-lang a {
+	display: block;
+	padding: 4px 8px;
+	color: #fff;
+	font-weight: 600;
+	text-decoration: none;
+	letter-spacing: .04em;
+}
+.gc2-lang a:hover, .gc2-lang a:focus { color: var(--gc2-yellow); }
+.gc2-lang .current a { background: var(--gc2-yellow); color: var(--gc2-navy); }
+
+.pkp_site_name .is_img img { max-height: 54px; }
+
+/* menu (spoločné) */
+.pkp_site_nav_menu a { color: var(--gc2-navy); }
+.pkp_navigation_primary > li > a,
+.pkp_navigation_search_wrapper a {
+	font-family: var(--gc2-cond);
+	font-weight: 500;
+	font-size: 17px;
+	letter-spacing: .05em;
+	text-transform: uppercase;
+	color: var(--gc2-navy) !important;
+}
+
+@media (min-width: 992px) {
+	.pkp_head_wrapper,
+	.has_site_logo .pkp_head_wrapper {
+		display: flex;
+		align-items: flex-end;
+		justify-content: space-between;
+		gap: 2rem;
+		width: 952px;
+		margin: 0 auto;
+		padding: 0 !important;
+		min-height: 116px;
+	}
+	.pkp_head_wrapper .pkp_site_name_wrapper {
+		width: auto !important;
+		margin: 0;
+		padding: 18px 0 20px !important;
+		flex: 0 0 auto;
+	}
+	.pkp_site_name { font-size: 1em; }
+	.pkp_site_name .is_img { margin: 0; }
+	.pkp_site_name .is_img img { max-height: 76px; }
+
+	.pkp_site_nav_menu {
+		flex: 1 1 auto;
+		width: auto;
+		padding: 0 0 22px !important;
+	}
+	.pkp_navigation_primary_row { text-align: right; }
+	.pkp_navigation_primary_wrapper {
+		width: auto !important;
+		display: flex;
+		justify-content: flex-end;
+		align-items: center;
+	}
+	.pkp_navigation_primary { max-width: none; text-align: right; }
+	.pkp_navigation_primary > li > a {
+		margin: 0 0 0 .2em;
+		padding: 6px .55em 4px;
+		border-bottom: none;
+	}
+	.pkp_navigation_primary > li:last-child > a { margin-right: 0; }
+	.pkp_navigation_primary > li > a:hover,
+	.pkp_navigation_primary > li > a:focus,
+	.pkp_navigation_search_wrapper a:hover,
+	.pkp_navigation_search_wrapper a:focus {
+		background: transparent !important;
+		color: var(--gc2-navy) !important;
+		text-decoration: underline !important;
+		text-decoration-color: var(--gc2-yellow) !important;
+		text-decoration-thickness: 3px !important;
+		text-underline-offset: 7px;
+		outline: 0;
+	}
+	.pkp_navigation_primary_wrapper { flex-wrap: nowrap; }
+	.pkp_navigation_primary { white-space: nowrap; }
+	.pkp_navigation_primary > li > a { padding: 6px .5em 4px; }
+	.pkp_navigation_search_wrapper { float: none; margin-left: .4em; }
+	.pkp_navigation_search_wrapper a { margin: 0; padding: 6px .4em 4px; border-bottom: none; font-size: 0 !important; }
+	.pkp_navigation_search_wrapper a .fa { font-size: 17px; }
+
+	/* rozbaľovacie menu */
+	.pkp_nav_list ul {
+		border-radius: 0;
+		border-top: 3px solid var(--gc2-yellow);
+		box-shadow: 0 10px 24px rgba(19, 40, 90, .14);
+		text-align: left;
+	}
+	.pkp_nav_list ul a {
+		font-family: var(--gc2-sans);
+		font-size: 15px;
+		text-transform: none;
+		letter-spacing: 0;
+		color: var(--gc2-navy) !important;
+		border-radius: 0 !important;
+	}
+	.pkp_nav_list ul a:hover, .pkp_nav_list ul a:focus {
+		background: var(--gc2-grey-2) !important;
+		border-color: var(--gc2-yellow) !important;
+	}
+
+	/* používateľské menu – vpravo hore v bielom páse */
+	.pkp_navigation_user_wrapper {
+		left: auto !important;
+		right: 0;
+		top: 8px !important;
+		transform: none !important;
+		width: auto !important;
+		padding: 0 !important;
+	}
+	.pkp_navigation_user { padding-right: 0 !important; font-size: 13px; }
+	.pkp_navigation_user > li > a { color: var(--gc2-muted) !important; }
+	.pkp_navigation_user > li:last-child > a { margin-right: 0 !important; }
+}
+
+@media (min-width: 1200px) {
+	.pkp_head_wrapper,
+	.has_site_logo .pkp_head_wrapper { width: 1160px; }
+}
+
+/* ---------- Mapový pás a hero ---------- */
+.gc2-hero {
+	position: relative;
+	background: #b0b1b4 url("../images/map.jpg") center / cover no-repeat;
+	border-top: 8px solid var(--gc2-yellow);
+	border-bottom: 6px solid var(--gc2-yellow);
+}
+.gc2-hero__inner {
+	display: flex;
+	align-items: center;          /* panel a kruh v jednej rovine */
+	justify-content: space-between;
+	gap: 2rem;
+	min-height: 290px;
+	padding-top: 28px;
+	padding-bottom: 28px;
+}
+.gc2-hero__panel {
+	background: rgba(237, 238, 240, .96);
+	padding: 30px 40px 32px;
+	max-width: 590px;
+	box-sizing: border-box;
+}
+.gc2-hero__kicker {
+	margin: 0;
+	font-family: var(--gc2-cond);
+	font-size: 14px;
+	letter-spacing: .18em;
+	text-transform: uppercase;
+	color: #7a7d84;
+}
+.gc2-hero__title {
+	margin: 8px 0 12px;
+	font-family: var(--gc2-cond);
+	font-weight: 500;
+	font-size: 46px;
+	line-height: 1.02;
+	letter-spacing: .06em;
+	text-transform: uppercase;
+	color: var(--gc2-navy);
+}
+.gc2-hero__text { margin: 0; font-size: 16px; color: #3b4352; }
+
+.gc2-hero__badge {
+	flex: 0 0 auto;
+	width: 208px;
+	height: 208px;
+	border-radius: 50%;
+	background: rgba(226, 212, 103, .96);
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	text-align: center;
+	font-family: var(--gc2-cond);
+	color: var(--gc2-navy) !important;
+	text-decoration: none !important;
+	box-shadow: 0 10px 30px rgba(19, 40, 90, .18);
+	transition: transform .2s ease;
+}
+.gc2-hero__badge:hover, .gc2-hero__badge:focus { transform: scale(1.03); }
+.gc2-hero__vol { font-size: 18px; letter-spacing: .14em; text-transform: uppercase; font-weight: 500; }
+.gc2-hero__num { font-size: 42px; font-weight: 600; line-height: 1.05; margin: 2px 0 6px; letter-spacing: .03em; }
+.gc2-hero__line { display: block; width: 110px; height: 3px; background: #fff; margin: 2px 0 8px; }
+.gc2-hero__cur { font-size: 14px; letter-spacing: .14em; text-transform: uppercase; }
+.gc2-hero__go { margin-top: 6px; font-size: 14px; font-weight: 600; border-bottom: 2px solid var(--gc2-navy); }
+
+.gc2-index { background: var(--gc2-navy); color: #fff; }
+.gc2-index__inner {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	min-height: 70px;
+	padding-top: 10px;
+	padding-bottom: 10px;
+}
+.gc2-index__label {
+	width: 200px;
+	font-family: var(--gc2-cond);
+	font-size: 13px;
+	letter-spacing: .16em;
+	text-transform: uppercase;
+	color: #aeb8cf;
+}
+.gc2-index__item {
+	flex: 1 1 0;
+	padding: 4px 0 4px 22px;
+	border-left: 1px solid rgba(255, 255, 255, .16);
+}
+.gc2-index__item b {
+	display: block;
+	font-family: var(--gc2-cond);
+	font-weight: 500;
+	font-size: 20px;
+	letter-spacing: .06em;
+	text-transform: uppercase;
+}
+.gc2-index__item--q b { color: var(--gc2-yellow); font-weight: 600; }
+.gc2-index__item small { display: block; font-size: 12.5px; color: #aeb8cf; }
+
+/* podstránky – úzky mapový pás */
+.gc2-band {
+	height: 84px;
+	background: #b0b1b4 url("../images/map.jpg") center 40% / cover no-repeat;
+	border-top: 8px solid var(--gc2-yellow);
+}
+
+/* ---------- Obsah ---------- */
+.pkp_structure_main:before,
+.pkp_structure_main:after { background: transparent !important; }
+@media (min-width: 992px) {
+	.pkp_structure_content { padding-top: 2.5rem; }
+	.pkp_structure_main:first-child:last-child { margin-top: 0; }
+}
+
+.pkp_structure_main h1,
+.pkp_structure_main .page_title {
+	font-family: var(--gc2-cond);
+	font-weight: 500;
+	font-size: 2.2rem;
+	line-height: 1.12;
+	letter-spacing: .03em;
+	color: var(--gc2-navy);
+}
+.pkp_structure_main h2,
+.pkp_structure_main h3 {
+	font-family: var(--gc2-cond);
+	font-weight: 600;
+	color: var(--gc2-navy);
+	letter-spacing: .05em;
+}
+.pkp_structure_main h2 { font-size: 1.55rem; text-transform: uppercase; }
+.pkp_structure_main h3 { font-size: 1.25rem; }
+
+.cmp_breadcrumbs { font-size: 13.5px; color: var(--gc2-muted); }
+.cmp_breadcrumbs a { color: var(--gc2-muted); }
+.cmp_breadcrumbs .current { color: var(--gc2-navy); font-weight: 600; }
+
+/* aktuálne číslo na domovskej stránke */
+.current_issue > h2 {
+	font-family: var(--gc2-cond);
+	text-transform: uppercase;
+	font-size: 14px !important;
+	letter-spacing: .18em !important;
+	color: #8a8d93 !important;
+	margin-bottom: .2rem;
+}
+.current_issue_title {
+	font-family: var(--gc2-cond);
+	font-weight: 500;
+	font-size: 2.1rem;
+	letter-spacing: .05em;
+	text-transform: uppercase;
+	color: var(--gc2-navy);
+	margin-bottom: 1.2rem;
+}
+.obj_issue_toc .cover img,
+.obj_issue_summary .cover img {
+	box-shadow: 0 12px 28px rgba(19, 40, 90, .18);
+}
+.obj_issue_toc .sections .section > h2,
+.obj_issue_toc .sections .section > h3 {
+	font-family: var(--gc2-cond);
+	font-size: 15px;
+	font-weight: 600;
+	letter-spacing: .16em;
+	text-transform: uppercase;
+	color: var(--gc2-navy);
+	background: none;
+	border-bottom: 3px solid var(--gc2-yellow);
+	padding: 0 0 6px;
+	margin: 1.6rem 0 .4rem;
+}
+.obj_issue_toc .sections .section > h2:before,
+.obj_issue_toc .sections .section > h3:before,
+.obj_issue_toc .sections .section > h2:after,
+.obj_issue_toc .sections .section > h3:after { display: none; }
+
+.obj_article_summary { padding: 1rem 0; border-bottom: 1px solid var(--gc2-line); }
+.obj_article_summary > .title { font-size: 1.1rem; font-family: var(--gc2-sans); font-weight: 600; letter-spacing: 0; text-transform: none; }
+.obj_article_summary > .title a { color: var(--gc2-navy); text-decoration: none; }
+.obj_article_summary > .title a:hover { text-decoration: underline; text-decoration-color: var(--gc2-yellow); text-decoration-thickness: 2px; }
+.obj_article_summary .meta { color: var(--gc2-muted); font-size: 14.5px; }
+
+/* tlačidlá a odkazy na súbory */
+.obj_galley_link,
+.cmp_button_wire {
+	border: 2px solid var(--gc2-navy) !important;
+	border-radius: 0 !important;
+	color: var(--gc2-navy) !important;
+	background: #fff !important;
+	font-family: var(--gc2-cond);
+	font-weight: 600;
+	letter-spacing: .08em;
+	text-transform: uppercase;
+}
+.obj_galley_link:hover, .obj_galley_link:focus,
+.cmp_button_wire:hover, .cmp_button_wire:focus {
+	background: var(--gc2-yellow) !important;
+	border-color: var(--gc2-yellow) !important;
+	color: var(--gc2-navy) !important;
+}
+.cmp_button,
+.pkp_button,
+button.submit,
+.block_make_submission a {
+	background: var(--gc2-yellow) !important;
+	color: var(--gc2-navy) !important;
+	border: none !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	font-family: var(--gc2-cond);
+	font-weight: 600;
+	letter-spacing: .08em;
+	text-transform: uppercase;
+}
+.cmp_button:hover, .pkp_button:hover, button.submit:hover, .block_make_submission a:hover {
+	background: var(--gc2-navy) !important;
+	color: #fff !important;
+}
+.read_more,
+.current_issue .read_more {
+	font-family: var(--gc2-cond);
+	font-weight: 600;
+	letter-spacing: .08em;
+	text-transform: uppercase;
+	color: var(--gc2-navy);
+	text-decoration: none;
+	border-bottom: 3px solid var(--gc2-yellow);
+}
+
+/* archív */
+.obj_issue_summary .title {
+	font-family: var(--gc2-cond);
+	font-size: 1.4rem;
+	font-weight: 600;
+	letter-spacing: .04em;
+	color: var(--gc2-navy);
+}
+
+/* detail článku */
+.obj_article_details .page_title {
+	font-family: var(--gc2-cond);
+	font-size: 2.1rem;
+	text-transform: none;
+}
+.obj_article_details .item > .label,
+.obj_article_details .sub_item .label {
+	font-family: var(--gc2-cond);
+	font-weight: 600;
+	letter-spacing: .14em;
+	text-transform: uppercase;
+	color: var(--gc2-navy);
+	font-size: 15px;
+}
+.obj_article_details .citation_display .csl-entry,
+.obj_article_details .item.citation .sub_item.citation_display .value {
+	background: var(--gc2-grey-2);
+	border-left: 4px solid var(--gc2-yellow);
+	padding: 12px 16px;
+}
+
+/* ---------- Bočný panel ---------- */
+.pkp_structure_sidebar .pkp_block {
+	border: 1px solid var(--gc2-line);
+	padding: 0 0 12px;
+	margin: 0 0 1.4rem;
+	background: #fff;
+}
+.pkp_structure_sidebar .pkp_block .title {
+	display: block;
+	margin: 0 0 10px;
+	padding: 11px 18px;
+	background: var(--gc2-grey);
+	font-family: var(--gc2-cond);
+	font-weight: 600;
+	font-size: 15px;
+	letter-spacing: .14em;
+	text-transform: uppercase;
+	color: var(--gc2-navy);
+}
+.pkp_structure_sidebar .pkp_block .content { padding: 0 18px; }
+.pkp_structure_sidebar .block_make_submission { border: none; background: var(--gc2-navy); padding: 18px; }
+.pkp_structure_sidebar .block_make_submission a { display: block; text-align: center; padding: 12px; }
+
+/* ---------- Pätička ---------- */
+.pkp_structure_footer_wrapper {
+	background: var(--gc2-grey) url("../images/silhouette.png") right 4% bottom / 300px auto no-repeat;
+	border-top: 6px solid var(--gc2-yellow);
+	color: #3a4150;
+}
+.pkp_structure_footer { padding: 2.2rem 0 1.5rem; text-align: left; }
+.pkp_footer_content { padding: 0 0 1rem; font-size: 14.5px; }
+.pkp_footer_content a { color: var(--gc2-navy); }
+.pkp_footer_content ul { padding-left: 0; list-style: none; display: flex; flex-wrap: wrap; gap: .4rem 1.6rem; }
+
+.gc2-footer { text-align: left; padding: 1.2rem 0 0; border-top: 1px solid #cfd2d7; max-width: 760px; }
+.gc2-footer__logos { display: flex; flex-wrap: wrap; align-items: center; gap: 22px 34px; margin-bottom: 1rem; }
+.gc2-footer__logo img { display: block; height: 44px; width: auto; }
+.gc2-footer__publisher { margin: 0 0 .3rem; font-weight: 600; color: var(--gc2-navy); font-size: 14.5px; }
+.gc2-footer__ojs { margin: 0; font-size: 13.5px; color: var(--gc2-muted); }
+.gc2-footer__ojs a { color: var(--gc2-navy); }
+.pkp_brand_footer { padding-top: 1rem; }
+
+/* ---------- Mobil ---------- */
+@media (max-width: 991px) {
+	.gc2-topbar__mail { display: none; }
+	.gc2-topbar__info span { margin-right: .8rem; }
+	.pkp_site_name .is_img img { max-height: 44px; }
+	.pkp_site_nav_toggle { color: var(--gc2-navy); }
+	.pkp_site_nav_menu { border-top: 3px solid var(--gc2-yellow); }
+
+	.gc2-hero__inner { flex-direction: column; align-items: stretch; min-height: 0; padding-top: 18px; padding-bottom: 18px; gap: 14px; }
+	.gc2-hero__panel { max-width: none; padding: 20px 22px; }
+	.gc2-hero__title { font-size: 32px; }
+	.gc2-hero__text { font-size: 15px; }
+	.gc2-hero__badge {
+		width: auto; height: auto; border-radius: 0;
+		flex-direction: row; flex-wrap: wrap; justify-content: center; gap: 4px 12px;
+		padding: 12px 16px;
+	}
+	.gc2-hero__num { font-size: 24px; margin: 0; }
+	.gc2-hero__line { display: none; }
+	.gc2-hero__go { margin-top: 0; }
+
+	.gc2-index__label { width: 100%; padding: 4px 0 6px; }
+	.gc2-index__item { flex: 1 1 45%; padding: 6px 0 6px 12px; }
+	.gc2-band { height: 56px; }
+	.pkp_structure_footer_wrapper { background-size: 180px auto; }
+}
+@media (max-width: 480px) {
+	.gc2-topbar__info span:nth-child(2) { display: none; }
+	.gc2-index__item { flex-basis: 100%; }
+}
