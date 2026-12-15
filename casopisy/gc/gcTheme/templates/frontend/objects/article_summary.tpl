@@ -29,9 +29,9 @@
 {/if}
 
 {if $journal}
-	{capture assign="gcArticleUrl"}{url journal=$journal->getPath() page="article" op="view" path=$articlePath}{/capture}
+	{capture assign="gcArticleUrl"}{url router=PKP\core\PKPApplication::ROUTE_PAGE journal=$journal->getPath() page="article" op="view" path=$articlePath}{/capture}
 {else}
-	{capture assign="gcArticleUrl"}{url page="article" op="view" path=$articlePath}{/capture}
+	{capture assign="gcArticleUrl"}{url router=PKP\core\PKPApplication::ROUTE_PAGE page="article" op="view" path=$articlePath}{/capture}
 {/if}
 
 {* Title in the language of the page first (if the article has it), otherwise in the language

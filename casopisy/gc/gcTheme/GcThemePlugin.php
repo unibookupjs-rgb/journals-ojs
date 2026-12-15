@@ -20,6 +20,8 @@
  *        in the journal details and the footer.
  * 1.2.2: submissions page with "Copyright and licence" and a short privacy note.
  * 1.3.0: citations from OpenAlex under the article details (loaded in the browser).
+ * 1.3.1: changes from OJS 3.5.0-6/7 core templates: copyright statement escaped in
+ *        article_details.tpl (security fix), explicit page router in article and galley links.
  *
  * INSTALLED AS "GC" (plugins/themes/gcTheme) on 2026-12-15 next to the original gcassTheme,
  * which stays installed unchanged. Same templates, texts and behaviour; only the plugin

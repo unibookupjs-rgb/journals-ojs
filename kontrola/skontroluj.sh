@@ -26,11 +26,13 @@ zaklad() { awk -F'|' -v r="$1" '!/^#/ { gsub(/ /,"",$1); gsub(/ /,"",$2); if ($1
 
 zmeny=""
 pocet=0
-while IFS='|' read -r tema sablona repo cesta; do
+while IFS='|' read -r tema sablona repo cesta vlastny; do
   [[ -z "${tema// }" || "$tema" =~ ^# ]] && continue
   tema=$(echo "$tema" | xargs); sablona=$(echo "$sablona" | xargs)
   repo=$(echo "$repo" | xargs); cesta=$(echo "$cesta" | xargs)
   ref=$(zaklad "$repo")
+  vlastny=$(echo "${vlastny:-}" | xargs)
+  [ -n "$vlastny" ] && ref="$vlastny"   # téma už obsahuje zmeny jadra až po tento commit
   vetva="$VETVA"
   stary="$tmp/stary"; novy="$tmp/novy"
   if ! raw "$repo" "$ref" "$cesta" "$stary"; then

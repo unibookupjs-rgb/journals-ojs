@@ -1,33 +1,15 @@
-# téma | šablóna v téme | repozitár PKP | cesta v repozitári PKP
+# téma | šablóna v téme | repozitár PKP | cesta v repozitári PKP | [voliteľne: základ pre tento súbor, ak sa líši od kontrola/zaklad.txt]
 upjsPortalTheme | frontend/components/footer.tpl | pkp-lib | templates/frontend/components/footer.tpl
 upjsPortalTheme | frontend/components/header.tpl | pkp-lib | templates/frontend/components/header.tpl
 upjsPortalTheme | frontend/pages/indexSite.tpl | ojs | templates/frontend/pages/indexSite.tpl
-gcassTheme | frontend/components/breadcrumbs.tpl | pkp-lib | templates/frontend/components/breadcrumbs.tpl
-gcassTheme | frontend/components/breadcrumbs_article.tpl | ojs | templates/frontend/components/breadcrumbs_article.tpl
-gcassTheme | frontend/components/breadcrumbs_issue.tpl | ojs | templates/frontend/components/breadcrumbs_issue.tpl
-gcassTheme | frontend/components/footer.tpl | pkp-lib | templates/frontend/components/footer.tpl
-gcassTheme | frontend/components/header.tpl | pkp-lib | templates/frontend/components/header.tpl
-gcassTheme | frontend/objects/article_details.tpl | ojs | templates/frontend/objects/article_details.tpl
-gcassTheme | frontend/objects/article_summary.tpl | ojs | templates/frontend/objects/article_summary.tpl
-gcassTheme | frontend/objects/galley_link.tpl | ojs | templates/frontend/objects/galley_link.tpl
-gcassTheme | frontend/objects/issue_summary.tpl | ojs | templates/frontend/objects/issue_summary.tpl
-gcassTheme | frontend/objects/issue_toc.tpl | ojs | templates/frontend/objects/issue_toc.tpl
-gcassTheme | frontend/pages/article.tpl | ojs | templates/frontend/pages/article.tpl
-gcassTheme | frontend/pages/indexJournal.tpl | ojs | templates/frontend/pages/indexJournal.tpl
-gcassTheme | frontend/pages/issue.tpl | ojs | templates/frontend/pages/issue.tpl
-gcassTheme | frontend/pages/issueArchive.tpl | ojs | templates/frontend/pages/issueArchive.tpl
-gcassTheme | frontend/pages/search.tpl | ojs | templates/frontend/pages/search.tpl
-gcassTheme | plugins/generic/citationStyleLanguage/templates/citationblock.tpl | citationStyleLanguage | templates/citationblock.tpl
-gcassTheme | frontend/pages/submissions.tpl | ojs | templates/frontend/pages/submissions.tpl
-gcassTheme | frontend/pages/submissions.tpl | pkp-lib | templates/frontend/pages/submissions.tpl
 gcTheme | frontend/components/breadcrumbs.tpl | pkp-lib | templates/frontend/components/breadcrumbs.tpl
 gcTheme | frontend/components/breadcrumbs_article.tpl | ojs | templates/frontend/components/breadcrumbs_article.tpl
 gcTheme | frontend/components/breadcrumbs_issue.tpl | ojs | templates/frontend/components/breadcrumbs_issue.tpl
 gcTheme | frontend/components/footer.tpl | pkp-lib | templates/frontend/components/footer.tpl
 gcTheme | frontend/components/header.tpl | pkp-lib | templates/frontend/components/header.tpl
-gcTheme | frontend/objects/article_details.tpl | ojs | templates/frontend/objects/article_details.tpl
-gcTheme | frontend/objects/article_summary.tpl | ojs | templates/frontend/objects/article_summary.tpl
-gcTheme | frontend/objects/galley_link.tpl | ojs | templates/frontend/objects/galley_link.tpl
+gcTheme | frontend/objects/article_details.tpl | ojs | templates/frontend/objects/article_details.tpl | 0a7927900ea77f816374ad80ae9b07ff7627b28e
+gcTheme | frontend/objects/article_summary.tpl | ojs | templates/frontend/objects/article_summary.tpl | 0a7927900ea77f816374ad80ae9b07ff7627b28e
+gcTheme | frontend/objects/galley_link.tpl | ojs | templates/frontend/objects/galley_link.tpl | 0a7927900ea77f816374ad80ae9b07ff7627b28e
 gcTheme | frontend/objects/issue_summary.tpl | ojs | templates/frontend/objects/issue_summary.tpl
 gcTheme | frontend/objects/issue_toc.tpl | ojs | templates/frontend/objects/issue_toc.tpl
 gcTheme | frontend/pages/article.tpl | ojs | templates/frontend/pages/article.tpl
