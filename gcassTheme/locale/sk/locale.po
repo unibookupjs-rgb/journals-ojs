@@ -253,7 +253,7 @@ msgid "plugins.themes.gcass.topbar.issnOnline"
 msgstr "ISSN {$issn} (online)"
 
 msgid "plugins.themes.gcass.hero.kicker"
-msgstr "Recenzovaný vedecký časopis · od roku 2007"
+msgstr "Recenzovaný vedecký časopis Prírodovedeckej fakulty UPJŠ · od roku 2007"
 
 msgid "plugins.themes.gcass.hero.volume"
 msgstr "Ročník {$volume}"
@@ -288,7 +288,7 @@ msgid "plugins.themes.gcass.home.aboutTitle"
 msgstr "O časopise"
 
 msgid "plugins.themes.gcass.home.aboutFallback"
-msgstr "Geographia Cassoviensis je recenzovaný vedecký časopis, ktorý dvakrát ročne vydáva Univerzita Pavla Jozefa Šafárika v Košiciach. Uverejňuje pôvodné a aktuálne výsledky výskumu z geografie a príbuzných disciplín."
+msgstr "Geographia Cassoviensis je recenzovaný vedecký časopis Prírodovedeckej fakulty Univerzity Pavla Jozefa Šafárika v Košiciach, ktorý vychádza dvakrát ročne. Uverejňuje pôvodné a aktuálne výsledky výskumu z geografie a príbuzných disciplín."
 
 msgid "plugins.themes.gcass.home.aboutMore"
 msgstr "Viac o časopise"
@@ -375,7 +375,7 @@ msgid "plugins.themes.gcass.archive.older"
 msgstr "Staršie ročníky"
 
 msgid "plugins.themes.gcass.footer.about"
-msgstr "Recenzovaný vedecký časopis vydávaný Univerzitou Pavla Jozefa Šafárika v Košiciach od roku 2007."
+msgstr "Recenzovaný vedecký časopis Prírodovedeckej fakulty Univerzity Pavla Jozefa Šafárika v Košiciach. Vychádza od roku 2007."
 
 msgid "plugins.themes.gcass.footer.journal"
 msgstr "Časopis"
@@ -418,3 +418,90 @@ msgstr "Podať článok"
 
 msgid "plugins.themes.gcass.facts.publisherValue"
 msgstr "Univerzita Pavla Jozefa Šafárika v Košiciach – Vydavateľstvo ŠafárikPress Univerzitnej knižnice UPJŠ"
+
+msgid "plugins.themes.gcass.footer.faculty"
+msgstr "Prírodovedecká fakulta"
+
+msgid "plugins.themes.gcass.facts.faculty"
+msgstr "Vychádza na"
+
+msgid "plugins.themes.gcass.facts.facultyValue"
+msgstr "Prírodovedecká fakulta Univerzity Pavla Jozefa Šafárika v Košiciach"
+
+msgid "plugins.themes.gcass.address"
+msgstr "Geographia Cassoviensis\nÚstav geografie\nPrírodovedecká fakulta UPJŠ v Košiciach\nJesenná 5\n040 01 Košice\nSlovensko"
+
+msgid "plugins.themes.gcass.nav.home"
+msgstr "Domov"
+
+msgid "plugins.themes.gcass.nav.submitArticle"
+msgstr "Podať príspevok"
+
+msgid "plugins.themes.gcass.oa.kicker"
+msgstr "Otvorený prístup"
+
+msgid "plugins.themes.gcass.oa.title"
+msgstr "Otvorený prístup a licencia"
+
+msgid "plugins.themes.gcass.oa.text"
+msgstr "Všetky články časopisu Geographia Cassoviensis sú od zverejnenia voľne dostupné na webe. Každý ich môže bezplatne a bez registrácie čítať, sťahovať, tlačiť, zdieľať a citovať. Autori si ponechávajú autorské práva a časopisu udeľujú právo prvého zverejnenia. Články vychádzajú pod licenciou Creative Commons Uveďte pôvod – Neuvádzajte komerčne – Nespracovávajte 4.0 Medzinárodná (CC BY-NC-ND 4.0). Čo to znamená:"
+
+msgid "plugins.themes.gcass.oa.more"
+msgstr "Otvorený prístup, licencia a autorské práva"
+
+msgid "plugins.themes.gcass.oa.by.title"
+msgstr "Uveďte pôvod"
+
+msgid "plugins.themes.gcass.oa.by.text"
+msgstr "Pri každom použití treba uviesť autorov, názov článku, časopis a odkaz na zdroj (DOI)."
+
+msgid "plugins.themes.gcass.oa.nc.title"
+msgstr "Neuvádzajte komerčne"
+
+msgid "plugins.themes.gcass.oa.nc.text"
+msgstr "Článok nemožno použiť na komerčné účely, napríklad ho predávať alebo ním zarábať."
+
+msgid "plugins.themes.gcass.oa.nd.title"
+msgstr "Nespracovávajte"
+
+msgid "plugins.themes.gcass.oa.nd.text"
+msgstr "Článok možno šíriť iba v pôvodnej podobe, bez úprav, prekladov a iných odvodených diel."
+
+msgid "plugins.themes.gcass.oa.articleNote"
+msgstr "Článok môžete voľne čítať, sťahovať a šíriť s uvedením autorov a zdroja, nie na komerčné účely a bez úprav."
+
+msgid "plugins.themes.gcass.copyrightTitle"
+msgstr "Autorské práva a licencia"
+
+msgid "plugins.themes.gcass.copyrightLicence"
+msgstr "Články vychádzajú v otvorenom prístupe pod licenciou Creative Commons Uveďte pôvod – Neuvádzajte komerčne – Nespracovávajte 4.0 Medzinárodná (CC BY-NC-ND 4.0)."
+
+msgid "plugins.themes.gcass.privacyTitle"
+msgstr "Ochrana osobných údajov"
+
+msgid "plugins.themes.gcass.privacyShort"
+msgstr "Osobné údaje autorov, recenzentov a používateľov spracúvame len na účely redakčnej práce, recenzného konania a vydávania časopisu, v súlade s GDPR."
+
+msgid "plugins.themes.gcass.privacyMore"
+msgstr "Celé znenie ochrany osobných údajov"
+
+msgid "plugins.themes.gcass.citations"
+msgstr "Citácie"
+
+msgid "plugins.themes.gcass.citationsSource"
+msgstr "podľa databázy OpenAlex"
+
+msgid "plugins.themes.gcass.citedByTitle"
+msgstr "Citujúce publikácie · OpenAlex"
+
+msgid "plugins.themes.gcass.citedByNote"
+msgstr "Zdroj: OpenAlex – otvorená databáza vedeckých publikácií (údaje z Crossrefu a ďalších zdrojov)."
+
+msgid "plugins.themes.gcass.citationsSources"
+msgstr "(Crossref, DataCite, ORCID, PubMed, DOAJ, arXiv, Zenodo a inštitucionálne repozitáre)"
+
+msgid "plugins.themes.gcass.citedByShow"
+msgstr "Zobraziť citujúce práce ▾"
+
+msgid "plugins.themes.gcass.citedByHide"
+msgstr "Skryť citujúce práce ▴"

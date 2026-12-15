@@ -1,0 +1,513 @@
+msgid ""
+msgstr ""
+"Language: sk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+
+msgid "plugins.themes.gcass.name"
+msgstr "Geographia Cassoviensis"
+
+msgid "plugins.themes.gcass.description"
+msgstr "Odvodená téma (Predvolená téma) pre časopis Geographia Cassoviensis."
+
+msgid "plugins.themes.gcass.option.topbar.label"
+msgstr "Text horného pruhu"
+
+msgid "plugins.themes.gcass.option.topbar.description"
+msgstr "Názov inštitúcie v hornom pruhu hlavičky. Ak je prázdne, použije sa predvolený text témy."
+
+msgid "plugins.themes.gcass.option.subtitle.label"
+msgstr "Podtitul v hlavičke"
+
+msgid "plugins.themes.gcass.option.subtitle.description"
+msgstr "Krátky podtitul pod názvom časopisu v mapovej hlavičke. Ak je prázdne, použije sa predvolený text témy."
+
+msgid "plugins.themes.gcass.topbar"
+msgstr "Univerzita Pavla Jozefa Šafárika v Košiciach"
+
+msgid "plugins.themes.gcass.subtitle"
+msgstr "Vedecký časopis o geografii a regionálnom rozvoji"
+
+msgid "plugins.themes.gcass.languages"
+msgstr "Jazyk"
+
+msgid "plugins.themes.gcass.menu"
+msgstr "Menu"
+
+msgid "plugins.themes.gcass.search"
+msgstr "Hľadať"
+
+msgid "plugins.themes.gcass.home"
+msgstr "Domov"
+
+msgid "plugins.themes.gcass.archive"
+msgstr "Archív"
+
+msgid "plugins.themes.gcass.article"
+msgstr "Článok"
+
+msgid "plugins.themes.gcass.currentIssue"
+msgstr "Aktuálne číslo"
+
+msgid "plugins.themes.gcass.viewIssue"
+msgstr "Zobraziť číslo"
+
+msgid "plugins.themes.gcass.articlesInIssue"
+msgstr "Články v aktuálnom čísle"
+
+msgid "plugins.themes.gcass.volume"
+msgstr "Ročník"
+
+msgid "plugins.themes.gcass.number"
+msgstr "Číslo"
+
+msgid "plugins.themes.gcass.published"
+msgstr "Publikované"
+
+msgid "plugins.themes.gcass.pages"
+msgstr "Strany"
+
+msgid "plugins.themes.gcass.language"
+msgstr "Jazyk"
+
+msgid "plugins.themes.gcass.downloadPdf"
+msgstr "Stiahnuť PDF"
+
+msgid "plugins.themes.gcass.cite"
+msgstr "Citovať článok"
+
+msgid "plugins.themes.gcass.articleMenu"
+msgstr "Obsah stránky článku"
+
+msgid "plugins.themes.gcass.bibliographicDetails"
+msgstr "Bibliografické údaje"
+
+msgid "plugins.themes.gcass.license"
+msgstr "Licencia"
+
+msgid "plugins.themes.gcass.relatedArticles"
+msgstr "Súvisiace články"
+
+msgid "plugins.themes.gcass.citation"
+msgstr "Citácia článku"
+
+msgid "plugins.themes.gcass.exportCitation"
+msgstr "Exportovať citáciu"
+
+msgid "plugins.themes.gcass.abstract"
+msgstr "Abstrakt"
+
+msgid "plugins.themes.gcass.keywords"
+msgstr "Kľúčové slová"
+
+msgid "plugins.themes.gcass.references"
+msgstr "Referencie"
+
+msgid "plugins.themes.gcass.archiveTitle"
+msgstr "Archív čísel"
+
+msgid "plugins.themes.gcass.archiveLead"
+msgstr "Všetky publikované čísla na jednom mieste."
+
+msgid "plugins.themes.gcass.archiveSearch"
+msgstr "Vyhľadať v archíve"
+
+msgid "plugins.themes.gcass.filterYear"
+msgstr "Rok vydania"
+
+msgid "plugins.themes.gcass.allYears"
+msgstr "Všetky roky"
+
+msgid "plugins.themes.gcass.show"
+msgstr "Zobraziť"
+
+msgid "plugins.themes.gcass.issuesShown"
+msgstr "Zobrazené čísla: %d"
+
+
+msgid "plugins.themes.gcass.authorArticles"
+msgstr "Všetky články autora {$name}"
+
+msgid "plugins.themes.gcass.keywordArticles"
+msgstr "Články s kľúčovým slovom „{$keyword}“"
+
+msgid "plugins.themes.gcass.searchTitle"
+msgstr "Vyhľadávanie"
+
+msgid "plugins.themes.gcass.searchResultsFor"
+msgstr "Výsledky vyhľadávania: „{$term}“"
+
+msgid "plugins.themes.gcass.searchFor"
+msgstr "Hľadať výraz"
+
+msgid "plugins.themes.gcass.searchPlaceholder"
+msgstr "Hľadaný výraz"
+
+msgid "plugins.themes.gcass.advancedFilters"
+msgstr "Rozšírené vyhľadávanie"
+
+msgid "plugins.themes.gcass.dateFrom"
+msgstr "Publikované od"
+
+msgid "plugins.themes.gcass.dateTo"
+msgstr "Publikované do"
+
+msgid "plugins.themes.gcass.year"
+msgstr "Rok"
+
+msgid "plugins.themes.gcass.month"
+msgstr "Mesiac"
+
+msgid "plugins.themes.gcass.day"
+msgstr "Deň"
+
+msgid "plugins.themes.gcass.searchAuthor"
+msgstr "Autor"
+
+msgid "plugins.themes.gcass.searchResults"
+msgstr "Výsledky vyhľadávania"
+
+msgid "plugins.themes.gcass.resultsFound"
+msgstr "Nájdené články: {$count}"
+
+msgid "plugins.themes.gcass.noResults"
+msgstr "Nenašli sa žiadne články."
+
+msgid "plugins.themes.gcass.fullText"
+msgstr "plný text"
+
+msgid "plugins.themes.gcass.option.logoMode.label"
+msgstr "Logo v hlavičke"
+
+msgid "plugins.themes.gcass.option.logoMode.description"
+msgstr "Logo sa nahráva v Nastavenia › Webová stránka › Vzhľad › Logo. Bez nahraného loga sa zobrazí len textový názov."
+
+msgid "plugins.themes.gcass.option.logoMode.beside"
+msgstr "Logo vedľa názvu časopisu"
+
+msgid "plugins.themes.gcass.option.logoMode.logo"
+msgstr "Len logo (logo obsahuje názov časopisu)"
+
+msgid "plugins.themes.gcass.option.headerBackground.label"
+msgstr "Pozadie hlavičky"
+
+msgid "plugins.themes.gcass.option.headerBackground.description"
+msgstr "Pozadie pásu s názvom časopisu. Mapa je súčasťou témy; ak zvolíte vlastný obrázok, berie sa z Vzhľad › Obrázok domovskej stránky (logo tam nenahrávajte, patrí do poľa Logo)."
+
+msgid "plugins.themes.gcass.option.headerBackground.navy"
+msgstr "Tmavomodrá farba"
+
+msgid "plugins.themes.gcass.option.headerBackground.image"
+msgstr "Vlastný Obrázok domovskej stránky s tmavomodrým podsvietením"
+
+msgid "plugins.themes.gcass.option.headerBackground.map"
+msgstr "Mapa dodaná s témou, s tmavomodrým podsvietením (odporúčané)"
+
+msgid "plugins.themes.gcass.journalFacts"
+msgstr "Údaje o časopise"
+
+msgid "plugins.themes.gcass.facts.publisher"
+msgstr "Vydavateľ"
+
+msgid "plugins.themes.gcass.facts.issn"
+msgstr "ISSN"
+
+msgid "plugins.themes.gcass.facts.eissn"
+msgstr "eISSN"
+
+msgid "plugins.themes.gcass.facts.address"
+msgstr "Adresa redakcie"
+
+msgid "plugins.themes.gcass.facts.email"
+msgstr "E-mail"
+
+msgid "plugins.themes.gcass.archiveIssues.one"
+msgstr "{$count} číslo"
+
+msgid "plugins.themes.gcass.archiveIssues.few"
+msgstr "{$count} čísla"
+
+msgid "plugins.themes.gcass.archiveIssues.many"
+msgstr "{$count} čísel"
+
+msgid "plugins.themes.gcass.archiveExpandAll"
+msgstr "Rozbaliť všetky roky"
+
+msgid "plugins.themes.gcass.archiveCollapse"
+msgstr "Zbaliť staršie roky"
+
+msgid "plugins.themes.gcass.archiveIssueContents"
+msgstr "Obsah čísla"
+
+msgid "plugins.themes.gcass.archiveVolume"
+msgstr "Ročník {$volume}"
+
+# --- 1.0.7 ---
+
+msgid "plugins.themes.gcass.topbar.issnPrint"
+msgstr "ISSN {$issn} (print)"
+
+msgid "plugins.themes.gcass.topbar.issnOnline"
+msgstr "ISSN {$issn} (online)"
+
+msgid "plugins.themes.gcass.hero.kicker"
+msgstr "Recenzovaný vedecký časopis Prírodovedeckej fakulty UPJŠ · od roku 2007"
+
+msgid "plugins.themes.gcass.hero.volume"
+msgstr "Ročník {$volume}"
+
+msgid "plugins.themes.gcass.hero.toc"
+msgstr "Obsah čísla"
+
+msgid "plugins.themes.gcass.indexing.label"
+msgstr "Indexácia a hodnotenie"
+
+msgid "plugins.themes.gcass.indexing.since"
+msgstr "od roku {$year}"
+
+msgid "plugins.themes.gcass.indexing.sinceClarivate"
+msgstr "Clarivate, od roku {$year}"
+
+msgid "plugins.themes.gcass.footer.university"
+msgstr "Univerzita Pavla Jozefa Šafárika v Košiciach"
+
+msgid "plugins.themes.gcass.footer.publisher"
+msgstr "Vydavateľstvo ŠafárikPress Univerzitnej knižnice UPJŠ"
+
+msgid "plugins.themes.gcass.footer.ojs"
+msgstr "Časopis využíva systém <a href=\"https://pkp.sfu.ca/software/ojs/\">Open Journal Systems (OJS)</a>, otvorený softvér vyvinutý organizáciou <a href=\"https://pkp.sfu.ca/\">Public Knowledge Project (PKP)</a>."
+
+# --- 1.1.0 ---
+
+msgid "plugins.themes.gcass.home.aboutKicker"
+msgstr "Zameranie"
+
+msgid "plugins.themes.gcass.home.aboutTitle"
+msgstr "O časopise"
+
+msgid "plugins.themes.gcass.home.aboutFallback"
+msgstr "Geographia Cassoviensis je recenzovaný vedecký časopis Prírodovedeckej fakulty Univerzity Pavla Jozefa Šafárika v Košiciach, ktorý vychádza dvakrát ročne. Uverejňuje pôvodné a aktuálne výsledky výskumu z geografie a príbuzných disciplín."
+
+msgid "plugins.themes.gcass.home.aboutMore"
+msgstr "Viac o časopise"
+
+msgid "plugins.themes.gcass.home.periodicityLabel"
+msgstr "Periodicita"
+
+msgid "plugins.themes.gcass.home.periodicity"
+msgstr "2× ročne – 30. jún a 31. december"
+
+msgid "plugins.themes.gcass.home.reviewKicker"
+msgstr "Pre autorov"
+
+msgid "plugins.themes.gcass.home.reviewTitle"
+msgstr "Posudzovanie príspevkov"
+
+msgid "plugins.themes.gcass.home.guidelines"
+msgstr "Pokyny pre autorov"
+
+msgid "plugins.themes.gcass.home.step1.title"
+msgstr "Odoslanie"
+
+msgid "plugins.themes.gcass.home.step1.text"
+msgstr "Rukopis podľa šablóny zaslaný elektronicky redakcii."
+
+msgid "plugins.themes.gcass.home.step2.title"
+msgstr "Redakčné posúdenie"
+
+msgid "plugins.themes.gcass.home.step2.text"
+msgstr "Kontrola zamerania a formálnych náležitostí."
+
+msgid "plugins.themes.gcass.home.step3.title"
+msgstr "Recenzia"
+
+msgid "plugins.themes.gcass.home.step3.text"
+msgstr "Najmenej dvaja nezávislí recenzenti."
+
+msgid "plugins.themes.gcass.home.step4.title"
+msgstr "Rozhodnutie"
+
+msgid "plugins.themes.gcass.home.step4.text"
+msgstr "Rozhodnutie hlavného redaktora a úpravy autorov."
+
+msgid "plugins.themes.gcass.home.step5.title"
+msgstr "Prijatie"
+
+msgid "plugins.themes.gcass.home.step5.text"
+msgstr "Finálne prijatie a zaradenie do čísla."
+
+msgid "plugins.themes.gcass.submit"
+msgstr "Odoslať rukopis"
+
+msgid "plugins.themes.gcass.issue.whole"
+msgstr "Celé číslo"
+
+msgid "plugins.themes.gcass.issue.archiveButton"
+msgstr "Archív čísel"
+
+msgid "plugins.themes.gcass.issue.issuedOn"
+msgstr "Vydané {$date}"
+
+msgid "plugins.themes.gcass.issue.contents"
+msgstr "Obsah čísla"
+
+msgid "plugins.themes.gcass.issue.wholePdf"
+msgstr "Celé číslo (PDF)"
+
+msgid "plugins.themes.gcass.issue.facts"
+msgstr "Údaje o čísle"
+
+msgid "plugins.themes.gcass.issue.onlineIssn"
+msgstr "ISSN online"
+
+msgid "plugins.themes.gcass.archive.stats"
+msgstr "{$volumes} ročníkov · {$issues} čísel"
+
+msgid "plugins.themes.gcass.archive.latest"
+msgstr "Najnovšie čísla"
+
+msgid "plugins.themes.gcass.archive.current"
+msgstr "Aktuálne"
+
+msgid "plugins.themes.gcass.archive.older"
+msgstr "Staršie ročníky"
+
+msgid "plugins.themes.gcass.footer.about"
+msgstr "Recenzovaný vedecký časopis Prírodovedeckej fakulty Univerzity Pavla Jozefa Šafárika v Košiciach. Vychádza od roku 2007."
+
+msgid "plugins.themes.gcass.footer.journal"
+msgstr "Časopis"
+
+msgid "plugins.themes.gcass.footer.board"
+msgstr "Redakčná rada"
+
+msgid "plugins.themes.gcass.footer.ethics"
+msgstr "Etické zásady publikovania"
+
+msgid "plugins.themes.gcass.footer.openAccess"
+msgstr "Otvorený prístup a licencia"
+
+msgid "plugins.themes.gcass.footer.privacy"
+msgstr "Ochrana osobných údajov"
+
+msgid "plugins.themes.gcass.footer.authors"
+msgstr "Pre autorov"
+
+msgid "plugins.themes.gcass.footer.review"
+msgstr "Recenzné konanie"
+
+msgid "plugins.themes.gcass.footer.contact"
+msgstr "Kontakt"
+
+msgid "plugins.themes.gcass.footer.contactPage"
+msgstr "Kontakt na redakciu"
+
+msgid "plugins.themes.gcass.footer.portal"
+msgstr "Portál vedeckých časopisov UPJŠ"
+
+msgid "plugins.themes.gcass.hero.submitKicker"
+msgstr "Pre autorov"
+
+msgid "plugins.themes.gcass.hero.submitTitle"
+msgstr "Odoslať<br>rukopis"
+
+msgid "plugins.themes.gcass.hero.submitGo"
+msgstr "Podať článok"
+
+msgid "plugins.themes.gcass.facts.publisherValue"
+msgstr "Univerzita Pavla Jozefa Šafárika v Košiciach – Vydavateľstvo ŠafárikPress Univerzitnej knižnice UPJŠ"
+
+msgid "plugins.themes.gcass.footer.faculty"
+msgstr "Prírodovedecká fakulta"
+
+msgid "plugins.themes.gcass.facts.faculty"
+msgstr "Vychádza na"
+
+msgid "plugins.themes.gcass.facts.facultyValue"
+msgstr "Prírodovedecká fakulta Univerzity Pavla Jozefa Šafárika v Košiciach"
+
+msgid "plugins.themes.gcass.address"
+msgstr "Geographia Cassoviensis\nÚstav geografie\nPrírodovedecká fakulta UPJŠ v Košiciach\nJesenná 5\n040 01 Košice\nSlovensko"
+
+msgid "plugins.themes.gcass.nav.home"
+msgstr "Domov"
+
+msgid "plugins.themes.gcass.nav.submitArticle"
+msgstr "Podať príspevok"
+
+msgid "plugins.themes.gcass.oa.kicker"
+msgstr "Otvorený prístup"
+
+msgid "plugins.themes.gcass.oa.title"
+msgstr "Otvorený prístup a licencia"
+
+msgid "plugins.themes.gcass.oa.text"
+msgstr "Všetky články časopisu Geographia Cassoviensis sú od zverejnenia voľne dostupné na webe. Každý ich môže bezplatne a bez registrácie čítať, sťahovať, tlačiť, zdieľať a citovať. Autori si ponechávajú autorské práva a časopisu udeľujú právo prvého zverejnenia. Články vychádzajú pod licenciou Creative Commons Uveďte pôvod – Neuvádzajte komerčne – Nespracovávajte 4.0 Medzinárodná (CC BY-NC-ND 4.0). Čo to znamená:"
+
+msgid "plugins.themes.gcass.oa.more"
+msgstr "Otvorený prístup, licencia a autorské práva"
+
+msgid "plugins.themes.gcass.oa.by.title"
+msgstr "Uveďte pôvod"
+
+msgid "plugins.themes.gcass.oa.by.text"
+msgstr "Pri každom použití treba uviesť autorov, názov článku, časopis a odkaz na zdroj (DOI)."
+
+msgid "plugins.themes.gcass.oa.nc.title"
+msgstr "Neuvádzajte komerčne"
+
+msgid "plugins.themes.gcass.oa.nc.text"
+msgstr "Článok nemožno použiť na komerčné účely, napríklad ho predávať alebo ním zarábať."
+
+msgid "plugins.themes.gcass.oa.nd.title"
+msgstr "Nespracovávajte"
+
+msgid "plugins.themes.gcass.oa.nd.text"
+msgstr "Článok možno šíriť iba v pôvodnej podobe, bez úprav, prekladov a iných odvodených diel."
+
+msgid "plugins.themes.gcass.oa.articleNote"
+msgstr "Článok môžete voľne čítať, sťahovať a šíriť s uvedením autorov a zdroja, nie na komerčné účely a bez úprav."
+
+msgid "plugins.themes.gcass.copyrightTitle"
+msgstr "Autorské práva a licencia"
+
+msgid "plugins.themes.gcass.copyrightLicence"
+msgstr "Články vychádzajú v otvorenom prístupe pod licenciou Creative Commons Uveďte pôvod – Neuvádzajte komerčne – Nespracovávajte 4.0 Medzinárodná (CC BY-NC-ND 4.0)."
+
+msgid "plugins.themes.gcass.privacyTitle"
+msgstr "Ochrana osobných údajov"
+
+msgid "plugins.themes.gcass.privacyShort"
+msgstr "Osobné údaje autorov, recenzentov a používateľov spracúvame len na účely redakčnej práce, recenzného konania a vydávania časopisu, v súlade s GDPR."
+
+msgid "plugins.themes.gcass.privacyMore"
+msgstr "Celé znenie ochrany osobných údajov"
+
+msgid "plugins.themes.gcass.citations"
+msgstr "Citácie"
+
+msgid "plugins.themes.gcass.citationsSource"
+msgstr "podľa databázy OpenAlex"
+
+msgid "plugins.themes.gcass.citedByTitle"
+msgstr "Citujúce publikácie · OpenAlex"
+
+msgid "plugins.themes.gcass.citedByNote"
+msgstr "Zdroj: OpenAlex – otvorená databáza vedeckých publikácií (údaje z Crossrefu a ďalších zdrojov)."
+
+msgid "plugins.themes.gcass.citationsSources"
+msgstr "(Crossref, DataCite, ORCID, PubMed, DOAJ, arXiv, Zenodo a inštitucionálne repozitáre)"
+
+msgid "plugins.themes.gcass.citedByShow"
+msgstr "Zobraziť citujúce práce ▾"
+
+msgid "plugins.themes.gcass.citedByHide"
+msgstr "Skryť citujúce práce ▴"
+
+msgid "plugins.themes.gcTheme.name"
+msgstr "GC"
+
+msgid "plugins.themes.gcTheme.description"
+msgstr "Téma GC – rekonštrukcia verzie 1.3.0 témy Geographia Cassoviensis (15. 12. 2026), nainštalovaná vedľa pôvodnej."

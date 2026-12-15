@@ -253,7 +253,7 @@ msgid "plugins.themes.gcass.topbar.issnOnline"
 msgstr "ISSN {$issn} (online)"
 
 msgid "plugins.themes.gcass.hero.kicker"
-msgstr "Peer-reviewed scientific journal · since 2007"
+msgstr "Peer-reviewed journal of the Faculty of Science, UPJŠ · since 2007"
 
 msgid "plugins.themes.gcass.hero.volume"
 msgstr "Volume {$volume}"
@@ -288,7 +288,7 @@ msgid "plugins.themes.gcass.home.aboutTitle"
 msgstr "About the Journal"
 
 msgid "plugins.themes.gcass.home.aboutFallback"
-msgstr "Geographia Cassoviensis is a peer-reviewed scientific journal published twice a year by Pavol Jozef Šafárik University in Košice. It publishes original and current research results in geography and related disciplines."
+msgstr "Geographia Cassoviensis is a peer-reviewed scientific journal of the Faculty of Science, Pavol Jozef Šafárik University in Košice, published twice a year. It publishes original and current research results in geography and related disciplines."
 
 msgid "plugins.themes.gcass.home.aboutMore"
 msgstr "More about the journal"
@@ -375,7 +375,7 @@ msgid "plugins.themes.gcass.archive.older"
 msgstr "Earlier volumes"
 
 msgid "plugins.themes.gcass.footer.about"
-msgstr "Peer-reviewed scientific journal published by Pavol Jozef Šafárik University in Košice since 2007."
+msgstr "Peer-reviewed scientific journal of the Faculty of Science, Pavol Jozef Šafárik University in Košice. Published since 2007."
 
 msgid "plugins.themes.gcass.footer.journal"
 msgstr "Journal"
@@ -418,3 +418,90 @@ msgstr "Start submission"
 
 msgid "plugins.themes.gcass.facts.publisherValue"
 msgstr "Pavol Jozef Šafárik University in Košice – ŠafárikPress Publishing House of the University Library, UPJŠ"
+
+msgid "plugins.themes.gcass.footer.faculty"
+msgstr "Faculty of Science"
+
+msgid "plugins.themes.gcass.facts.faculty"
+msgstr "Published at"
+
+msgid "plugins.themes.gcass.facts.facultyValue"
+msgstr "Faculty of Science, Pavol Jozef Šafárik University in Košice"
+
+msgid "plugins.themes.gcass.address"
+msgstr "Geographia Cassoviensis\nInstitute of Geography\nFaculty of Science, Pavol Jozef Šafárik University in Košice\nJesenná 5\n040 01 Košice\nSlovakia"
+
+msgid "plugins.themes.gcass.nav.home"
+msgstr "Home"
+
+msgid "plugins.themes.gcass.nav.submitArticle"
+msgstr "Submit an article"
+
+msgid "plugins.themes.gcass.oa.kicker"
+msgstr "Open access"
+
+msgid "plugins.themes.gcass.oa.title"
+msgstr "Open access and licence"
+
+msgid "plugins.themes.gcass.oa.text"
+msgstr "All articles in Geographia Cassoviensis are freely available online from the moment of publication. Anyone can read, download, print, share and cite them free of charge and without registration. Authors retain copyright and grant the journal the right of first publication. Articles are published under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International licence (CC BY-NC-ND 4.0). What this means:"
+
+msgid "plugins.themes.gcass.oa.more"
+msgstr "Open access, licence and copyright"
+
+msgid "plugins.themes.gcass.oa.by.title"
+msgstr "Attribution"
+
+msgid "plugins.themes.gcass.oa.by.text"
+msgstr "Every use must credit the authors, the article title, the journal and a link to the source (DOI)."
+
+msgid "plugins.themes.gcass.oa.nc.title"
+msgstr "NonCommercial"
+
+msgid "plugins.themes.gcass.oa.nc.text"
+msgstr "The article may not be used for commercial purposes, such as selling it or earning money from it."
+
+msgid "plugins.themes.gcass.oa.nd.title"
+msgstr "NoDerivatives"
+
+msgid "plugins.themes.gcass.oa.nd.text"
+msgstr "The article may be shared only in its original form, without changes, translations or other derivative works."
+
+msgid "plugins.themes.gcass.oa.articleNote"
+msgstr "You may freely read, download and share the article with credit to the authors and the source, for non-commercial purposes and without changes."
+
+msgid "plugins.themes.gcass.copyrightTitle"
+msgstr "Copyright and licence"
+
+msgid "plugins.themes.gcass.copyrightLicence"
+msgstr "Articles are published in open access under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International licence (CC BY-NC-ND 4.0)."
+
+msgid "plugins.themes.gcass.privacyTitle"
+msgstr "Privacy statement"
+
+msgid "plugins.themes.gcass.privacyShort"
+msgstr "We process the personal data of authors, reviewers and users only for editorial work, peer review and publishing the journal, in accordance with the GDPR."
+
+msgid "plugins.themes.gcass.privacyMore"
+msgstr "Full privacy statement"
+
+msgid "plugins.themes.gcass.citations"
+msgstr "Citations"
+
+msgid "plugins.themes.gcass.citationsSource"
+msgstr "according to OpenAlex"
+
+msgid "plugins.themes.gcass.citedByTitle"
+msgstr "Citing publications · OpenAlex"
+
+msgid "plugins.themes.gcass.citedByNote"
+msgstr "Source: OpenAlex – an open index of scholarly works (data from Crossref and other sources)."
+
+msgid "plugins.themes.gcass.citationsSources"
+msgstr "(Crossref, DataCite, ORCID, PubMed, DOAJ, arXiv, Zenodo and institutional repositories)"
+
+msgid "plugins.themes.gcass.citedByShow"
+msgstr "Show citing works ▾"
+
+msgid "plugins.themes.gcass.citedByHide"
+msgstr "Hide citing works ▴"

@@ -4,7 +4,8 @@
  * Journal home page (overrides templates/frontend/pages/indexJournal.tpl).
  * 1.1.0 (GC2 design, no sidebar): current issue (cover + numbered articles), about the journal
  * (grey band: journal summary + journal details), review process in five steps.
- * Highlights, announcements and additional content stay supported.
+ * 1.2.0: SCImago widget, open access + CC BY-NC-ND section; additional content not shown.
+ * Highlights and announcements stay supported.
  *}
 {include file="frontend/components/header.tpl" pageTitleTranslated=$currentJournal->getLocalizedName()}
 
@@ -39,6 +40,12 @@
 				{/if}
 			</div>
 			<p class="gc-home__about-more"><a class="gc-link-line" href="{url page="about"}">{translate key="plugins.themes.gcass.home.aboutMore"} <span aria-hidden="true">→</span></a></p>
+			{* 1.2.0: SCImago Journal & Country Rank widget (official embed) *}
+			{if $gcScimagoId}
+				<p class="gc-scimago">
+					<a href="https://www.scimagojr.com/journalsearch.php?q={$gcScimagoId|escape:"url"}&amp;tip=sid&amp;exact=no" title="SCImago Journal &amp; Country Rank" target="_blank" rel="noopener"><img src="https://www.scimagojr.com/journal_img.php?id={$gcScimagoId|escape:"url"}" alt="SCImago Journal &amp; Country Rank" width="200" height="200" loading="lazy"></a>
+				</p>
+			{/if}
 		</div>
 		<div class="gc-home__facts">
 			<dl class="gc-facts-table">
@@ -87,11 +94,25 @@
 		</ol>
 	</section>
 
-	{if $additionalHomeContent}
-		<div class="additional_content">
-			{$additionalHomeContent}
+	{* 1.2.0: open access and the CC BY-NC-ND 4.0 licence explained *}
+	<section class="gc-home__oa" aria-labelledby="gc-oa-title">
+		<div class="gc-home__oa-text">
+			<p class="gc-kicker">{translate key="plugins.themes.gcass.oa.kicker"}</p>
+			<h2 class="gc-h2" id="gc-oa-title">{translate key="plugins.themes.gcass.oa.title"}</h2>
+			<p>{translate key="plugins.themes.gcass.oa.text"}</p>
+			<p class="gc-home__oa-badges">
+				<span class="gc-oa-badge"><span class="gc-oa-badge__lock" aria-hidden="true"></span>Open Access</span>
+				<a class="gc-cc-badge" href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.{if $gcLang == 'sk'}sk{else}en{/if}" target="_blank" rel="license noopener"><img src="https://licensebuttons.net/l/by-nc-nd/4.0/88x31.png" alt="CC BY-NC-ND 4.0" width="88" height="31" loading="lazy"></a>
+			</p>
+			<p class="gc-home__oa-more"><a class="gc-link-line" href="{url page="otvoreny-pristup"}">{translate key="plugins.themes.gcass.oa.more"} <span aria-hidden="true">→</span></a></p>
 		</div>
-	{/if}
+		<ul class="gc-licence">
+			<li class="gc-licence__item"><span class="gc-licence__code">BY</span><span class="gc-licence__title">{translate key="plugins.themes.gcass.oa.by.title"}</span><span class="gc-licence__text">{translate key="plugins.themes.gcass.oa.by.text"}</span></li>
+			<li class="gc-licence__item"><span class="gc-licence__code">NC</span><span class="gc-licence__title">{translate key="plugins.themes.gcass.oa.nc.title"}</span><span class="gc-licence__text">{translate key="plugins.themes.gcass.oa.nc.text"}</span></li>
+			<li class="gc-licence__item"><span class="gc-licence__code">ND</span><span class="gc-licence__title">{translate key="plugins.themes.gcass.oa.nd.title"}</span><span class="gc-licence__text">{translate key="plugins.themes.gcass.oa.nd.text"}</span></li>
+		</ul>
+	</section>
+	{* "Additional content" from the settings is not shown: the about band above replaces it (1.2.0) *}
 </div><!-- .page -->
 
 {include file="frontend/components/footer.tpl"}

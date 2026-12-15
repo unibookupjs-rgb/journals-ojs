@@ -27,7 +27,9 @@
 {/if}
 {capture assign="gcDetailsHook"}{call_hook name="Templates::Article::Details"}{/capture}
 {assign var="gcHasCitation" value=($gcDetailsHook && strpos($gcDetailsHook, 'gc-citation') !== false)}
-{assign var="gcHasLicense" value=($currentContext->getLocalizedData('licenseTerms') || $publication->getData('licenseUrl'))}
+{* 1.2.0: licence of the article, or the journal's default licence (Distribution › Licence) *}
+{assign var="gcLicenseUrl" value=$publication->getData('licenseUrl')|default:$currentContext->getData('licenseUrl')}
+{assign var="gcHasLicense" value=($currentContext->getLocalizedData('licenseTerms') || $gcLicenseUrl)}
 {assign var="gcHasSimilar" value=($gcArticlePageFooter && strpos($gcArticlePageFooter, 'articlesBySimilarityList') !== false)}
 
 <article class="obj_article_details gc-article">
@@ -132,8 +134,76 @@
 					<dt>{translate key="doi.readerDisplayName"}</dt>
 					<dd class="value"><a href="{$doiUrl}">{$doiUrl}</a></dd>
 				</div>
+				{assign var="gcDoi" value=$doiObject->getData('doi')}
 			{/if}
 		</dl>
+		{* 1.3.0: citations from OpenAlex in their own row under the article details – count, what OpenAlex draws on,
+		   and an expandable list of citing works (loaded in the browser from api.openalex.org by the article DOI) *}
+		{if $gcDoi}
+			<div class="gc-cites" data-doi="{$gcDoi|escape}" data-show="{translate|escape key="plugins.themes.gcass.citedByShow"}" data-hide="{translate|escape key="plugins.themes.gcass.citedByHide"}">
+				<h2 class="gc-cites__label">{translate key="plugins.themes.gcass.citations"}</h2>
+				<div class="gc-cites__row">
+					<button type="button" class="gc-cites__n" aria-expanded="false" aria-controls="gc-citedby" disabled><span class="gc-cites__num">…</span><span class="gc-cites-arrow" aria-hidden="true"></span></button>
+					<span class="gc-cites__db"><strong>{translate key="plugins.themes.gcass.citationsSource"}</strong><span class="gc-cites__src">{translate key="plugins.themes.gcass.citationsSources"}</span></span>
+					<button type="button" class="gc-cites__toggle" aria-expanded="false" aria-controls="gc-citedby" hidden></button>
+				</div>
+				<div class="gc-citedby" id="gc-citedby" hidden>
+					<h3 class="gc-citedby__title">{translate key="plugins.themes.gcass.citedByTitle"}</h3>
+					<ol class="gc-citedby__list"></ol>
+				</div>
+			</div>
+			<script>
+			(function () {
+				var root = document.querySelector('.gc-cites');
+				if (!root || !window.fetch) { return; }
+				var nBtn = root.querySelector('.gc-cites__n');
+				var num = root.querySelector('.gc-cites__num');
+				var tBtn = root.querySelector('.gc-cites__toggle');
+				var box = root.querySelector('.gc-citedby');
+				var list = root.querySelector('.gc-citedby__list');
+				var mail = '{$gcContactEmail|escape:"javascript"}';
+				var q = mail ? '&mailto=' + encodeURIComponent(mail) : '';
+				var api = 'https://api.openalex.org/works';
+				function fail() { num.textContent = '–'; }
+				function setOpen(open) {
+					if (open) { box.removeAttribute('hidden'); } else { box.setAttribute('hidden', ''); }
+					nBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+					tBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+					tBtn.textContent = root.getAttribute(open ? 'data-hide' : 'data-show');
+				}
+				fetch(api + '/doi:' + encodeURI(root.getAttribute('data-doi')) + '?select=id,cited_by_count' + q)
+					.then(function (r) { return r.ok ? r.json() : null; })
+					.then(function (w) {
+						if (!w || typeof w.cited_by_count !== 'number') { return fail(); }
+						num.textContent = String(w.cited_by_count);
+						if (!w.cited_by_count) { return; }
+						var id = String(w.id).split('/').pop();
+						return fetch(api + '?filter=cites:' + id + '&per-page=100&sort=publication_year:desc&select=display_name,doi,id,publication_year,authorships,primary_location' + q)
+							.then(function (r) { return r.ok ? r.json() : null; })
+							.then(function (c) {
+								if (!c || !c.results || !c.results.length) { return; }
+								c.results.forEach(function (x) {
+									var li = document.createElement('li');
+									var a = document.createElement('a');
+									a.href = x.doi || x.id; a.target = '_blank'; a.rel = 'noopener';
+									a.textContent = x.display_name || x.doi || x.id;
+									var names = (x.authorships || []).map(function (au) { return au.author && au.author.display_name; }).filter(Boolean);
+									var src = x.primary_location && x.primary_location.source ? x.primary_location.source.display_name : '';
+									var meta = document.createElement('span');
+									meta.className = 'gc-citedby__meta';
+									meta.textContent = [names.slice(0, 3).join(', ') + (names.length > 3 ? ' et al.' : ''), src, x.publication_year].filter(Boolean).join(' · ');
+									li.appendChild(a); li.appendChild(meta); list.appendChild(li);
+								});
+								nBtn.disabled = false; nBtn.classList.add('is-ready');
+								tBtn.removeAttribute('hidden');
+								setOpen(false);
+								nBtn.addEventListener('click', function () { setOpen(box.hasAttribute('hidden')); });
+								tBtn.addEventListener('click', function () { setOpen(box.hasAttribute('hidden')); });
+							});
+					}).catch(fail);
+			})();
+			</script>
+		{/if}
 	</header>
 
 	<div class="row gc-article__body">
@@ -378,6 +448,15 @@
 			{if $gcHasLicense}
 				<section class="item copyright" id="gc-license">
 					<h2 class="label">{translate key="plugins.themes.gcass.license"}</h2>
+					<p class="gc-oa-badge gc-oa-badge--small"><span class="gc-oa-badge__lock" aria-hidden="true"></span>Open Access</p>
+					{if !$publication->getData('licenseUrl') && $gcLicenseUrl}
+						{if $gcLicenseUrl|regex_replace:'#.*by-nc-nd/4\.0.*#':'GC_CC' == 'GC_CC'}
+							<a href="{$gcLicenseUrl|escape}" rel="license" class="gc-cc-badge"><img src="https://licensebuttons.net/l/by-nc-nd/4.0/88x31.png" alt="CC BY-NC-ND 4.0" width="88" height="31"></a>
+							<p class="gc-license-note">{translate key="plugins.themes.gcass.oa.articleNote"}</p>
+						{else}
+							<p><a href="{$gcLicenseUrl|escape}" rel="license">{$gcLicenseUrl|escape}</a></p>
+						{/if}
+					{/if}
 					{if $publication->getData('licenseUrl')}
 						{if $ccLicenseBadge}
 							{if $publication->getLocalizedData('copyrightHolder')}

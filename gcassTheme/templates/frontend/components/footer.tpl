@@ -21,8 +21,10 @@
 
 	{* Sidebars *}
 	{if empty($isFullWidth)}
-		{capture assign="sidebarCode"}{call_hook name="Templates::Common::Sidebar"}{/capture}
-		{if $sidebarCode}
+		{* 1.2.0: section menu (About the Journal / For Authors …) at the top of the right column *}
+		{capture assign="gcSectionNavCode"}{load_menu name="primary" id="gcSectionNav" path="frontend/components/gcSectionNav.tpl"}{/capture}
+		{capture assign="sidebarCode"}{$gcSectionNavCode}{call_hook name="Templates::Common::Sidebar"}{/capture}
+		{if $sidebarCode|strip:''}
 			<div class="pkp_structure_sidebar left" role="complementary">
 				{$sidebarCode}
 			</div><!-- pkp_sidebar.left -->
@@ -40,11 +42,15 @@
 		<div class="gc-footer-col gc-footer-col--about">
 			<h2 class="gc-footer-col__title">{$currentJournal->getLocalizedName()|default:$siteTitle|escape}</h2>
 			<p>{translate key="plugins.themes.gcass.footer.about"}</p>
-			<a class="gc-footer-logo" href="https://www.upjs.sk/"><img src="{$gcThemeUrl}/images/{if $gcLang == 'en'}logo-upjs-en.png{else}logo-upjs-sk.png{/if}" alt="{translate|escape key="plugins.themes.gcass.footer.university"}" width="216" height="50"></a>
+			<div class="gc-footer-logos">
+				<a class="gc-footer-logo" href="https://www.upjs.sk/"><img src="{$gcThemeUrl}/images/{if $gcLang == 'en'}logo-upjs-en.png{else}logo-upjs-sk.png{/if}" alt="{translate|escape key="plugins.themes.gcass.footer.university"}" width="216" height="50"></a>
+				<a class="gc-footer-logo gc-footer-logo--faculty" href="https://www.upjs.sk/prirodovedecka-fakulta/"><img src="{$gcThemeUrl}/images/{if $gcLang == 'en'}logo-prif-en.png{else}logo-prif-sk.png{/if}" alt="{translate|escape key="plugins.themes.gcass.facts.facultyValue"}" width="216" height="46"></a>
+			</div>
 		</div>
 		<div class="gc-footer-col">
 			<h2 class="gc-footer-col__title">{translate key="plugins.themes.gcass.footer.journal"}</h2>
 			<ul>
+				<li><a href="{url page="about"}">{translate key="plugins.themes.gcass.home.aboutTitle"}</a></li>
 				<li><a href="{url page="issue" op="current"}">{translate key="plugins.themes.gcass.currentIssue"}</a></li>
 				<li><a href="{url page="issue" op="archive"}">{translate key="plugins.themes.gcass.archive"}</a></li>
 				<li><a href="{url page="redakcna-rada"}">{translate key="plugins.themes.gcass.footer.board"}</a></li>
@@ -60,12 +66,13 @@
 				<li><a href="{url page="instructions"}">{translate key="plugins.themes.gcass.home.guidelines"}</a></li>
 				<li><a href="{url page="recenzne-konanie"}">{translate key="plugins.themes.gcass.footer.review"}</a></li>
 				<li><a href="{url page="about" op="submissions"}">{translate key="plugins.themes.gcass.submit"}</a></li>
+				<li><a href="{url page="submission"}">{translate key="plugins.themes.gcass.nav.submitArticle"}</a></li>
 			</ul>
 		</div>
 		<div class="gc-footer-col">
 			<h2 class="gc-footer-col__title">{translate key="plugins.themes.gcass.footer.contact"}</h2>
-			{if $currentJournal && $currentJournal->getData('mailingAddress')}
-				<p>{$currentJournal->getData('mailingAddress')|escape|nl2br}</p>
+			{if $gcMailingAddress}
+				<p>{$gcMailingAddress|escape|nl2br}</p>
 			{/if}
 			{if $currentJournal && $currentJournal->getData('contactEmail')}
 				<p><a href="mailto:{$currentJournal->getData('contactEmail')|escape}">{$currentJournal->getData('contactEmail')|escape}</a></p>
@@ -82,7 +89,7 @@
 
 	<div class="gc-footer-bar">
 		<div class="gc-container gc-footer-bar__inner">
-			<p class="gc-footer-bar__org">{translate key="plugins.themes.gcass.footer.university"} – {translate key="plugins.themes.gcass.footer.publisher"}</p>
+			<p class="gc-footer-bar__org">{translate key="plugins.themes.gcass.footer.university"} · {translate key="plugins.themes.gcass.footer.faculty"} – {translate key="plugins.themes.gcass.footer.publisher"}</p>
 			<p class="gc-footer-bar__ojs">{translate key="plugins.themes.gcass.footer.ojs"}</p>
 		</div>
 	</div>

@@ -5,10 +5,16 @@ Vydavateľstvo ŠafárikPress Univerzitnej knižnice UPJŠ.
 
 | Priečinok | Téma | Kde sa používa | Verzia |
 |---|---|---|---|
-| `upjsPortalTheme/` | Portál vedeckých časopisov UPJŠ | hlavná stránka portálu (celý web) | 1.0.1 |
-| `gcassTheme/` | Geographia Cassoviensis | časopis GC | 1.1.2 – **historická, na portáli beží 1.3.0** (doplniť) |
+| `upjsPortalTheme/` | Portál vedeckých časopisov UPJŠ | hlavná stránka portálu (celý web) | 1.0.1 – zhodná so serverom |
+| `gcTheme/` | **GC** | **aktívna téma časopisu Geographia Cassoviensis** (od 15. 12. 2026) | 1.3.0 – rekonštrukcia |
+| `gcassTheme/` | Geographia Cassoviensis | pôvodná téma GC, na serveri nainštalovaná, ale nepoužívaná (záloha) | 1.3.0 – rekonštrukcia |
+| `gc-styl-casopisu/gcass.css` | štýl časopisu GC | *Nastavenia › Webová stránka › Vzhľad › Štýl časopisu* | 1.3.0 – zhodný so serverom |
 
-Obsah priečinkov je presne to, čo je nainštalované v `plugins/themes/` na journals.upjs.sk.
+`gcTheme` a `gcassTheme` majú rovnaké šablóny, texty a správanie; líšia sa len priečinkom, triedou
+a zobrazeným názvom. Ako sa verzia 1.3.0 zrekonštruovala a čo je overené: `docs/GC-1.3.0-REKONSTRUKCIA.md`
+(šablóny, texty, CSS, JS a písma sú bajtovo zhodné so serverom; `GcassThemePlugin.php` server nevydáva, je rekonštruovaný).
+
+Návrat na pôvodnú tému GC: *Vzhľad › Téma* → „Geographia Cassoviensis“ → Uložiť.
 
 ## Automatická kontrola zmien v OJS
 

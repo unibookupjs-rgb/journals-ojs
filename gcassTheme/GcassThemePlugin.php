@@ -13,6 +13,17 @@
  *
  * All visual styling lives in the journal style sheet (gcass.css) uploaded in
  * Settings > Website > Appearance > Journal style sheet.
+ *
+ * 1.2.0: primary menu with a Home link and parent pages (gcPrimaryMenu.tpl), section menu
+ *        at the top of the right column (gcSectionNav.tpl, $gcUrlBase + $gcNavKey),
+ *        SCImago widget and open access section on the home page, Faculty of Science
+ *        in the journal details and the footer.
+ * 1.2.2: submissions page with "Copyright and licence" and a short privacy note.
+ * 1.3.0: citations from OpenAlex under the article details (loaded in the browser).
+ *
+ * RECONSTRUCTION NOTE (2026-12-15): this PHP file is not publicly readable on the server.
+ * It was rebuilt from version 1.1.2 plus the template variables required by the
+ * 1.3.0 templates and the behaviour observed on journals.upjs.sk/index.php/gcass.
  */
 
 namespace APP\plugins\themes\gcassTheme;
@@ -45,6 +56,9 @@ class GcassThemePlugin extends ThemePlugin
 
     /** 1.1.0: custom pages (Navigation menu > custom page path) shown without the sidebar */
     public const FULL_WIDTH_PAGES = ['redakcna-rada', 'editorial-board'];
+
+    /** 1.2.0: SCImago Journal & Country Rank id of Geographia Cassoviensis (home page widget) */
+    public const SCIMAGO_ID = '21100815425';
 
     /** 1.1.0: number of newest issues shown as covers at the top of the archive */
     public const ARCHIVE_LATEST = 6;
@@ -155,6 +169,12 @@ class GcassThemePlugin extends ThemePlugin
             'gcContactEmail' => $context ? trim((string) $context->getData('contactEmail')) : '',
             'gcIndexing' => self::INDEXING,
             'gcThemeUrl' => $request->getBaseUrl() . '/' . $this->getPluginPath(),
+            // 1.2.0: language of the page (sk/en), editorial office address in the page language,
+            // base URL and key of the current page for the menu and the section menu in the right column
+            'gcLang' => substr((string) Locale::getLocale(), 0, 2),
+            'gcMailingAddress' => $context ? $this->getMailingAddress($context) : '',
+            'gcUrlBase' => $this->getUrlBase($request),
+            'gcNavKey' => $this->getNavKey($request),
         ]);
 
         // 1.0.7: current issue circle in the banner (home page) – volume in Roman numerals
@@ -190,6 +210,8 @@ class GcassThemePlugin extends ThemePlugin
         if ($template === 'frontend/pages/indexJournal.tpl' && $context) {
             $templateMgr->assign('gcJournalFacts', $this->getJournalFacts($context));
             $templateMgr->assign('gcAboutText', (string) $context->getLocalizedData('description'));
+            // 1.2.0: SCImago widget under the journal text
+            $templateMgr->assign('gcScimagoId', self::SCIMAGO_ID);
         }
 
         // 1.1.0: issue page – volume in Roman numerals for the issue facts box
@@ -231,10 +253,12 @@ class GcassThemePlugin extends ThemePlugin
             $publisher = __('plugins.themes.gcass.facts.publisherValue');
         }
         $facts = [
+            // 1.2.0: faculty first (the journal is published at the Faculty of Science)
+            ['plugins.themes.gcass.facts.faculty', __('plugins.themes.gcass.facts.facultyValue'), 'text', 'faculty'],
             ['plugins.themes.gcass.facts.publisher', $publisher, 'text', 'publisher'],
             ['plugins.themes.gcass.facts.issn', trim((string) $context->getData('printIssn')), 'text', 'issn'],
             ['plugins.themes.gcass.facts.eissn', trim((string) $context->getData('onlineIssn')), 'text', 'issn'],
-            ['plugins.themes.gcass.facts.address', trim((string) $context->getData('mailingAddress')), 'text', 'address'],
+            ['plugins.themes.gcass.facts.address', $this->getMailingAddress($context), 'text', 'address'],
             ['plugins.themes.gcass.facts.email', trim((string) $context->getData('contactEmail')), 'email', 'email'],
         ];
         $out = [];
@@ -244,6 +268,53 @@ class GcassThemePlugin extends ThemePlugin
             }
         }
         return $out;
+    }
+
+    /**
+     * 1.2.0: editorial office address in the language of the page. The OJS setting
+     * (Journal > Contact > Mailing address) is not multilingual, so the theme's localized
+     * address is used; the OJS setting is the fallback.
+     */
+    public function getMailingAddress($context): string
+    {
+        $address = __('plugins.themes.gcass.address');
+        if ($address === '' || $address === 'plugins.themes.gcass.address' || str_starts_with($address, '##')) {
+            $address = trim((string) $context->getData('mailingAddress'));
+        }
+        return $address;
+    }
+
+    /**
+     * 1.2.0: URL of the journal in the current language with a trailing slash
+     * (e.g. https://journals.upjs.sk/index.php/gcass/sk/). Menu item URLs minus this
+     * prefix give keys like "about", "about/submissions" or "redakcna-rada".
+     */
+    public function getUrlBase($request): string
+    {
+        $context = $request ? $request->getContext() : null;
+        if (!$context) {
+            return '';
+        }
+        $indexUrl = (string) $request->getDispatcher()->url($request, Application::ROUTE_PAGE, $context->getPath(), 'index');
+        $indexUrl = preg_replace('#[?\#].*$#', '', $indexUrl);
+        return rtrim((string) preg_replace('#/index$#', '', $indexUrl), '/') . '/';
+    }
+
+    /**
+     * 1.2.0: key of the current page, comparable with menu item URLs:
+     * "index" (home), "about", "about/contact", "issue/archive", custom page path …
+     */
+    public function getNavKey($request): string
+    {
+        if (!$request || !$request->getContext()) {
+            return '';
+        }
+        $page = (string) $request->getRequestedPage();
+        $op = (string) $request->getRequestedOp();
+        if ($page === '' || $page === 'index') {
+            return 'index';
+        }
+        return ($op === '' || $op === 'index') ? $page : $page . '/' . $op;
     }
 
     /**

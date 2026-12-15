@@ -58,7 +58,7 @@
 
 			{* Brand row (1.0.7): logo left · primary navigation and search right *}
 			{capture assign="primaryMenu"}
-				{load_menu name="primary" id="navigationPrimary" ulClass="pkp_navigation_primary"}
+				{load_menu name="primary" id="navigationPrimary" ulClass="pkp_navigation_primary" path="frontend/components/gcPrimaryMenu.tpl"}
 			{/capture}
 			<div class="gc-brandbar gc-navbar">
 				<div class="gc-container gc-brandbar__inner gc-navbar__inner">
