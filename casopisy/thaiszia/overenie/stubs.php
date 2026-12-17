@@ -10,7 +10,7 @@ namespace PKP\plugins {
         public function addStyle($n, $s, $a = []) { $this->styles[$n] = $s; }
         public function addScript($n, $s, $a = []) { $this->scripts[$n] = $s; }
         public function getOption($n) { return $GLOBALS['T_OPTIONS'][$n] ?? ($this->options[$n]['default'] ?? null); }
-        public function getLocalizedOption($n) { return $GLOBALS['T_OPTIONS'][$n] ?? null; }
+        public function getLocalizedOption($n) { $v = $this->getOption($n); if (!is_array($v)) { throw new \TypeError('getBestLocalizedData(): Argument #1 must be of type array'); } return $v[$GLOBALS['T_LOCALE'] ?? 'en'] ?? reset($v); } // like OJS 3.5
         public function getPluginPath() { return 'plugins/themes/thaisziaTheme'; }
     }
 }

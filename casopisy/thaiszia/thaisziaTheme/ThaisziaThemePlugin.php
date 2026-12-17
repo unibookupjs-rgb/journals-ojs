@@ -184,7 +184,9 @@ class ThaisziaThemePlugin extends ThemePlugin
 
     protected function localizedOptionOrDefault(string $option, string $localeKey): string
     {
-        $value = $this->getLocalizedOption($option);
+        // getLocalizedOption() throws a TypeError when the option was never saved (null instead of array)
+        $raw = $this->getOption($option);
+        $value = is_array($raw) ? $this->getLocalizedOption($option) : $raw;
         if (is_array($value)) {
             $value = reset($value);
         }

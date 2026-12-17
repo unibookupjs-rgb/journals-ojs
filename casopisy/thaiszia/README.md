@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Téma | `thaisziaTheme/` – v OJS „Thaiszia“ (podradená téma k predvolenej téme OJS) |
-| Verzia na serveri | **1.0.1** |
+| Verzia na serveri | **1.0.2** |
 | Stav časopisu | vypnutý (vidia ho len administrátori) |
 | Návrh | `navrh/Thaiszia-OJS-hlavna-stranka-v6.jpg` (schválený 17. 12. 2026) |
 
@@ -49,6 +49,11 @@ zoznam indexácií (BIOSIS, CAB Abstracts, Excerpta Botanica, Kew Record, Crossr
 Pozor: OJS má vlastný modifikátor `date_format`, ktorý používa formát PHP `date()` (`Y`), nie `%Y`.
 
 ## História
+
+- **1.0.2** (17. 12. 2026) – oprava: na titulke chýbal popis časopisu, údaje o čísle a štítok na hárku.
+  `getLocalizedOption()` v OJS 3.5 padá, keď voľba témy ešte nebola uložená, a OJS výnimku v háčiku
+  potichu zahodí. Stub v `overenie/` sa teraz správa ako OJS, takže test túto chybu zachytí.
+  Pozn.: po aktualizácii môže server ešte asi minútu bežať so starým PHP (OPcache).
 
 - **1.0.1** (17. 12. 2026) – oprava rozloženia horného pásika a riadku menu (prebíjali ich šírky
   z predvolenej témy), päta bez prázdneho stĺpca, rok v copyrighte, tlačidlá a hlásenia vo farbách Thaiszie.
