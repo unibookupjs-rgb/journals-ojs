@@ -1,0 +1,157 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "plugins.themes.thaiszia.name"
+msgstr "Thaiszia"
+
+msgid "plugins.themes.thaiszia.description"
+msgstr "Thaiszia – Journal of Botany: child theme of the Default theme in the herbarium-sheet design (dark green header, numbered table of contents)."
+
+msgid "plugins.themes.thaiszia.option.scopeTitle.label"
+msgstr "Headline on the home page"
+
+msgid "plugins.themes.thaiszia.option.scopeTitle.description"
+msgstr "Short headline above the journal summary. You can use <i> for italics. Leave empty for the default text."
+
+msgid "plugins.themes.thaiszia.option.firstYear.label"
+msgstr "Year of the first volume"
+
+msgid "plugins.themes.thaiszia.option.firstYear.description"
+msgstr "Shown in the facts strip on the home page."
+
+msgid "plugins.themes.thaiszia.option.indexing.label"
+msgstr "Indexed in"
+
+msgid "plugins.themes.thaiszia.option.indexing.description"
+msgstr "Databases shown in the sidebar, separated by commas."
+
+msgid "plugins.themes.thaiszia.title"
+msgstr "Thaiszia"
+
+msgid "plugins.themes.thaiszia.subtitle"
+msgstr "Journal of Botany"
+
+msgid "plugins.themes.thaiszia.kicker"
+msgstr "Botanical Garden · Pavol Jozef Šafárik University in Košice"
+
+msgid "plugins.themes.thaiszia.university"
+msgstr "Pavol Jozef Šafárik University in Košice"
+
+msgid "plugins.themes.thaiszia.garden"
+msgstr "Botanical Garden UPJŠ"
+
+msgid "plugins.themes.thaiszia.publisher"
+msgstr "Vydavateľstvo ŠafárikPress Univerzitnej knižnice UPJŠ"
+
+msgid "plugins.themes.thaiszia.print"
+msgstr "print"
+
+msgid "plugins.themes.thaiszia.doiPrefix"
+msgstr "DOI prefix"
+
+msgid "plugins.themes.thaiszia.languages"
+msgstr "Languages"
+
+msgid "plugins.themes.thaiszia.menu"
+msgstr "Menu"
+
+msgid "plugins.themes.thaiszia.searchPlaceholder"
+msgstr "Search articles, authors, taxa…"
+
+msgid "plugins.themes.thaiszia.portal"
+msgstr "Journals portal UPJŠ"
+
+msgid "plugins.themes.thaiszia.peerReviewed"
+msgstr "Peer-reviewed since 1991"
+
+msgid "plugins.themes.thaiszia.twoIssues"
+msgstr "Two issues per year"
+
+msgid "plugins.themes.thaiszia.home.scopeKicker"
+msgstr "Scope"
+
+msgid "plugins.themes.thaiszia.home.scopeTitle"
+msgstr "Plant diversity of Central Europe and the Carpathians — <i>documented, described, shared.</i>"
+
+msgid "plugins.themes.thaiszia.home.scopeText"
+msgstr "Thaiszia publishes original papers and short communications on vascular plants, bryophytes, lichens and fungi: floristics, taxonomy, chorology, phytosociology, ecology and the history of botany, with a focus on Central and Eastern Europe."
+
+msgid "plugins.themes.thaiszia.submit"
+msgstr "Submit a manuscript"
+
+msgid "plugins.themes.thaiszia.readCurrent"
+msgstr "Read the current issue"
+
+msgid "plugins.themes.thaiszia.tag.review"
+msgstr "Double-blind peer review"
+
+msgid "plugins.themes.thaiszia.tag.noFees"
+msgstr "No author fees"
+
+msgid "plugins.themes.thaiszia.pages"
+msgstr "pp."
+
+msgid "plugins.themes.thaiszia.facts"
+msgstr "Journal in numbers"
+
+msgid "plugins.themes.thaiszia.facts.volumes"
+msgstr "Volumes since {$year}"
+
+msgid "plugins.themes.thaiszia.facts.issues"
+msgstr "Issues per year"
+
+msgid "plugins.themes.thaiszia.facts.articles"
+msgstr "Articles in the current issue"
+
+msgid "plugins.themes.thaiszia.facts.doi"
+msgstr "Crossref DOI prefix"
+
+msgid "plugins.themes.thaiszia.facts.licence"
+msgstr "Open access licence"
+
+msgid "plugins.themes.thaiszia.block.journal"
+msgstr "Journal"
+
+msgid "plugins.themes.thaiszia.block.publisher"
+msgstr "Publisher"
+
+msgid "plugins.themes.thaiszia.block.issuedBy"
+msgstr "Issued by"
+
+msgid "plugins.themes.thaiszia.block.frequency"
+msgstr "Frequency"
+
+msgid "plugins.themes.thaiszia.block.oaText"
+msgstr "All articles are freely available under the {$licence} licence."
+
+msgid "plugins.themes.thaiszia.block.indexed"
+msgstr "Indexed in"
+
+msgid "plugins.themes.thaiszia.namesake.kicker"
+msgstr "The journal's namesake"
+
+msgid "plugins.themes.thaiszia.namesake.text"
+msgstr "Botanist and teacher who devoted his life to the flora of Košice and eastern Slovakia. The journal carries his name in recognition of his contribution to the botanical research of the region."
+
+msgid "plugins.themes.thaiszia.footer.about"
+msgstr "Journal of Botany published by the Botanical Garden of Pavol Jozef Šafárik University in Košice since 1991."
+
+msgid "plugins.themes.thaiszia.footer.journal"
+msgstr "Journal"
+
+msgid "plugins.themes.thaiszia.footer.board"
+msgstr "Editorial board"
+
+msgid "plugins.themes.thaiszia.footer.authors"
+msgstr "Authors"
+
+msgid "plugins.themes.thaiszia.footer.contact"
+msgstr "Contact"
+
+msgid "plugins.themes.thaiszia.footer.contactPage"
+msgstr "Contact page"
+
+msgid "plugins.themes.thaiszia.footer.ojs"
+msgstr "This journal uses Open Journal Systems (OJS), developed by the Public Knowledge Project (PKP)."

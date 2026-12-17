@@ -1,0 +1,9 @@
+/* Thaiszia theme fonts: Crimson Text (headings) and Inter (text), SIL OFL 1.1 – see fonts/OFL-*.txt.
+   Subset: Latin, Latin-1, Latin Extended-A/B, general punctuation. */
+@font-face{font-family:"Crimson Text";font-style:normal;font-weight:400;font-display:swap;src:url("../fonts/crimson-text-400.woff2") format("woff2")}
+@font-face{font-family:"Crimson Text";font-style:italic;font-weight:400;font-display:swap;src:url("../fonts/crimson-text-400-italic.woff2") format("woff2")}
+@font-face{font-family:"Crimson Text";font-style:normal;font-weight:600;font-display:swap;src:url("../fonts/crimson-text-600.woff2") format("woff2")}
+@font-face{font-family:"Inter";font-style:normal;font-weight:400;font-display:swap;src:url("../fonts/inter-400.woff2") format("woff2")}
+@font-face{font-family:"Inter";font-style:italic;font-weight:400;font-display:swap;src:url("../fonts/inter-400-italic.woff2") format("woff2")}
+@font-face{font-family:"Inter";font-style:normal;font-weight:500;font-display:swap;src:url("../fonts/inter-500.woff2") format("woff2")}
+@font-face{font-family:"Inter";font-style:normal;font-weight:600;font-display:swap;src:url("../fonts/inter-600.woff2") format("woff2")}

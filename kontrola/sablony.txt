@@ -20,3 +20,6 @@ gcTheme | frontend/pages/search.tpl | ojs | templates/frontend/pages/search.tpl
 gcTheme | plugins/generic/citationStyleLanguage/templates/citationblock.tpl | citationStyleLanguage | templates/citationblock.tpl
 gcTheme | frontend/pages/submissions.tpl | ojs | templates/frontend/pages/submissions.tpl
 gcTheme | frontend/pages/submissions.tpl | pkp-lib | templates/frontend/pages/submissions.tpl
+thaisziaTheme | frontend/components/footer.tpl | pkp-lib | templates/frontend/components/footer.tpl
+thaisziaTheme | frontend/components/header.tpl | pkp-lib | templates/frontend/components/header.tpl
+thaisziaTheme | frontend/pages/indexJournal.tpl | ojs | templates/frontend/pages/indexJournal.tpl

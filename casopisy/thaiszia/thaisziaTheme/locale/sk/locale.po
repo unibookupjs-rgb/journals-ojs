@@ -1,0 +1,157 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: sk\n"
+
+msgid "plugins.themes.thaiszia.name"
+msgstr "Thaiszia"
+
+msgid "plugins.themes.thaiszia.description"
+msgstr "Thaiszia – Journal of Botany: odvodená téma od Predvolenej témy v dizajne herbárového listu (tmavozelená hlavička, číslovaný obsah čísla)."
+
+msgid "plugins.themes.thaiszia.option.scopeTitle.label"
+msgstr "Nadpis na titulnej stránke"
+
+msgid "plugins.themes.thaiszia.option.scopeTitle.description"
+msgstr "Krátky nadpis nad popisom časopisu. Kurzívu označíte <i>. Ak pole necháte prázdne, použije sa predvolený text."
+
+msgid "plugins.themes.thaiszia.option.firstYear.label"
+msgstr "Rok prvého ročníka"
+
+msgid "plugins.themes.thaiszia.option.firstYear.description"
+msgstr "Zobrazuje sa v páse s údajmi na titulnej stránke."
+
+msgid "plugins.themes.thaiszia.option.indexing.label"
+msgstr "Indexované v"
+
+msgid "plugins.themes.thaiszia.option.indexing.description"
+msgstr "Databázy zobrazené v bočnom paneli, oddelené čiarkou."
+
+msgid "plugins.themes.thaiszia.title"
+msgstr "Thaiszia"
+
+msgid "plugins.themes.thaiszia.subtitle"
+msgstr "Journal of Botany"
+
+msgid "plugins.themes.thaiszia.kicker"
+msgstr "Botanická záhrada · Univerzita Pavla Jozefa Šafárika v Košiciach"
+
+msgid "plugins.themes.thaiszia.university"
+msgstr "Univerzita Pavla Jozefa Šafárika v Košiciach"
+
+msgid "plugins.themes.thaiszia.garden"
+msgstr "Botanická záhrada UPJŠ"
+
+msgid "plugins.themes.thaiszia.publisher"
+msgstr "Vydavateľstvo ŠafárikPress Univerzitnej knižnice UPJŠ"
+
+msgid "plugins.themes.thaiszia.print"
+msgstr "tlač"
+
+msgid "plugins.themes.thaiszia.doiPrefix"
+msgstr "DOI prefix"
+
+msgid "plugins.themes.thaiszia.languages"
+msgstr "Jazyky"
+
+msgid "plugins.themes.thaiszia.menu"
+msgstr "Menu"
+
+msgid "plugins.themes.thaiszia.searchPlaceholder"
+msgstr "Hľadať články, autorov, taxóny…"
+
+msgid "plugins.themes.thaiszia.portal"
+msgstr "Portál časopisov UPJŠ"
+
+msgid "plugins.themes.thaiszia.peerReviewed"
+msgstr "Recenzovaný od roku 1991"
+
+msgid "plugins.themes.thaiszia.twoIssues"
+msgstr "Dve čísla ročne"
+
+msgid "plugins.themes.thaiszia.home.scopeKicker"
+msgstr "Zameranie"
+
+msgid "plugins.themes.thaiszia.home.scopeTitle"
+msgstr "Rastlinná diverzita strednej Európy a Karpát — <i>zdokumentovaná, opísaná, sprístupnená.</i>"
+
+msgid "plugins.themes.thaiszia.home.scopeText"
+msgstr "Thaiszia uverejňuje pôvodné práce a krátke správy o cievnatých rastlinách, machorastoch, lišajníkoch a hubách: floristiku, taxonómiu, chorológiu, fytocenológiu, ekológiu a dejiny botaniky so zameraním na strednú a východnú Európu."
+
+msgid "plugins.themes.thaiszia.submit"
+msgstr "Odoslať rukopis"
+
+msgid "plugins.themes.thaiszia.readCurrent"
+msgstr "Aktuálne číslo"
+
+msgid "plugins.themes.thaiszia.tag.review"
+msgstr "Obojstranne anonymné recenzie"
+
+msgid "plugins.themes.thaiszia.tag.noFees"
+msgstr "Bez poplatkov pre autorov"
+
+msgid "plugins.themes.thaiszia.pages"
+msgstr "s."
+
+msgid "plugins.themes.thaiszia.facts"
+msgstr "Časopis v číslach"
+
+msgid "plugins.themes.thaiszia.facts.volumes"
+msgstr "Ročníkov od roku {$year}"
+
+msgid "plugins.themes.thaiszia.facts.issues"
+msgstr "Čísla ročne"
+
+msgid "plugins.themes.thaiszia.facts.articles"
+msgstr "Článkov v aktuálnom čísle"
+
+msgid "plugins.themes.thaiszia.facts.doi"
+msgstr "DOI prefix Crossref"
+
+msgid "plugins.themes.thaiszia.facts.licence"
+msgstr "Licencia otvoreného prístupu"
+
+msgid "plugins.themes.thaiszia.block.journal"
+msgstr "Časopis"
+
+msgid "plugins.themes.thaiszia.block.publisher"
+msgstr "Vydavateľ"
+
+msgid "plugins.themes.thaiszia.block.issuedBy"
+msgstr "Vydáva"
+
+msgid "plugins.themes.thaiszia.block.frequency"
+msgstr "Periodicita"
+
+msgid "plugins.themes.thaiszia.block.oaText"
+msgstr "Všetky články sú voľne dostupné pod licenciou {$licence}."
+
+msgid "plugins.themes.thaiszia.block.indexed"
+msgstr "Indexované v"
+
+msgid "plugins.themes.thaiszia.namesake.kicker"
+msgstr "Časopis nesie meno"
+
+msgid "plugins.themes.thaiszia.namesake.text"
+msgstr "Botanik a pedagóg, ktorý zasvätil život flóre Košíc a východného Slovenska. Časopis nesie jeho meno ako uznanie jeho prínosu k botanickému výskumu regiónu."
+
+msgid "plugins.themes.thaiszia.footer.about"
+msgstr "Botanický časopis, ktorý od roku 1991 vydáva Botanická záhrada Univerzity Pavla Jozefa Šafárika v Košiciach."
+
+msgid "plugins.themes.thaiszia.footer.journal"
+msgstr "Časopis"
+
+msgid "plugins.themes.thaiszia.footer.board"
+msgstr "Redakčná rada"
+
+msgid "plugins.themes.thaiszia.footer.authors"
+msgstr "Pre autorov"
+
+msgid "plugins.themes.thaiszia.footer.contact"
+msgstr "Kontakt"
+
+msgid "plugins.themes.thaiszia.footer.contactPage"
+msgstr "Kontaktná stránka"
+
+msgid "plugins.themes.thaiszia.footer.ojs"
+msgstr "Časopis používa systém Open Journal Systems (OJS), ktorý vyvíja Public Knowledge Project (PKP)."
