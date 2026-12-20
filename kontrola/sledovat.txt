@@ -2,4 +2,4 @@
 # VETVA: vývojová vetva PKP, v ktorej sa objavia opravy skôr, než vyjde verzia.
 # NASADENA_VERZIA: verzia OJS, ktorá beží na journals.upjs.sk (po aktualizácii OJS ju prepíšte).
 VETVA=stable-3_5_0
-NASADENA_VERZIA=3_5_0-5
+NASADENA_VERZIA=3_5_0-7
