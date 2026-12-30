@@ -333,3 +333,13 @@
 .gc-theme .gc-hero__title { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .gc-theme .gc-hero__kicker { margin-bottom: 8px; }
 .gc-theme .gc-hero__text { font-size: 17px; }
+
+/* ===== 2.7.0 – headings in Alegreya (chosen by the editor) ===== */
+.gc-theme { --thz-serif: "Alegreya", Georgia, "Times New Roman", serif; }
+.gc-theme .pkp_structure_main h1, .gc-theme .pkp_structure_main h2,
+.gc-theme .pkp_structure_main h3, .gc-theme .pkp_structure_main h4 { font-weight: 600; letter-spacing: 0; }
+
+/* 2.7.1: herbarium sheets further apart – the Botanical Garden label is not covered */
+.gc-theme .thz-sheet-back { left: 124px; top: 2px; transform: rotate(6deg); }
+.gc-theme .gc-hero__badge--submit.thz-sheet-badge:hover .thz-sheet-back { transform: rotate(8deg) translateX(4px); }
+.gc-theme .gc-hero__badge--submit.thz-sheet-badge { margin-right: 160px; }
