@@ -98,7 +98,7 @@ _a=_np.asarray(round_logo).astype(float); _m=_np.clip((255-_a[...,0])/255*1.6,0,
 cream=Image.new('RGBA',round_logo.size,(243,234,216,255)); cream.putalpha(Image.fromarray((_m*255).astype('uint8')))
 lgc=cream.resize((250,250),Image.LANCZOS); img.paste(lgc,(W-110-250,250),lgc)
 pl=plants(1320,1230,'#62785b'); img.paste(pl,(40,690),pl)
-for (tx,ty,ang) in [(556,1500,-7),(548,1200,5),(1062,1430,38)]:
+for (tx,ty,ang) in [(556,1500,-7),(548,1200,5),(965,1420,-30)]:
     t=Image.new('RGBA',(120,38),(227,155,95,160)).rotate(ang,expand=True); img.paste(t,(tx,ty),t)
 d=ImageDraw.Draw(img)
 lx,ly,lw_,lh=860,1660,420,200
