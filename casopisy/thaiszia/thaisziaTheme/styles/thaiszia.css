@@ -414,3 +414,7 @@
 .thz-theme .obj_issue_toc.thz-issue-toc .sections .section{margin:0;padding:0;border:0}
 .thz-theme .obj_issue_toc.thz-issue-toc .sections .section:before,.thz-theme .obj_issue_toc.thz-issue-toc .sections .section:after{display:none}
 .thz-theme .obj_issue_toc.thz-issue-toc .sections:not(:first-child){margin:8px 0 0;padding:0;border:0}
+/* 1.1.3 – link to the Lajos Thaisz page in the namesake band; issue page: section label aligned with the list */
+.thz-namesake__more{margin:12px 0 0;font-size:13.5px}
+.thz-theme .thz-namesake__more a{color:var(--thz-ink);text-decoration:none;border-bottom:2px solid var(--thz-gold);font-weight:500}
+.thz-theme .pkp_structure_main .obj_issue_toc.thz-issue-toc .thz-toc h2.thz-toc__section{margin-left:0;margin-right:0;padding-left:0}

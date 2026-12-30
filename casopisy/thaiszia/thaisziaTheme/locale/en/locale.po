@@ -133,7 +133,7 @@ msgid "plugins.themes.thaiszia.namesake.kicker"
 msgstr "The journal's namesake"
 
 msgid "plugins.themes.thaiszia.namesake.text"
-msgstr "Botanist and teacher who devoted his life to the flora of Košice and eastern Slovakia. The journal carries his name in recognition of his contribution to the botanical research of the region."
+msgstr "The founder of scientific botany in Košice. From 1907 to 1910 he headed the Košice branch of the Institute for Seed Control and studied the flora of the Abaúj-Torna district. The journal bears his name in remembrance of the work that laid the foundations of the knowledge of the flora of the region."
 
 msgid "plugins.themes.thaiszia.footer.about"
 msgstr "Journal of Botany published by the Botanical Garden of Pavol Jozef Šafárik University in Košice since 1991."
@@ -241,3 +241,7 @@ msgstr "Related articles"
 
 msgid "plugins.themes.thaiszia.volume"
 msgstr "Volume"
+
+# 1.1.3
+msgid "plugins.themes.thaiszia.namesake.more"
+msgstr "More about Lajos Thaisz"

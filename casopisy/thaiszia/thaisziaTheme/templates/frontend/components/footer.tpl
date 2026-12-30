@@ -65,7 +65,8 @@
 				<h2 class="thz-namesake__name">Lajos Thaisz</h2>
 				<p class="thz-namesake__years">1867 – 1937</p>
 			</div>
-			<p class="thz-namesake__text">{translate key="plugins.themes.thaiszia.namesake.text"}</p>
+			<div><p class="thz-namesake__text">{translate key="plugins.themes.thaiszia.namesake.text"}</p>
+				<p class="thz-namesake__more"><a href="{url page="lajos-thaisz"}">{translate key="plugins.themes.thaiszia.namesake.more"} <span aria-hidden="true">→</span></a></p></div>
 		</div>
 	</section>
 {/if}
@@ -85,7 +86,8 @@
 			<h2 class="thz-footer__h">{translate key="plugins.themes.thaiszia.footer.journal"}</h2>
 			<ul>
 				<li><a href="{url page="about"}">{translate key="about.aboutContext"}</a></li>
-				<li><a href="{url page="about" op="editorialMasthead"}">{translate key="plugins.themes.thaiszia.footer.board"}</a></li>
+				<li><a href="{url page="editorial-board"}">{translate key="plugins.themes.thaiszia.footer.board"}</a></li>
+				<li><a href="{url page="lajos-thaisz"}">Lajos Thaisz</a></li>
 				<li><a href="{url page="issue" op="current"}">{translate key="journal.currentIssue"}</a></li>
 				<li><a href="{url page="issue" op="archive"}">{translate key="navigation.archives"}</a></li>
 				<li><a href="{url page="announcement"}">{translate key="announcement.announcements"}</a></li>

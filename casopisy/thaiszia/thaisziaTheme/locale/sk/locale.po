@@ -133,7 +133,7 @@ msgid "plugins.themes.thaiszia.namesake.kicker"
 msgstr "Časopis nesie meno"
 
 msgid "plugins.themes.thaiszia.namesake.text"
-msgstr "Botanik a pedagóg, ktorý zasvätil život flóre Košíc a východného Slovenska. Časopis nesie jeho meno ako uznanie jeho prínosu k botanickému výskumu regiónu."
+msgstr "Zakladateľ vedeckej botaniky v Košiciach. V rokoch 1907 – 1910 viedol košickú pobočku Ústavu pre kontrolu osív a skúmal flóru Abovsko-turnianskej župy. Časopis nesie jeho meno na pamiatku práce, ktorá položila základy poznania flóry nášho regiónu."
 
 msgid "plugins.themes.thaiszia.footer.about"
 msgstr "Botanický časopis, ktorý od roku 1991 vydáva Botanická záhrada Univerzity Pavla Jozefa Šafárika v Košiciach."
@@ -241,3 +241,7 @@ msgstr "Súvisiace články"
 
 msgid "plugins.themes.thaiszia.volume"
 msgstr "Ročník"
+
+# 1.1.3
+msgid "plugins.themes.thaiszia.namesake.more"
+msgstr "Viac o Lajosovi Thaiszovi"

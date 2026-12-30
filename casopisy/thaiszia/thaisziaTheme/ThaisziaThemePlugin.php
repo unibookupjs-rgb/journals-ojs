@@ -43,7 +43,7 @@ class ThaisziaThemePlugin extends ThemePlugin
     ];
 
     /** Databases shown in the "Indexed in" block (editable in the theme options) */
-    public const DEFAULT_INDEXING = 'BIOSIS, CAB Abstracts, Excerpta Botanica, Kew Record, Crossref';
+    public const DEFAULT_INDEXING = 'Web of Science/BIOSIS, Scopus, CAB International, Excerpta Botanica, Kew Record';
 
     public function init()
     {

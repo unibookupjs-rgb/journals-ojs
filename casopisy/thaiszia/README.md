@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Téma | `thaisziaTheme/` – v OJS „Thaiszia“ (podradená téma k predvolenej téme OJS) |
-| Verzia na serveri | **1.1.2** |
+| Verzia na serveri | **1.1.3** |
 | Stav časopisu | vypnutý (vidia ho len administrátori) |
 | Návrh | `navrh/Thaiszia-OJS-hlavna-stranka-v6.jpg` (schválený 17. 12. 2026) |
 
@@ -53,6 +53,10 @@ Pozor: OJS má vlastný modifikátor `date_format`, ktorý používa formát PHP
 
 ## História
 
+- **1.1.3** (30. 12. 2026) – päta: Redakčná rada vedie na vlastnú stránku `editorial-board`, pribudol odkaz na stránku
+  `lajos-thaisz`; pás o Lajosovi Thaiszovi s opraveným textom podľa článku V. Mikoláša (Thaiszia 1, 1991) a odkazom
+  „Viac o Lajosovi Thaiszovi“; predvolená indexácia podľa obálky 2026 (Web of Science/BIOSIS, Scopus, CAB International,
+  Excerpta Botanica, Kew Record).
 - **1.1.2** (30. 12. 2026) – stránka čísla bez posunu a čiary predvolenej témy okolo rubrík.
 - **1.1.1** (30. 12. 2026) – menšie nadpisy blokov (Citácie, Údaje o čísle, rubriky v obsahu čísla),
   PDF tlačidlo už neprekrýva dlhé názvy článkov, pätkový nadpis v kartách archívu.
