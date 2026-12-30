@@ -343,3 +343,9 @@
 .gc-theme .thz-sheet-back { left: 124px; top: 2px; transform: rotate(6deg); }
 .gc-theme .gc-hero__badge--submit.thz-sheet-badge:hover .thz-sheet-back { transform: rotate(8deg) translateX(4px); }
 .gc-theme .gc-hero__badge--submit.thz-sheet-badge { margin-right: 160px; }
+
+/* 2.7.2: banner order kicker → larger logo → subtitle */
+.gc-theme .gc-hero__kicker { margin: 0 0 12px; }
+.gc-theme .thz-hero__logo { margin: 0 0 12px; }
+.gc-theme .thz-hero__logo img { height: 100px; }
+@media (max-width: 767px) { .gc-theme .thz-hero__logo img { height: 64px; } }
