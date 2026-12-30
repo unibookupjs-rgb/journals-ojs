@@ -429,7 +429,7 @@ msgid "plugins.themes.gcass.facts.facultyValue"
 msgstr "Botanical Garden, Pavol Jozef Šafárik University in Košice"
 
 msgid "plugins.themes.gcass.address"
-msgstr "Thaiszia – Journal of Botany\nBotanical Garden, P. J. Šafárik University\nMánesova 23\n043 52 Košice\nSlovakia"
+msgstr "Thaiszia – Journal of Botany\nBotanical Garden, Pavol Jozef Šafárik University in Košice\nMánesova 23\n043 52 Košice\nSlovakia"
 
 msgid "plugins.themes.gcass.nav.home"
 msgstr "Home"

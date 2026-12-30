@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Téma | `thaisziaTheme/` – v OJS „Thaiszia“ (podradená téma k predvolenej téme OJS) |
-| Verzia na serveri | **2.9.3** |
+| Verzia na serveri | **2.9.4** |
 | Stav časopisu | vypnutý (vidia ho len administrátori) |
 | Návrh | `navrh/Thaiszia-OJS-hlavna-stranka-v6.jpg` (schválený 17. 12. 2026) |
 
@@ -53,6 +53,7 @@ Pozor: OJS má vlastný modifikátor `date_format`, ktorý používa formát PHP
 
 ## História
 
+- **2.9.4** (30. 12. 2026) – názov univerzity vždy celý („Pavol Jozef Šafárik University in Košice“) v anglickej adrese témy; na serveri opravená aj adresa časopisu (mailingAddress) a stránka Subscription.
 - **2.9.3** (30. 12. 2026) – päta s veľkými kreslenými rastlinami ako v banneri (`images/footer-plants.jpg`), text ich prekrýva; jednotný hover: textové odkazy oranžové, tlačidlá zelené s bielym textom, Portál časopisov UPJŠ v zelenom menu biely so zeleným textom.
 - **2.9.2** (30. 12. 2026) – tlačidlá s bielym textom pri prejdení myšou; „Odoslať príspevok“ v sekcii posudzovania vedie na odoslanie (submission); kompaktnejší blok „O časopise“; na stránke Pokyny pre autorov výrazné upozornenie „Zaslať nový príspevok…“ (kapitálky, farebný rámček).
 - **2.9.1** (30. 12. 2026) – bez loga na konci riadku s menu; nižšia päta s menšími rastlinami.
