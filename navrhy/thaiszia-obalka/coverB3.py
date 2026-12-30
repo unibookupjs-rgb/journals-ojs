@@ -126,12 +126,10 @@ pl=plants(1320,1230,'#62785b'); img.paste(pl,(40,690),pl)
 for (tx,ty,ang) in [(556,1500,-7),(548,1200,5),(965,1420,-30)]:
     t=Image.new('RGBA',(120,38),(227,155,95,160)).rotate(ang,expand=True); img.paste(t,(tx,ty),t)
 d=ImageDraw.Draw(img)
-lx,ly,lw_,lh=860,1620,420,250
+lx,ly,lw_,lh=860,1740,420,120
 sh=Image.new('RGBA',(lw_+40,lh+40),(0,0,0,0)); ImageDraw.Draw(sh).rectangle([20,26,lw_+14,lh+20],fill=(0,0,0,60)); sh=sh.filter(ImageFilter.GaussianBlur(10)); img.paste(sh,(lx-20,ly-20),sh)
 d=ImageDraw.Draw(img)
 d.rectangle([lx,ly,lx+lw_,ly+lh],fill='#ffffff',outline='#cfc9b8',width=2)
-text(d,(lx+30,ly+92),'Volume 36','alegreya','600','normal',56,INK)
-text(d,(lx+30,ly+160),'Number 2 · 2026','alegreya','400','normal',46,INK)
-text(d,(lx+30,ly+218),'eISSN 2644-5441','source-sans-3','400','normal',32,'#6b706a')
+text(d,(lx+30,ly+84),'eISSN 2644-5441','alegreya','600','normal',46,INK)
 img.save('/home/claude/nahlady/Thaiszia-obalka-navrh-B.jpg',quality=90)
 img.resize((700,1000)).save('/tmp/b2.jpg')
