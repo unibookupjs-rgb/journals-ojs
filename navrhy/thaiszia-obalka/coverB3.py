@@ -101,13 +101,6 @@ def plants(w,h,col):
     els=[]
     els+=fern(w*0.70,h*0.99,h*0.80,math.radians(98),col,3.0)
     els+=umbel(w*0.4385,h*0.99,h*0.80,col,3.8)
-    random.seed(11)
-    els+=reindeer(w*0.13,h*0.99,h*0.075,math.radians(96),col,3.0)
-    els+=reindeer(w*0.07,h*0.99,h*0.055,math.radians(104),col,2.6)
-    els+=cladonia_cup(w*0.20,h*0.99,h*0.13,col,2.6)
-    els+=cladonia_cup(w*0.235,h*0.99,h*0.09,col,2.4)
-    els+=cladonia_cup(w*0.03+30,h*0.99,h*0.10,col,2.4)
-    els.append(f'<path d="M{w*0.0+20:.1f},{h*0.99:.1f} L{w*0.27:.1f},{h*0.99:.1f}" stroke="{col}" stroke-width="2" stroke-linecap="round" opacity="0.5"/>')
     svg=f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}">'+''.join(els)+'</svg>'
     return svg_png(svg,w,h)
 
@@ -131,5 +124,8 @@ sh=Image.new('RGBA',(lw_+40,lh+40),(0,0,0,0)); ImageDraw.Draw(sh).rectangle([20,
 d=ImageDraw.Draw(img)
 d.rectangle([lx,ly,lx+lw_,ly+lh],fill='#ffffff',outline='#cfc9b8',width=2)
 text(d,(lx+30,ly+84),'eISSN 2644-5441','alegreya','600','normal',46,INK)
+_u=Image.open('/home/claude/journals-ojs/casopisy/thaiszia/thaisziaTheme/images/logo-upjs-en.png').convert('RGBA')
+_ug=Image.new('RGBA',_u.size,(59,83,69,255)); _ug.putalpha(_u.split()[3])
+_ug=_ug.resize((460,int(460*_u.size[1]/_u.size[0])),Image.LANCZOS); img.paste(_ug,(90,1745),_ug)
 img.save('/home/claude/nahlady/Thaiszia-obalka-navrh-B.jpg',quality=90)
 img.resize((700,1000)).save('/tmp/b2.jpg')
