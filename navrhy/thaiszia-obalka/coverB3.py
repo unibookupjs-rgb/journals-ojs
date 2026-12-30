@@ -12,17 +12,17 @@ def curve(x0,y0,L,ang,bend,n=40):
         pts.append((px+math.cos(a)*step, py-math.sin(a)*step))
     return pts
 def fern(x0,y0,L,ang,col,lw):
-    els=[]; pts=curve(x0,y0,L,ang,-1.5,60)
+    els=[]; pts=curve(x0,y0,L,ang,-1.1,60)
     els.append(f'<path d="{P(pts)}" stroke="{col}" stroke-width="{lw}" fill="none" stroke-linecap="round"/>')
-    for i in range(6,59,2):
+    for i in range(6,59,3):
         t=i/60; px,py=pts[i]; nx,ny=pts[i+1]; da=math.atan2(-(ny-py),nx-px)
-        pl=L*0.24*math.sin(math.pi*min(1,(t-0.08)/0.92))**0.9
+        pl=L*0.13*math.sin(math.pi*min(1,(t-0.08)/0.92))**0.9
         for s in (1,-1):
             a=da+s*math.radians(62)
             ppts=curve(px,py,pl,a,-s*0.25,14)
             els.append(f'<path d="{P(ppts)}" stroke="{col}" stroke-width="{lw*0.55:.2f}" fill="none" stroke-linecap="round"/>')
             # pinnules: small rounded lobes along the pinna
-            for j in range(1,13):
+            for j in range(1,13,2):
                 qx,qy=ppts[j]; rx,ry=ppts[j+1]; db=math.atan2(-(ry-qy),rx-qx)
                 ll=pl*0.16*(1-j/14)
                 for u in (1,-1):
@@ -81,8 +81,8 @@ def grass(x0,y0,L,col,lw,n=7):
 
 def plants(w,h,col):
     els=[]
-    els+=fern(w*0.66,h*0.99,h*0.52,math.radians(102),col,3.2)
-    els+=umbel(w*0.4385,h*0.99,h*0.72,col,3.7)
+    els+=fern(w*0.70,h*0.99,h*0.80,math.radians(98),col,3.0)
+    els+=umbel(w*0.4385,h*0.99,h*0.62,col,3.5)
     svg=f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}">'+''.join(els)+'</svg>'
     return svg_png(svg,w,h)
 
@@ -98,7 +98,7 @@ _a=_np.asarray(round_logo).astype(float); _m=_np.clip((255-_a[...,0])/255*1.6,0,
 cream=Image.new('RGBA',round_logo.size,(243,234,216,255)); cream.putalpha(Image.fromarray((_m*255).astype('uint8')))
 lgc=cream.resize((250,250),Image.LANCZOS); img.paste(lgc,(W-110-250,250),lgc)
 pl=plants(1320,1230,'#62785b'); img.paste(pl,(40,690),pl)
-for (tx,ty,ang) in [(556,1480,-7),(548,1240,5)]:
+for (tx,ty,ang) in [(556,1520,-7),(548,1340,5),(1062,1430,38)]:
     t=Image.new('RGBA',(120,38),(227,155,95,160)).rotate(ang,expand=True); img.paste(t,(tx,ty),t)
 d=ImageDraw.Draw(img)
 lx,ly,lw_,lh=860,1660,420,200
