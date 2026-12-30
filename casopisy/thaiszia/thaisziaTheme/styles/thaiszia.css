@@ -398,3 +398,19 @@
 .thz-theme .page_issue_archive .obj_issue_summary .series{display:block;font-size:13px;color:var(--thz-mute);font-family:var(--thz-sans);margin-top:4px}
 .thz-theme .page_issue_archive .obj_issue_summary .description{font-size:13px;color:#454a44;margin-top:8px}
 .thz-theme .page_issue_archive .cmp_pagination{margin-top:30px}
+/* 1.1.1 – small headings in boxes win over the Default theme heading sizes; PDF button beside long titles */
+.thz-theme .pkp_structure_main h2.thz-cites__label,.thz-theme .pkp_structure_main h2.thz-box__title,.thz-theme .pkp_structure_main .thz-toc h2.thz-toc__section,.thz-theme .pkp_structure_main h3.thz-citedby__title,
+.thz-theme .pkp_structure_main .obj_article_details h2.label,.thz-theme .pkp_structure_main .obj_article_details h3.label{font-family:var(--thz-sans);font-size:11px;line-height:1.4;letter-spacing:.24em;text-transform:uppercase;font-weight:600}
+.thz-theme .pkp_structure_main .thz-toc h2.thz-toc__section{font-size:10.5px;color:var(--thz-sage);margin:26px 0 4px;padding:0;background:none}
+.thz-theme .pkp_structure_main .thz-toc h2.thz-toc__section:before,.thz-theme .pkp_structure_main .thz-toc h2.thz-toc__section:after{display:none}
+.thz-theme .pkp_structure_main h2.thz-box__title{letter-spacing:.26em}
+.thz-theme .pkp_structure_main .thz-sec-head h2{font-size:30px;margin:0}
+.thz-theme .thz-toc .obj_article_summary{padding-right:150px}
+.thz-theme .thz-toc .obj_article_summary .galleys_links{display:flex;flex-direction:column;align-items:flex-end;gap:6px}
+.thz-theme .thz-toc .obj_article_summary .meta .pages{position:static}
+@media (max-width:600px){.thz-theme .thz-toc .obj_article_summary{padding-right:0}}
+.thz-theme .page_issue_archive .obj_issue_summary .title{font-family:var(--thz-serif);font-size:22px;font-weight:400;color:var(--thz-ink);text-decoration:none;line-height:1.2}
+/* 1.1.2 – issue page: no Default theme offset/line around the sections */
+.thz-theme .obj_issue_toc.thz-issue-toc .sections .section{margin:0;padding:0;border:0}
+.thz-theme .obj_issue_toc.thz-issue-toc .sections .section:before,.thz-theme .obj_issue_toc.thz-issue-toc .sections .section:after{display:none}
+.thz-theme .obj_issue_toc.thz-issue-toc .sections:not(:first-child){margin:8px 0 0;padding:0;border:0}

@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Téma | `thaisziaTheme/` – v OJS „Thaiszia“ (podradená téma k predvolenej téme OJS) |
-| Verzia na serveri | **1.0.2** |
+| Verzia na serveri | **1.1.2** |
 | Stav časopisu | vypnutý (vidia ho len administrátori) |
 | Návrh | `navrh/Thaiszia-OJS-hlavna-stranka-v6.jpg` (schválený 17. 12. 2026) |
 
@@ -53,7 +53,12 @@ Pozor: OJS má vlastný modifikátor `date_format`, ktorý používa formát PHP
 
 ## História
 
-- **1.1.0** (30. 12. 2026, pripravená, zatiaľ nenahratá na server) – podstránky usporiadané ako v GC:
+- **1.1.2** (30. 12. 2026) – stránka čísla bez posunu a čiary predvolenej témy okolo rubrík.
+- **1.1.1** (30. 12. 2026) – menšie nadpisy blokov (Citácie, Údaje o čísle, rubriky v obsahu čísla),
+  PDF tlačidlo už neprekrýva dlhé názvy článkov, pätkový nadpis v kartách archívu.
+  Pozn.: OJS pridáva k CSS len verziu OJS (`?v=3.5.0.7`), preto môže prehliadač chvíľu zobrazovať starý štýl
+  (pomôže Ctrl+F5).
+- **1.1.0** (30. 12. 2026) – podstránky usporiadané ako v GC:
   stránka článku bez bočného panela (nadpis, autori s afiliáciami, riadok s údajmi publikované / strany /
   jazyk / DOI, citácie z OpenAlex; vľavo abstrakt, kľúčové slová a referencie, vpravo tlačidlá PDF a Citovať,
   citácia, bibliografické údaje a licencia), stránka čísla (číslovaný obsah vľavo, obálka a údaje o čísle
