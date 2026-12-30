@@ -415,3 +415,30 @@
 /* 2.9.0: round Botanical Garden logo (SK/EN) on the back sheet instead of the drawn plant and the label */
 .gc-theme .thz-sheet-back svg { display: none; }
 .gc-theme .thz-sheet-back__round { position: absolute; left: 50%; top: 50%; width: 118px; height: auto; transform: translate(-50%, -46%); }
+/* 2.9.1: no logo at the end of the menu row (enough logos in the banner) */
+@media (min-width: 992px) { .gc-theme .gc-brandbar .pkp_site_name_wrapper { display: none; } }
+/* 2.9.1: lower footer – smaller plants, less padding */
+.gc-theme .pkp_structure_footer_wrapper.gc-footer-wrap { background-size: 190px auto; background-position: right max(24px, calc((100% - var(--gc-container)) / 2)) bottom 52px; }
+.gc-theme .gc-footer-cols.pkp_structure_footer { padding-top: 34px; padding-bottom: 70px; gap: 32px; }
+
+/* ===== 2.9.2 ===== */
+/* buttons: readable text on hover (white on green) */
+.gc-theme a.gc-btn--outline:hover, .gc-theme a.gc-btn--outline:focus,
+.gc-theme .gc-btn--outline:hover { background: #3b5345 !important; border-color: #3b5345 !important; color: #fff !important; }
+.gc-theme a.gc-btn--primary:hover, .gc-theme a.gc-btn--primary:focus { background: #3b5345 !important; color: #fff !important; }
+
+/* home "About the journal": more compact */
+.gc-theme .gc-home__about.gc-band-full { padding-top: 34px !important; padding-bottom: 34px !important; }
+.gc-theme .gc-home__about .gc-h2 { margin-bottom: 10px; }
+.gc-theme .gc-facts-table__row { padding-top: 7px !important; padding-bottom: 7px !important; }
+.gc-theme .gc-facts-table dt { font-size: 10.5px; }
+.gc-theme .gc-facts-table dd { font-size: 14.5px; line-height: 1.4; }
+
+/* Guide to authors: the "new submission / your submissions" notice as a clear callout */
+.gc-theme .page_submissions .cmp_notification {
+	margin: 0 0 26px; padding: 14px 18px; border: 0; border-left: 5px solid #3b5345;
+	background: #fbeadb; text-align: left !important;
+	font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; color: #1f2b26;
+}
+.gc-theme .page_submissions .cmp_notification a { color: #2f5340; text-decoration: underline !important; text-underline-offset: 3px; }
+.gc-theme .page_submissions .cmp_notification a:hover { color: #1f2b26; }

@@ -80,7 +80,7 @@
 			</div>
 			<p class="gc-buttons">
 				<a class="gc-btn gc-btn--outline" href="{url page="about" op="submissions"}">{translate key="plugins.themes.gcass.home.guidelines"}</a>
-				<a class="gc-btn gc-btn--primary" href="{url page="about" op="submissions"}">{translate key="plugins.themes.gcass.submit"}</a>
+				<a class="gc-btn gc-btn--primary" href="{url page="submission"}">{translate key="plugins.themes.gcass.hero.submitGo"}</a>
 			</p>
 		</div>
 		<ol class="gc-steps">

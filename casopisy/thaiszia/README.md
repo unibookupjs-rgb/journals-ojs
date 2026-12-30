@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Téma | `thaisziaTheme/` – v OJS „Thaiszia“ (podradená téma k predvolenej téme OJS) |
-| Verzia na serveri | **2.9.0** |
+| Verzia na serveri | **2.9.2** |
 | Stav časopisu | vypnutý (vidia ho len administrátori) |
 | Návrh | `navrh/Thaiszia-OJS-hlavna-stranka-v6.jpg` (schválený 17. 12. 2026) |
 
@@ -53,6 +53,8 @@ Pozor: OJS má vlastný modifikátor `date_format`, ktorý používa formát PHP
 
 ## História
 
+- **2.9.2** (30. 12. 2026) – tlačidlá s bielym textom pri prejdení myšou; „Odoslať príspevok“ v sekcii posudzovania vedie na odoslanie (submission); kompaktnejší blok „O časopise“; na stránke Pokyny pre autorov výrazné upozornenie „Zaslať nový príspevok…“ (kapitálky, farebný rámček).
+- **2.9.1** (30. 12. 2026) – bez loga na konci riadku s menu; nižšia päta s menšími rastlinami.
 - **2.9.0** (30. 12. 2026) – zadný herbárový lístok: okrúhle logo Botanickej záhrady (`logo-bz-round-sk.png` / `-en.png` podľa jazyka) namiesto kreslenej rastliny a štítku.
 - **2.8.0–2.8.2** (30. 12. 2026) – podstránky s pravým stĺpcom (obálka aktuálneho čísla, jedno tlačidlo „Odoslať príspevok“, ISSN, indexácia, e-mail); redakčná rada v jednom stĺpci, ľudia ako karty; texty zarovnané do bloku s delením slov; na lístku v banneri jediné tlačidlo „Odoslať príspevok →“ (EN „Make a submission“); pod aktuálnym číslom na hlavnej stránke už len „Archív čísel“.
 - **2.7.3** (30. 12. 2026) – kompaktnejší text na lístku.
