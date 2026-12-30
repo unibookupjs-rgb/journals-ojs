@@ -1,9 +1,8 @@
 {**
- * Thaiszia 1.1.0: taken over from the GC theme.
  * plugins/themes/thaisziaTheme/templates/frontend/objects/galley_link.tpl
  *
  * Copy of templates/frontend/objects/galley_link.tpl with two optional
- * parameters: $thzLabel (visible label, e.g. "Stiahnuť PDF") and $thzClass
+ * parameters: $gcLabel (visible label, e.g. "Stiahnuť PDF") and $gcClass
  * (extra CSS classes). Without them the output is identical to the original.
  *
  * Copyright (c) 2014-2021 Simon Fraser University
@@ -67,7 +66,7 @@
 {/if}
 
 {* Don't be frightened. This is just a link *}
-<a class="{if $isSupplementary}obj_galley_link_supplementary{else}obj_galley_link{/if} {$type|escape}{if $restricted} restricted{/if}{if $thzClass} {$thzClass|escape}{/if}" href="{if $currentJournal}{url router=PKP\core\PKPApplication::ROUTE_PAGE journal=$currentJournal->getPath() page=$page op="view" path=$path}{else}{url router=PKP\core\PKPApplication::ROUTE_PAGE page=$page op="view" path=$path}{/if}"{if $id} id="{$id}"{/if}{if $labelledBy} aria-labelledby="{$labelledBy}"{/if}>
+<a class="{if $isSupplementary}obj_galley_link_supplementary{else}obj_galley_link{/if} {$type|escape}{if $restricted} restricted{/if}{if $gcClass} {$gcClass|escape}{/if}" href="{if $currentJournal}{url router=PKP\core\PKPApplication::ROUTE_PAGE journal=$currentJournal->getPath() page=$page op="view" path=$path}{else}{url router=PKP\core\PKPApplication::ROUTE_PAGE page=$page op="view" path=$path}{/if}"{if $id} id="{$id}"{/if}{if $labelledBy} aria-labelledby="{$labelledBy}"{/if}>
 	{* Add some screen reader text to indicate if a galley is restricted *}
 	{if $restricted}
 		<span class="pkp_screen_reader">
@@ -79,7 +78,7 @@
 		</span>
 	{/if}
 
-	{if $thzLabel}{$thzLabel}{else}{$galley->getGalleyLabel()|escape}{/if}
+	{if $gcLabel}{$gcLabel}{else}{$galley->getGalleyLabel()|escape}{/if}
 
 	{if $restricted && $purchaseFee && $purchaseCurrency}
 		<span class="purchase_cost">

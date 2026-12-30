@@ -1,5 +1,4 @@
 {**
- * Thaiszia 1.1.0: taken over from the GC theme.
  * plugins/themes/thaisziaTheme/templates/frontend/pages/article.tpl
  *
  * Article landing page (overrides templates/frontend/pages/article.tpl).
@@ -9,7 +8,7 @@
  *}
 {include file="frontend/components/header.tpl" pageTitleTranslated=$article->getCurrentPublication()->getLocalizedFullTitle(null, 'html')|strip_unsafe_html}
 
-{capture assign="thzArticlePageFooter"}{call_hook name="Templates::Article::Footer::PageFooter"}{/capture}
+{capture assign="gcArticlePageFooter"}{call_hook name="Templates::Article::Footer::PageFooter"}{/capture}
 
 <div class="page page_article">
 	{include file="frontend/components/breadcrumbs_article.tpl"}
@@ -17,7 +16,7 @@
 	{* Show article overview *}
 	{include file="frontend/objects/article_details.tpl"}
 
-	{$thzArticlePageFooter}
+	{$gcArticlePageFooter}
 </div><!-- .page -->
 
 {include file="frontend/components/footer.tpl"}

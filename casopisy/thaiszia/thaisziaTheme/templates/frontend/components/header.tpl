@@ -1,17 +1,17 @@
 {**
  * plugins/themes/thaisziaTheme/templates/frontend/components/header.tpl
  *
- * Thaiszia – site header (overrides lib/pkp/templates/frontend/components/header.tpl, OJS 3.5.0-5).
- * White top bar (ISSN, DOI prefix, languages, user menu) · dark masthead (journal name, subtitle, logos)
- * · green navigation row (primary menu, search, portal link). Home page: scope + specimen sheet and
- * facts strip. Keeps the native OJS hooks/IDs: skip links, #siteNav, #navigationPrimary, #navigationUser,
+ * Thaiszia – site header (overrides lib/pkp/templates/frontend/components/header.tpl).
+ * Structure (1.0.7): top bar (ISSN, contact, languages, user menu) · brand row (logo + navigation + search) ·
+ * map banner (home: journal panel + current issue circle + indexing strip; other pages: narrow map band).
+ * Keeps all native hooks/IDs used by OJS: skip links, #siteNav, #navigationPrimary, #navigationUser,
  * .pkp_site_nav_toggle / .pkp_site_nav_menu (Default theme JS), #pkp_content_main.
  *}
 {strip}
 	{if $currentContext}
-		{assign var="thzJournalName" value=$displayPageHeaderTitle|default:$currentContext->getLocalizedName()}
+		{assign var="gcJournalName" value=$displayPageHeaderTitle|default:$currentContext->getLocalizedName()}
 	{else}
-		{assign var="thzJournalName" value=$siteTitle}
+		{assign var="gcJournalName" value=$siteTitle}
 	{/if}
 	{capture assign="homeUrl"}{url page="index" router=PKP\core\PKPApplication::ROUTE_PAGE}{/capture}
 {/strip}
@@ -19,30 +19,30 @@
 <html lang="{$currentLocale|replace:"_":"-"}" xml:lang="{$currentLocale|replace:"_":"-"}">
 {if !$pageTitleTranslated}{capture assign="pageTitleTranslated"}{translate key=$pageTitle}{/capture}{/if}
 {include file="frontend/components/headerHead.tpl"}
-<body class="pkp_page_{$requestedPage|escape|default:"index"} pkp_op_{$requestedOp|escape|default:"index"} thz-theme" dir="{$currentLocaleLangDir|escape|default:"ltr"}">
+<body class="pkp_page_{$requestedPage|escape|default:"index"} pkp_op_{$requestedOp|escape|default:"index"} gc-theme{if $gcHeaderImage} gc-header--image{/if}" dir="{$currentLocaleLangDir|escape|default:"ltr"}">
 
 	<div class="pkp_structure_page">
 
-		<header class="pkp_structure_head thz-header" id="headerNavigationContainer" role="banner">
+		<header class="pkp_structure_head gc-header" id="headerNavigationContainer" role="banner">
 			{include file="frontend/components/skipLinks.tpl"}
 
-			{* White top bar *}
-			<div class="thz-topbar">
-				<div class="thz-wrap thz-topbar__inner">
-					<p class="thz-topbar__info">
-						{if $thzPrintIssn}<span>ISSN {$thzPrintIssn|escape} ({translate key="plugins.themes.thaiszia.print"})</span>{/if}
-						{if $thzOnlineIssn}<span>ISSN {$thzOnlineIssn|escape} (online)</span>{/if}
-						{if $thzDoiPrefix}<span>{translate key="plugins.themes.thaiszia.doiPrefix"} {$thzDoiPrefix|escape}</span>{/if}
+			{* Top bar (1.0.7): ISSN + contact · languages · user menu *}
+			<div class="gc-topbar">
+				<div class="gc-container gc-topbar__inner">
+					<p class="gc-topbar__info">
+						{if $gcPrintIssn}<span class="gc-topbar__item">{translate key="plugins.themes.gcass.topbar.issnPrint" issn=$gcPrintIssn|escape}</span>{/if}
+						{if $gcOnlineIssn}<span class="gc-topbar__item">{translate key="plugins.themes.gcass.topbar.issnOnline" issn=$gcOnlineIssn|escape}</span>{/if}
+						{if $gcContactEmail}<a class="gc-topbar__item gc-topbar__mail" href="mailto:{$gcContactEmail|escape}">{$gcContactEmail|escape}</a>{/if}
 					</p>
-					<div class="thz-topbar__tools">
-						{if $thzLanguages && count($thzLanguages) > 1}
-							<nav class="thz-lang" aria-label="{translate|escape key="plugins.themes.thaiszia.languages"}">
+					<div class="gc-topbar__tools">
+						{if $gcLanguages && count($gcLanguages) > 1}
+							<nav class="gc-lang" aria-label="{translate|escape key="plugins.themes.gcass.languages"}">
 								<ul>
-									{foreach from=$thzLanguages item=thzLocaleName key=thzLocaleKey}
+									{foreach from=$gcLanguages item=gcLocaleName key=gcLocaleKey}
 										<li>
-											<a href="{url router=PKP\core\PKPApplication::ROUTE_PAGE page="user" op="setLocale" path=$thzLocaleKey source=$smarty.server.SERVER_NAME|cat:$smarty.server.REQUEST_URI}" lang="{$thzLocaleKey|replace:"_":"-"}" hreflang="{$thzLocaleKey|replace:"_":"-"}"{if $thzLocaleKey == $currentLocale} aria-current="true" class="is-current"{/if}>
-												<span aria-hidden="true">{$thzLocaleKey|truncate:2:""|upper}</span>
-												<span class="pkp_screen_reader">{$thzLocaleName|escape}</span>
+											<a href="{url router=PKP\core\PKPApplication::ROUTE_PAGE page="user" op="setLocale" path=$gcLocaleKey source=$smarty.server.SERVER_NAME|cat:$smarty.server.REQUEST_URI}" lang="{$gcLocaleKey|replace:"_":"-"}" hreflang="{$gcLocaleKey|replace:"_":"-"}"{if $gcLocaleKey == $currentLocale} aria-current="true" class="is-current"{/if}>
+												<span aria-hidden="true">{$gcLocaleKey|truncate:2:""|upper}</span>
+												<span class="pkp_screen_reader">{$gcLocaleName|escape}</span>
 											</a>
 										</li>
 									{/foreach}
@@ -56,61 +56,34 @@
 				</div>
 			</div>
 
-			{* Dark masthead *}
-			<div class="thz-masthead">
-				<svg class="thz-masthead__fern" viewBox="0 0 300 330" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true" focusable="false"><path d="M150 330 C146 240 156 130 150 10"/><path d="M150 270 C118 258 92 236 70 206 M150 270 C182 258 208 236 230 206 M150 205 C124 194 104 176 88 152 M150 205 C176 194 196 176 212 152 M150 145 C130 136 116 122 104 104 M150 145 C170 136 184 122 196 104 M151 90 C138 84 128 74 120 62 M151 90 C164 84 174 74 182 62"/></svg>
-				<div class="thz-wrap thz-masthead__inner">
-					<div class="pkp_site_name_wrapper thz-brand">
-						{if !$requestedPage || $requestedPage === 'index'}
-							<h1 class="pkp_screen_reader">{$thzJournalName|escape}</h1>
-						{/if}
-						<p class="thz-brand__kicker">{translate key="plugins.themes.thaiszia.kicker"}</p>
-						<div class="pkp_site_name">
-							<a href="{$homeUrl}" class="is_text thz-brand__title">{translate key="plugins.themes.thaiszia.title"}</a>
-						</div>
-						<p class="thz-brand__subtitle">{translate key="plugins.themes.thaiszia.subtitle"}</p>
-						{if !$requestedPage || $requestedPage === 'index'}
-							<p class="thz-brand__facts">
-								<span>{translate key="plugins.themes.thaiszia.peerReviewed"}</span>
-								<span>Open access</span>
-								<span>{translate key="plugins.themes.thaiszia.twoIssues"}</span>
-							</p>
-						{/if}
-					</div>
-					{* 1.4.0: herbarium sheet in the masthead = call to submit a manuscript (as the circle in GC) *}
-					{if $thzIsHome}
-						<a class="thz-specimen" href="{url router=PKP\core\PKPApplication::ROUTE_PAGE page="about" op="submissions"}">
-							<span class="thz-specimen__tape thz-specimen__tape--l" aria-hidden="true"></span><span class="thz-specimen__tape thz-specimen__tape--r" aria-hidden="true"></span>
-							<svg class="thz-specimen__plant" viewBox="160 30 210 430" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true" focusable="false">
-								<path d="M260 455 C258 380 250 300 262 210 C270 150 268 100 262 40" stroke-width="3"/>
-								<path d="M262 360 C230 350 200 330 170 300 M262 360 C292 352 322 334 352 306 M261 290 C232 280 206 262 182 236 M261 290 C290 282 316 266 340 240 M263 225 C240 216 220 200 202 178 M263 225 C286 218 306 204 324 182 M265 165 C248 158 234 146 222 130 M265 165 C282 159 296 148 308 132 M264 110 C252 104 244 96 236 84 M264 110 C276 105 286 96 294 84"/>
-							</svg>
-							<span class="thz-specimen__label">
-								<span class="thz-specimen__kicker">{translate key="plugins.themes.thaiszia.hero.submitKicker"}</span>
-								<span class="thz-specimen__title">{translate key="plugins.themes.thaiszia.hero.submitTitle"}</span>
-								<span class="thz-specimen__go">{translate key="plugins.themes.thaiszia.hero.submitGo"} <span aria-hidden="true">→</span></span>
-							</span>
-						</a>
-					{/if}
-					<div class="thz-masthead__logos">
-						{if $displayPageHeaderLogo}
-							<a href="{$homeUrl}" class="thz-logo thz-logo--journal"><img src="{$publicFilesDir}/{$displayPageHeaderLogo.uploadName|escape:"url"}"{if $displayPageHeaderLogo.width} width="{$displayPageHeaderLogo.width|escape}" height="{$displayPageHeaderLogo.height|escape}"{/if} alt="{$displayPageHeaderLogo.altText|default:$thzJournalName|escape}"></a>
-						{/if}
-						<a href="https://www.upjs.sk/" class="thz-logo thz-logo--upjs"><img src="{$thzThemeUrl}/images/{if $thzLang == 'sk'}logo-upjs-sk.png{else}logo-upjs-en.png{/if}" width="270" height="62" alt="{translate|escape key="plugins.themes.thaiszia.university"}"></a>
-					</div>
-				</div>
-			</div>
-
-			{* Navigation row *}
+			{* Brand row (1.0.7): logo left · primary navigation and search right *}
 			{capture assign="primaryMenu"}
-				{load_menu name="primary" id="navigationPrimary" ulClass="pkp_navigation_primary"}
+				{load_menu name="primary" id="navigationPrimary" ulClass="pkp_navigation_primary" path="frontend/components/gcPrimaryMenu.tpl"}
 			{/capture}
-			<div class="thz-navrow">
-				<div class="thz-wrap thz-navrow__inner">
-					<button class="pkp_site_nav_toggle thz-menu-toggle" type="button">
-						<span>{translate key="plugins.themes.thaiszia.menu"}</span>
+			<div class="gc-brandbar gc-navbar">
+				<div class="gc-container gc-brandbar__inner gc-navbar__inner">
+					<div class="pkp_site_name_wrapper">
+						{if !$requestedPage || $requestedPage === 'index'}
+							<h1 class="pkp_screen_reader">{$gcJournalName|escape}</h1>
+						{/if}
+						<div class="pkp_site_name gc-has-logo">
+							{if $gcHasLogo}
+								<a href="{$homeUrl}" class="gc-brand{if $gcLogoOnly} gc-brand--logo-only{/if}">
+									<img class="gc-brand__logo" src="{$publicFilesDir}/{$displayPageHeaderLogo.uploadName|escape:"url"}"{if $displayPageHeaderLogo.width} width="{$displayPageHeaderLogo.width|escape}" height="{$displayPageHeaderLogo.height|escape}"{/if} alt="{if $gcLogoOnly}{$displayPageHeaderLogo.altText|default:$gcJournalName|escape}{/if}">
+									{if !$gcLogoOnly}<span class="is_text gc-brand__title">{$gcJournalName|escape}</span>{/if}
+								</a>
+							{else}
+								<a href="{$homeUrl}" class="gc-brand gc-brand--logo-only">
+									<img class="gc-brand__logo" src="{$gcThemeUrl}/images/gc-logo.png" width="271" height="90" alt="{$gcJournalName|escape}">
+								</a>
+							{/if}
+						</div>
+					</div>
+					<button class="pkp_site_nav_toggle gc-menu-toggle" type="button" aria-controls="gcSiteNav" aria-expanded="false">
+						<span class="gc-menu-toggle__icon" aria-hidden="true"></span>
+						<span class="gc-menu-toggle__label">{translate key="plugins.themes.gcass.menu"}</span>
 					</button>
-					<nav class="pkp_site_nav_menu thz-nav" aria-label="{translate|escape key="common.navigation.site"}">
+					<nav class="pkp_site_nav_menu gc-nav" id="gcSiteNav" aria-label="{translate|escape key="common.navigation.site"}">
 						<a id="siteNav"></a>
 						<div class="pkp_navigation_primary_row">
 							<div class="pkp_navigation_primary_wrapper">
@@ -118,57 +91,57 @@
 							</div>
 						</div>
 					</nav>
-					<div class="thz-navrow__tools">
-						{if $currentContext && $requestedPage !== 'search'}
-							<form class="thz-search" action="{url page="search" op="search"}" method="get" role="search">
-								<label class="pkp_screen_reader" for="thzSearchQuery">{translate key="common.search"}</label>
-								<label class="thz-search__icon" for="thzSearchQuery" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.75" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></label>
-								<input type="search" id="thzSearchQuery" name="query" placeholder="{translate|escape key="plugins.themes.thaiszia.searchPlaceholder"}">
-							</form>
-						{/if}
-						<a class="thz-portal" href="https://journals.upjs.sk/">{translate key="plugins.themes.thaiszia.portal"} <span aria-hidden="true">↗</span></a>
-					</div>
+					{if $currentContext}
+						<div class="pkp_navigation_search_wrapper gc-search">
+							<a href="{url page="search"}" class="pkp_search pkp_search_desktop gc-search__link">
+								<svg class="gc-icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.75" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+								<span class="pkp_screen_reader">{translate key="plugins.themes.gcass.search"}</span>
+							</a>
+						</div>
+					{/if}
 				</div>
 			</div>
 
-			{if $thzIsHome}
-				{* Home page: scope + specimen sheet *}
-				<section class="thz-intro">
-					<div class="thz-wrap thz-intro__inner thz-intro__inner--single">
-						<div class="thz-intro__text">
-							<p class="thz-kicker">{translate key="plugins.themes.thaiszia.home.scopeKicker"}</p>
-							<h2 class="thz-intro__title">{$thzScopeTitle|strip_unsafe_html}</h2>
-							<div class="thz-intro__body">
-								{if $thzDescription}
-									{$thzDescription|strip_unsafe_html}
-								{else}
-									<p>{translate key="plugins.themes.thaiszia.home.scopeText"}</p>
-								{/if}
-							</div>
-							<p class="thz-buttons">
-								<a class="thz-btn thz-btn--dark" href="{url router=PKP\core\PKPApplication::ROUTE_PAGE page="about" op="submissions"}">{translate key="plugins.themes.thaiszia.submit"}</a>
-								{if $issue}<a class="thz-btn thz-btn--line" href="#homepageIssue">{translate key="plugins.themes.thaiszia.readCurrent"}</a>{/if}
-							</p>
-							<ul class="thz-tags">
-								<li>{translate key="plugins.themes.thaiszia.tag.review"}</li>
-								<li>DOI · Crossref</li>
-								{if $thzLicence}<li>{$thzLicence|escape}</li>{/if}
-								<li>{translate key="plugins.themes.thaiszia.tag.noFees"}</li>
+			{* Banner (1.0.7): map from the journal cover. Home page: journal panel + submit-manuscript circle, then indexing strip. Other pages: narrow map band. *}
+			{if (!$requestedPage || $requestedPage === 'index') && $currentContext}
+				<div class="gc-masthead gc-hero">
+					<div class="gc-container gc-hero__inner">
+						<div class="gc-hero__panel">
+							<p class="gc-hero__kicker">{translate key="plugins.themes.gcass.hero.kicker"}</p>
+							<p class="gc-hero__title">{$gcJournalName|escape}</p>
+							{if $gcSubtitle}<p class="gc-hero__text">{$gcSubtitle|escape}</p>{/if}
+						</div>
+						{* 1.1.1: circle = call to submit a manuscript (instead of current issue) *}
+						{* Thaiszia 2.0.0: the circle is a herbarium sheet (tape, sprig, label) *}
+						<a class="gc-hero__badge gc-hero__badge--submit thz-sheet-badge" href="{url router=PKP\core\PKPApplication::ROUTE_PAGE page="about" op="submissions"}">
+							<span class="thz-sheet-badge__tape thz-sheet-badge__tape--l" aria-hidden="true"></span><span class="thz-sheet-badge__tape thz-sheet-badge__tape--r" aria-hidden="true"></span>
+							<svg class="thz-sheet-badge__plant" viewBox="160 30 210 430" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M260 455 C258 380 250 300 262 210 C270 150 268 100 262 40" stroke-width="3.2"/><path d="M262 360 C230 350 200 330 170 300 M262 360 C292 352 322 334 352 306 M261 290 C232 280 206 262 182 236 M261 290 C290 282 316 266 340 240 M263 225 C240 216 220 200 202 178 M263 225 C286 218 306 204 324 182 M265 165 C248 158 234 146 222 130 M265 165 C282 159 296 148 308 132 M264 110 C252 104 244 96 236 84 M264 110 C276 105 286 96 294 84"/></svg>
+							<span class="gc-hero__vol">{translate key="plugins.themes.gcass.hero.submitKicker"}</span>
+							<span class="gc-hero__num">{translate key="plugins.themes.gcass.hero.submitTitle"}</span>
+							<span class="gc-hero__line" aria-hidden="true"></span>
+							<span class="gc-hero__go">{translate key="plugins.themes.gcass.hero.submitGo"} <span aria-hidden="true">→</span></span>
+						</a>
+					</div>
+				</div>
+				{if $gcIndexing}
+					<div class="gc-indexing">
+						<div class="gc-container gc-indexing__inner">
+							<p class="gc-indexing__label">{translate key="plugins.themes.gcass.indexing.label"}</p>
+							<ul class="gc-indexing__list">
+								{foreach from=$gcIndexing item=gcIdx}
+									<li class="gc-indexing__item{if $gcIdx.highlight} gc-indexing__item--metric{/if}">
+										<a href="{$gcIdx.url|escape}" target="_blank" rel="noopener">
+											<span class="gc-indexing__name">{$gcIdx.label|escape}</span>
+											<span class="gc-indexing__note">{if $gcIdx.noteKey}{translate key=$gcIdx.noteKey year=$gcIdx.note|escape}{else}{$gcIdx.note|escape}{/if}</span>
+										</a>
+									</li>
+								{/foreach}
 							</ul>
 						</div>
 					</div>
-				</section>
-
-				{* Facts strip *}
-				<section class="thz-facts" aria-label="{translate|escape key="plugins.themes.thaiszia.facts"}">
-					<div class="thz-wrap thz-facts__inner">
-						{if $thzVolume}<div class="thz-facts__item"><span class="thz-facts__n">{$thzVolume|escape}</span><span class="thz-facts__l">{translate key="plugins.themes.thaiszia.facts.volumes" year=$thzFirstYear|escape}</span></div>{/if}
-						<div class="thz-facts__item"><span class="thz-facts__n">2</span><span class="thz-facts__l">{translate key="plugins.themes.thaiszia.facts.issues"}</span></div>
-						{if $thzArticleCount}<div class="thz-facts__item"><span class="thz-facts__n">{$thzArticleCount|escape}</span><span class="thz-facts__l">{translate key="plugins.themes.thaiszia.facts.articles"}</span></div>{/if}
-						{if $thzDoiPrefix}<div class="thz-facts__item"><span class="thz-facts__n">{$thzDoiPrefix|escape}</span><span class="thz-facts__l">{translate key="plugins.themes.thaiszia.facts.doi"}</span></div>{/if}
-						{if $thzLicence}<div class="thz-facts__item"><span class="thz-facts__n">{$thzLicence|escape}</span><span class="thz-facts__l">{translate key="plugins.themes.thaiszia.facts.licence"}</span></div>{/if}
-					</div>
-				</section>
+				{/if}
+			{else}
+				<div class="gc-masthead gc-band" aria-hidden="true"></div>
 			{/if}
 		</header><!-- .pkp_structure_head -->
 

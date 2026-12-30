@@ -1,8 +1,6 @@
 {**
  * plugins/themes/thaisziaTheme/templates/frontend/objects/article_details.tpl
  *
- * Thaiszia 1.1.0: layout taken over from the GC theme (journals.upjs.sk/gcass), in Thaiszia colours.
- *
  * Article landing page body (overrides templates/frontend/objects/article_details.tpl).
  *
  * Layout per the approved design:
@@ -10,15 +8,15 @@
  *   desktop:  [ abstract · keywords · references · … ]  [ actions | side menu · citation · details ]
  *   mobile:   actions (PDF, Cite) → abstract … → citation · details
  *
- * The action block (.thz-article__actions) is a separate element placed BEFORE the main
+ * The action block (.gc-article__actions) is a separate element placed BEFORE the main
  * text in the source order; the bibliographic/citation column (.entry_details) stays AFTER it.
  * CSS grid puts both in the right column on desktop. All native data, hooks and
  * plugin outputs of the Default theme template are preserved.
  *
  * @uses $article Submission
  * @uses $publication Publication
- * @uses $thzAuthors array, $thzAffiliations array, $thzNumberAffiliations bool, $thzLicence string  (theme plugin)
- * @uses $thzPublicationLanguage string (theme plugin)
+ * @uses $gcAuthors array, $gcAffiliations array, $gcNumberAffiliations bool  (theme plugin)
+ * @uses $gcPublicationLanguage string (theme plugin)
  *}
 {if !$heading}
 	{assign var="heading" value="h3"}
@@ -27,14 +25,14 @@
 {if $doiObject}
 	{assign var="doiUrl" value=$doiObject->getData('resolvingUrl')|escape}
 {/if}
-{capture assign="thzDetailsHook"}{call_hook name="Templates::Article::Details"}{/capture}
-{assign var="thzHasCitation" value=($thzDetailsHook && strpos($thzDetailsHook, 'thz-citation') !== false)}
-{* licence of the article, or the journal's default licence (Distribution › Licence) *}
-{assign var="thzLicenseUrl" value=$publication->getData('licenseUrl')|default:$currentContext->getData('licenseUrl')}
-{assign var="thzHasLicense" value=($currentContext->getLocalizedData('licenseTerms') || $thzLicenseUrl)}
-{assign var="thzHasSimilar" value=($thzArticlePageFooter && strpos($thzArticlePageFooter, 'articlesBySimilarityList') !== false)}
+{capture assign="gcDetailsHook"}{call_hook name="Templates::Article::Details"}{/capture}
+{assign var="gcHasCitation" value=($gcDetailsHook && strpos($gcDetailsHook, 'gc-citation') !== false)}
+{* 1.2.0: licence of the article, or the journal's default licence (Distribution › Licence) *}
+{assign var="gcLicenseUrl" value=$publication->getData('licenseUrl')|default:$currentContext->getData('licenseUrl')}
+{assign var="gcHasLicense" value=($currentContext->getLocalizedData('licenseTerms') || $gcLicenseUrl)}
+{assign var="gcHasSimilar" value=($gcArticlePageFooter && strpos($gcArticlePageFooter, 'articlesBySimilarityList') !== false)}
 
-<article class="obj_article_details thz-article">
+<article class="obj_article_details gc-article">
 
 	{* Indicate if this is only a preview *}
 	{if $publication->getData('status') !== PKP\submission\PKPSubmission::STATUS_PUBLISHED}
@@ -54,9 +52,9 @@
 	{/if}
 
 	{* ---------- Article header ---------- *}
-	<header class="thz-article__header">
+	<header class="gc-article__header">
 		{if $section}
-			<p class="thz-eyebrow">{$section->getLocalizedTitle()|escape}</p>
+			<p class="gc-eyebrow">{$section->getLocalizedTitle()|escape}</p>
 		{/if}
 
 		<h1 class="page_title">
@@ -69,18 +67,18 @@
 			</h2>
 		{/if}
 
-		{if $thzAuthors}
-			<section class="item authors thz-authors">
+		{if $gcAuthors}
+			<section class="item authors gc-authors">
 				<h2 class="pkp_screen_reader">{translate key="article.authors"}</h2>
-				<ul class="authors thz-authors__list">
-					{foreach from=$thzAuthors item=thzAuthorItem}
-						{assign var="author" value=$thzAuthorItem.author}
+				<ul class="authors gc-authors__list">
+					{foreach from=$gcAuthors item=gcAuthorItem}
+						{assign var="author" value=$gcAuthorItem.author}
 						<li>
 							{* Active author name: native OJS search filtered by author (search/search?authors=…) *}
-							{capture assign="thzAuthorTitle"}{translate key="plugins.themes.thaiszia.authorArticles" name=$author->getFullName()|escape}{/capture}
-							<a class="name thz-author-link" href="{url page="search" op="search" authors=$author->getFullName()}" title="{$thzAuthorTitle|escape}">{$author->getFullName()|escape}</a>
-							{if $thzNumberAffiliations && $thzAuthorItem.affiliationIndexes}
-								<sup class="thz-authors__ref">{foreach from=$thzAuthorItem.affiliationIndexes item=thzIdx name=thzIdxs}{if !$smarty.foreach.thzIdxs.first},{/if}{$thzIdx}{/foreach}</sup>
+							{capture assign="gcAuthorTitle"}{translate key="plugins.themes.gcass.authorArticles" name=$author->getFullName()|escape}{/capture}
+							<a class="name gc-author-link" href="{url page="search" op="search" authors=$author->getFullName()}" title="{$gcAuthorTitle|escape}">{$author->getFullName()|escape}</a>
+							{if $gcNumberAffiliations && $gcAuthorItem.affiliationIndexes}
+								<sup class="gc-authors__ref">{foreach from=$gcAuthorItem.affiliationIndexes item=gcIdx name=gcIdxs}{if !$smarty.foreach.gcIdxs.first},{/if}{$gcIdx}{/foreach}</sup>
 							{/if}
 							{assign var=authorUserGroup value=$userGroupsById[$author->getData('userGroupId')]}
 							{if $authorUserGroup && $authorUserGroup->showTitle}
@@ -97,13 +95,13 @@
 						</li>
 					{/foreach}
 				</ul>
-				{if $thzAffiliations}
-					<ul class="thz-authors__affiliations">
-						{foreach from=$thzAffiliations item=thzAff name=thzAffs}
+				{if $gcAffiliations}
+					<ul class="gc-authors__affiliations">
+						{foreach from=$gcAffiliations item=gcAff name=gcAffs}
 							<li class="affiliation">
-								{if $thzNumberAffiliations}<sup>{$smarty.foreach.thzAffs.iteration}</sup>{/if}
-								<span>{$thzAff.name|escape}</span>
-								{if $thzAff.ror}<a href="{$thzAff.ror|escape}">{$rorIdIcon}</a>{/if}
+								{if $gcNumberAffiliations}<sup>{$smarty.foreach.gcAffs.iteration}</sup>{/if}
+								<span>{$gcAff.name|escape}</span>
+								{if $gcAff.ror}<a href="{$gcAff.ror|escape}">{$rorIdIcon}</a>{/if}
 							</li>
 						{/foreach}
 					</ul>
@@ -112,58 +110,58 @@
 		{/if}
 
 		{* Meta row: published · pages · language · DOI *}
-		<dl class="thz-meta">
+		<dl class="gc-meta">
 			{if $publication->getData('datePublished')}
-				<div class="thz-meta__item">
-					<dt>{translate key="plugins.themes.thaiszia.published"}</dt>
+				<div class="gc-meta__item">
+					<dt>{translate key="plugins.themes.gcass.published"}</dt>
 					<dd>{$firstPublication->getData('datePublished')|date_format:$dateFormatShort}</dd>
 				</div>
 			{/if}
 			{if $publication->getData('pages')}
-				<div class="thz-meta__item">
-					<dt>{translate key="plugins.themes.thaiszia.pages"}</dt>
+				<div class="gc-meta__item">
+					<dt>{translate key="plugins.themes.gcass.pages"}</dt>
 					<dd>{$publication->getData('pages')|escape}</dd>
 				</div>
 			{/if}
-			{if $thzPublicationLanguage}
-				<div class="thz-meta__item">
-					<dt>{translate key="plugins.themes.thaiszia.language"}</dt>
-					<dd>{$thzPublicationLanguage|escape}</dd>
+			{if $gcPublicationLanguage}
+				<div class="gc-meta__item">
+					<dt>{translate key="plugins.themes.gcass.language"}</dt>
+					<dd>{$gcPublicationLanguage|escape}</dd>
 				</div>
 			{/if}
 			{if $doiObject}
-				<div class="thz-meta__item thz-meta__item--doi item doi">
+				<div class="gc-meta__item gc-meta__item--doi item doi">
 					<dt>{translate key="doi.readerDisplayName"}</dt>
 					<dd class="value"><a href="{$doiUrl}">{$doiUrl}</a></dd>
 				</div>
-				{assign var="thzDoi" value=$doiObject->getData('doi')}
+				{assign var="gcDoi" value=$doiObject->getData('doi')}
 			{/if}
 		</dl>
-		{* citations from OpenAlex in their own row under the article details – count, what OpenAlex draws on,
+		{* 1.3.0: citations from OpenAlex in their own row under the article details – count, what OpenAlex draws on,
 		   and an expandable list of citing works (loaded in the browser from api.openalex.org by the article DOI) *}
-		{if $thzDoi}
-			<div class="thz-cites" data-doi="{$thzDoi|escape}" data-show="{translate|escape key="plugins.themes.thaiszia.citedByShow"}" data-hide="{translate|escape key="plugins.themes.thaiszia.citedByHide"}">
-				<h2 class="thz-cites__label">{translate key="plugins.themes.thaiszia.citations"}</h2>
-				<div class="thz-cites__row">
-					<button type="button" class="thz-cites__n" aria-expanded="false" aria-controls="thz-citedby" disabled><span class="thz-cites__num">…</span><span class="thz-cites-arrow" aria-hidden="true"></span></button>
-					<span class="thz-cites__db"><strong>{translate key="plugins.themes.thaiszia.citationsSource"}</strong><span class="thz-cites__src">{translate key="plugins.themes.thaiszia.citationsSources"}</span></span>
-					<button type="button" class="thz-cites__toggle" aria-expanded="false" aria-controls="thz-citedby" hidden></button>
+		{if $gcDoi}
+			<div class="gc-cites" data-doi="{$gcDoi|escape}" data-show="{translate|escape key="plugins.themes.gcass.citedByShow"}" data-hide="{translate|escape key="plugins.themes.gcass.citedByHide"}">
+				<h2 class="gc-cites__label">{translate key="plugins.themes.gcass.citations"}</h2>
+				<div class="gc-cites__row">
+					<button type="button" class="gc-cites__n" aria-expanded="false" aria-controls="gc-citedby" disabled><span class="gc-cites__num">…</span><span class="gc-cites-arrow" aria-hidden="true"></span></button>
+					<span class="gc-cites__db"><strong>{translate key="plugins.themes.gcass.citationsSource"}</strong><span class="gc-cites__src">{translate key="plugins.themes.gcass.citationsSources"}</span></span>
+					<button type="button" class="gc-cites__toggle" aria-expanded="false" aria-controls="gc-citedby" hidden></button>
 				</div>
-				<div class="thz-citedby" id="thz-citedby" hidden>
-					<h3 class="thz-citedby__title">{translate key="plugins.themes.thaiszia.citedByTitle"}</h3>
-					<ol class="thz-citedby__list"></ol>
+				<div class="gc-citedby" id="gc-citedby" hidden>
+					<h3 class="gc-citedby__title">{translate key="plugins.themes.gcass.citedByTitle"}</h3>
+					<ol class="gc-citedby__list"></ol>
 				</div>
 			</div>
 			<script>
 			(function () {
-				var root = document.querySelector('.thz-cites');
+				var root = document.querySelector('.gc-cites');
 				if (!root || !window.fetch) { return; }
-				var nBtn = root.querySelector('.thz-cites__n');
-				var num = root.querySelector('.thz-cites__num');
-				var tBtn = root.querySelector('.thz-cites__toggle');
-				var box = root.querySelector('.thz-citedby');
-				var list = root.querySelector('.thz-citedby__list');
-				var mail = '{$thzContactEmail|escape:"javascript"}';
+				var nBtn = root.querySelector('.gc-cites__n');
+				var num = root.querySelector('.gc-cites__num');
+				var tBtn = root.querySelector('.gc-cites__toggle');
+				var box = root.querySelector('.gc-citedby');
+				var list = root.querySelector('.gc-citedby__list');
+				var mail = '{$gcContactEmail|escape:"javascript"}';
 				var q = mail ? '&mailto=' + encodeURIComponent(mail) : '';
 				var api = 'https://api.openalex.org/works';
 				function fail() { num.textContent = '–'; }
@@ -192,7 +190,7 @@
 									var names = (x.authorships || []).map(function (au) { return au.author && au.author.display_name; }).filter(Boolean);
 									var src = x.primary_location && x.primary_location.source ? x.primary_location.source.display_name : '';
 									var meta = document.createElement('span');
-									meta.className = 'thz-citedby__meta';
+									meta.className = 'gc-citedby__meta';
 									meta.textContent = [names.slice(0, 3).join(', ') + (names.length > 3 ? ' et al.' : ''), src, x.publication_year].filter(Boolean).join(' · ');
 									li.appendChild(a); li.appendChild(meta); list.appendChild(li);
 								});
@@ -208,21 +206,21 @@
 		{/if}
 	</header>
 
-	<div class="row thz-article__body">
+	<div class="row gc-article__body">
 
 		{* ---------- Actions (before the text in source order = before the abstract on mobile) ---------- *}
-		<div class="thz-article__actions">
+		<div class="gc-article__actions">
 			{if $primaryGalleys}
 				<div class="item galleys">
 					<h2 class="pkp_screen_reader">{translate key="submission.downloads"}</h2>
 					<ul class="value galleys_links">
-						{foreach from=$primaryGalleys item=galley name=thzGalleys}
+						{foreach from=$primaryGalleys item=galley name=gcGalleys}
 							<li>
-								{if $galley->isPdfGalley()}{capture assign="thzGalleyLabel"}{translate key="plugins.themes.thaiszia.downloadPdf"}{assign var="thzLangNote" value=$galley->getGalleyLabel()|replace:$galley->getLabel():""}{if $thzLangNote}<span class="thz-btn__note">{$thzLangNote|escape}</span>{/if}<span class="thz-btn__icon" aria-hidden="true">↓</span>{/capture}{else}{assign var="thzGalleyLabel" value=""}{/if}
-								{if $smarty.foreach.thzGalleys.first}
-									{include file="frontend/objects/galley_link.tpl" parent=$article publication=$publication galley=$galley purchaseFee=$currentJournal->getData('purchaseArticleFee') purchaseCurrency=$currentJournal->getData('currency') thzLabel=$thzGalleyLabel thzClass="thz-btn thz-btn--primary"}
+								{if $galley->isPdfGalley()}{capture assign="gcGalleyLabel"}{translate key="plugins.themes.gcass.downloadPdf"}{assign var="gcLangNote" value=$galley->getGalleyLabel()|replace:$galley->getLabel():""}{if $gcLangNote}<span class="gc-btn__note">{$gcLangNote|escape}</span>{/if}<span class="gc-btn__icon" aria-hidden="true">↓</span>{/capture}{else}{assign var="gcGalleyLabel" value=""}{/if}
+								{if $smarty.foreach.gcGalleys.first}
+									{include file="frontend/objects/galley_link.tpl" parent=$article publication=$publication galley=$galley purchaseFee=$currentJournal->getData('purchaseArticleFee') purchaseCurrency=$currentJournal->getData('currency') gcLabel=$gcGalleyLabel gcClass="gc-btn gc-btn--primary"}
 								{else}
-									{include file="frontend/objects/galley_link.tpl" parent=$article publication=$publication galley=$galley purchaseFee=$currentJournal->getData('purchaseArticleFee') purchaseCurrency=$currentJournal->getData('currency') thzLabel=$thzGalleyLabel thzClass="thz-btn thz-btn--outline"}
+									{include file="frontend/objects/galley_link.tpl" parent=$article publication=$publication galley=$galley purchaseFee=$currentJournal->getData('purchaseArticleFee') purchaseCurrency=$currentJournal->getData('currency') gcLabel=$gcGalleyLabel gcClass="gc-btn gc-btn--outline"}
 								{/if}
 							</li>
 						{/foreach}
@@ -235,15 +233,15 @@
 					<ul class="value supplementary_galleys_links">
 						{foreach from=$supplementaryGalleys item=galley}
 							<li>
-								{include file="frontend/objects/galley_link.tpl" parent=$article publication=$publication galley=$galley isSupplementary="1" thzLabel="" thzClass="thz-btn thz-btn--outline"}
+								{include file="frontend/objects/galley_link.tpl" parent=$article publication=$publication galley=$galley isSupplementary="1" gcLabel="" gcClass="gc-btn gc-btn--outline"}
 							</li>
 						{/foreach}
 					</ul>
 				</div>
 			{/if}
-			{if $thzHasCitation}
-				<p class="thz-article__cite">
-					<a class="thz-btn thz-btn--outline" href="#thz-citation">{translate key="plugins.themes.thaiszia.cite"}</a>
+			{if $gcHasCitation}
+				<p class="gc-article__cite">
+					<a class="gc-btn gc-btn--outline" href="#gc-citation">{translate key="plugins.themes.gcass.cite"}</a>
 				</p>
 			{/if}
 		</div>
@@ -254,7 +252,7 @@
 			{* Abstract *}
 			{if $publication->getLocalizedData('abstract')}
 				<section class="item abstract">
-					<h2 class="label">{translate key="plugins.themes.thaiszia.abstract"}</h2>
+					<h2 class="label">{translate key="plugins.themes.gcass.abstract"}</h2>
 					{$publication->getLocalizedData('abstract')|strip_unsafe_html}
 				</section>
 			{/if}
@@ -262,12 +260,12 @@
 			{* Keywords *}
 			{if !empty($publication->getLocalizedData('keywords'))}
 				<section class="item keywords">
-					<h2 class="label">{translate key="plugins.themes.thaiszia.keywords"}</h2>
-					<ul class="value thz-keywords">
+					<h2 class="label">{translate key="plugins.themes.gcass.keywords"}</h2>
+					<ul class="value gc-keywords">
 						{foreach name="keywords" from=$publication->getLocalizedData('keywords') item="keyword"}
-							{* Active keyword: OJS search for the keyword *}
-							{capture assign="thzKeywordTitle"}{translate key="plugins.themes.thaiszia.keywordArticles" keyword=$keyword.name|escape}{/capture}
-							<li><a class="thz-keyword-link" href="{url page="search" op="search" query=$keyword.name}" title="{$thzKeywordTitle|escape}">{$keyword.name|escape}</a></li>
+							{* Active keyword: all articles of the journal with exactly this keyword (search/search?keyword=…, see GcassThemePlugin::keywordSearch) *}
+							{capture assign="gcKeywordTitle"}{translate key="plugins.themes.gcass.keywordArticles" keyword=$keyword.name|escape}{/capture}
+							<li><a class="gc-keyword-link" href="{url page="search" op="search" keyword=$keyword.name}" title="{$gcKeywordTitle|escape}">{$keyword.name|escape}</a></li>
 						{/foreach}
 					</ul>
 				</section>
@@ -292,7 +290,7 @@
 			{* References *}
 			{if count($parsedCitations) || (string) $publication->getData('citationsRaw')}
 				<section class="item references">
-					<h2 class="label">{translate key="plugins.themes.thaiszia.references"}</h2>
+					<h2 class="label">{translate key="plugins.themes.gcass.references"}</h2>
 					<div class="value">
 						{if count($parsedCitations)}
 							{foreach from=$parsedCitations item="parsedCitation"}
@@ -350,21 +348,21 @@
 		{* ---------- Side column: menu · citation · bibliographic details · licence ---------- *}
 		<div class="entry_details">
 
-			<nav class="thz-article__menu" aria-label="{translate|escape key="plugins.themes.thaiszia.articleMenu"}">
+			<nav class="gc-article__menu" aria-label="{translate|escape key="plugins.themes.gcass.articleMenu"}">
 				<ul>
-					<li><a href="#thz-biblio">{translate key="plugins.themes.thaiszia.bibliographicDetails"}</a></li>
-					{if $thzHasLicense}<li><a href="#thz-license">{translate key="plugins.themes.thaiszia.license"}</a></li>{/if}
-					{if $thzHasSimilar}<li><a href="#articlesBySimilarityList">{translate key="plugins.themes.thaiszia.relatedArticles"}</a></li>{/if}
+					<li><a href="#gc-biblio">{translate key="plugins.themes.gcass.bibliographicDetails"}</a></li>
+					{if $gcHasLicense}<li><a href="#gc-license">{translate key="plugins.themes.gcass.license"}</a></li>{/if}
+					{if $gcHasSimilar}<li><a href="#articlesBySimilarityList">{translate key="plugins.themes.gcass.relatedArticles"}</a></li>{/if}
 				</ul>
 			</nav>
 
 			{* Citation (Citation Style Language plugin) and other plugin output of this hook *}
-			{$thzDetailsHook}
+			{$gcDetailsHook}
 
 			{* Bibliographic details *}
-			<section class="item thz-biblio" id="thz-biblio">
-				<h2 class="label">{translate key="plugins.themes.thaiszia.bibliographicDetails"}</h2>
-				<dl class="thz-biblio__list">
+			<section class="item gc-biblio" id="gc-biblio">
+				<h2 class="label">{translate key="plugins.themes.gcass.bibliographicDetails"}</h2>
+				<dl class="gc-biblio__list">
 					{if $issue}
 						<div class="sub_item issue">
 							<dt>{translate key="issue.issue"}</dt>
@@ -379,7 +377,7 @@
 					{/if}
 					{if $publication->getData('datePublished')}
 						<div class="sub_item published">
-							<dt>{translate key="plugins.themes.thaiszia.published"}</dt>
+							<dt>{translate key="plugins.themes.gcass.published"}</dt>
 							<dd>
 								{if $firstPublication->getId() === $publication->getId()}
 									{$firstPublication->getData('datePublished')|date_format:$dateFormatShort}
@@ -447,15 +445,17 @@
 			</section>
 
 			{* Licensing info *}
-			{if $thzHasLicense}
-				<section class="item copyright" id="thz-license">
-					<h2 class="label">{translate key="plugins.themes.thaiszia.license"}</h2>
-					<p class="thz-oa-badge thz-oa-badge--small"><span class="thz-oa-badge__lock" aria-hidden="true"></span>Open Access</p>
-					{if !$publication->getData('licenseUrl') && $thzLicenseUrl}
-						<p class="thz-license-note">
-							{if $thzLicence}<a href="{$thzLicenseUrl|escape}" rel="license" class="thz-cc">{$thzLicence|escape}</a>{/if}
-							{translate key="plugins.themes.thaiszia.oa.articleNote" url=$thzLicenseUrl|escape}
-						</p>
+			{if $gcHasLicense}
+				<section class="item copyright" id="gc-license">
+					<h2 class="label">{translate key="plugins.themes.gcass.license"}</h2>
+					<p class="gc-oa-badge gc-oa-badge--small"><span class="gc-oa-badge__lock" aria-hidden="true"></span>Open Access</p>
+					{if !$publication->getData('licenseUrl') && $gcLicenseUrl}
+						{if $gcLicenseUrl|regex_replace:'#.*by-nc-nd/4\.0.*#':'GC_CC' == 'GC_CC'}
+							<a href="{$gcLicenseUrl|escape}" rel="license" class="gc-cc-badge"><img src="https://licensebuttons.net/l/by-nc-nd/4.0/88x31.png" alt="CC BY-NC-ND 4.0" width="88" height="31"></a>
+							<p class="gc-license-note">{translate key="plugins.themes.gcass.oa.articleNote"}</p>
+						{else}
+							<p><a href="{$gcLicenseUrl|escape}" rel="license">{$gcLicenseUrl|escape}</a></p>
+						{/if}
 					{/if}
 					{if $publication->getData('licenseUrl')}
 						{if $ccLicenseBadge}

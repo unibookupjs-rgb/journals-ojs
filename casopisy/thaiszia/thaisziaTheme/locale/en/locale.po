@@ -1,260 +1,522 @@
 msgid ""
 msgstr ""
-"Content-Type: text/plain; charset=UTF-8\n"
 "Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+msgid "plugins.themes.gcass.name"
+msgstr "Thaiszia – Journal of Botany"
+
+msgid "plugins.themes.gcass.description"
+msgstr "Child theme (Default theme) of Thaiszia – Journal of Botany."
+
+msgid "plugins.themes.gcass.option.topbar.label"
+msgstr "Top bar text"
+
+msgid "plugins.themes.gcass.option.topbar.description"
+msgstr "Institution name shown in the header top bar. If empty, the theme default is used."
+
+msgid "plugins.themes.gcass.option.subtitle.label"
+msgstr "Header subtitle"
+
+msgid "plugins.themes.gcass.option.subtitle.description"
+msgstr "Short subtitle under the journal name in the map header. If empty, the theme default is used."
+
+msgid "plugins.themes.gcass.topbar"
+msgstr "Pavol Jozef Šafárik University in Košice"
+
+msgid "plugins.themes.gcass.subtitle"
+msgstr "Journal of Botany"
+
+msgid "plugins.themes.gcass.languages"
+msgstr "Language"
+
+msgid "plugins.themes.gcass.menu"
+msgstr "Menu"
+
+msgid "plugins.themes.gcass.search"
+msgstr "Search"
+
+msgid "plugins.themes.gcass.home"
+msgstr "Home"
+
+msgid "plugins.themes.gcass.archive"
+msgstr "Archive"
+
+msgid "plugins.themes.gcass.article"
+msgstr "Article"
+
+msgid "plugins.themes.gcass.currentIssue"
+msgstr "Current issue"
+
+msgid "plugins.themes.gcass.viewIssue"
+msgstr "View issue"
+
+msgid "plugins.themes.gcass.articlesInIssue"
+msgstr "Articles in this issue"
+
+msgid "plugins.themes.gcass.volume"
+msgstr "Volume"
+
+msgid "plugins.themes.gcass.number"
+msgstr "Issue"
+
+msgid "plugins.themes.gcass.published"
+msgstr "Published"
+
+msgid "plugins.themes.gcass.pages"
+msgstr "Pages"
+
+msgid "plugins.themes.gcass.language"
+msgstr "Language"
+
+msgid "plugins.themes.gcass.downloadPdf"
+msgstr "Download PDF"
+
+msgid "plugins.themes.gcass.cite"
+msgstr "Cite article"
+
+msgid "plugins.themes.gcass.articleMenu"
+msgstr "Article page contents"
+
+msgid "plugins.themes.gcass.bibliographicDetails"
+msgstr "Bibliographic details"
+
+msgid "plugins.themes.gcass.license"
+msgstr "Licence"
+
+msgid "plugins.themes.gcass.relatedArticles"
+msgstr "Related articles"
+
+msgid "plugins.themes.gcass.citation"
+msgstr "How to cite"
+
+msgid "plugins.themes.gcass.exportCitation"
+msgstr "Export citation"
+
+msgid "plugins.themes.gcass.abstract"
+msgstr "Abstract"
+
+msgid "plugins.themes.gcass.keywords"
+msgstr "Keywords"
+
+msgid "plugins.themes.gcass.references"
+msgstr "References"
+
+msgid "plugins.themes.gcass.archiveTitle"
+msgstr "Issue archive"
+
+msgid "plugins.themes.gcass.archiveLead"
+msgstr "All published issues in one place."
+
+msgid "plugins.themes.gcass.archiveSearch"
+msgstr "Search the archive"
+
+msgid "plugins.themes.gcass.filterYear"
+msgstr "Year of publication"
+
+msgid "plugins.themes.gcass.allYears"
+msgstr "All years"
+
+msgid "plugins.themes.gcass.show"
+msgstr "Show"
+
+msgid "plugins.themes.gcass.issuesShown"
+msgstr "Issues shown: %d"
+
+
+msgid "plugins.themes.gcass.authorArticles"
+msgstr "All articles by {$name}"
+
+msgid "plugins.themes.gcass.keywordArticles"
+msgstr "Articles with the keyword “{$keyword}”"
+
+msgid "plugins.themes.gcass.searchTitle"
+msgstr "Search"
+
+msgid "plugins.themes.gcass.searchResultsFor"
+msgstr "Search results: “{$term}”"
+
+msgid "plugins.themes.gcass.searchFor"
+msgstr "Search for"
+
+msgid "plugins.themes.gcass.searchPlaceholder"
+msgstr "Search term"
+
+msgid "plugins.themes.gcass.advancedFilters"
+msgstr "Advanced search"
+
+msgid "plugins.themes.gcass.dateFrom"
+msgstr "Published after"
+
+msgid "plugins.themes.gcass.dateTo"
+msgstr "Published before"
+
+msgid "plugins.themes.gcass.year"
+msgstr "Year"
+
+msgid "plugins.themes.gcass.month"
+msgstr "Month"
+
+msgid "plugins.themes.gcass.day"
+msgstr "Day"
+
+msgid "plugins.themes.gcass.searchAuthor"
+msgstr "Author"
+
+msgid "plugins.themes.gcass.searchResults"
+msgstr "Search results"
+
+msgid "plugins.themes.gcass.resultsFound"
+msgstr "Articles found: {$count}"
+
+msgid "plugins.themes.gcass.noResults"
+msgstr "No articles found."
+
+msgid "plugins.themes.gcass.fullText"
+msgstr "full text"
+
+msgid "plugins.themes.gcass.option.logoMode.label"
+msgstr "Logo in the header"
+
+msgid "plugins.themes.gcass.option.logoMode.description"
+msgstr "Upload the logo in Settings › Website › Appearance › Logo. Without a logo only the text title is shown."
+
+msgid "plugins.themes.gcass.option.logoMode.beside"
+msgstr "Logo beside the journal name"
+
+msgid "plugins.themes.gcass.option.logoMode.logo"
+msgstr "Logo only (the logo contains the journal name)"
+
+msgid "plugins.themes.gcass.option.headerBackground.label"
+msgstr "Header background"
+
+msgid "plugins.themes.gcass.option.headerBackground.description"
+msgstr "Background of the band with the journal name. The map is part of the theme; your own image comes from Appearance › Homepage image (do not upload the logo there, it belongs in the Logo field)."
+
+msgid "plugins.themes.gcass.option.headerBackground.navy"
+msgstr "Dark blue colour"
+
+msgid "plugins.themes.gcass.option.headerBackground.image"
+msgstr "Own homepage image tinted dark blue"
+
+msgid "plugins.themes.gcass.option.headerBackground.map"
+msgstr "Map supplied with the theme, tinted dark blue (recommended)"
+
+msgid "plugins.themes.gcass.journalFacts"
+msgstr "Journal details"
+
+msgid "plugins.themes.gcass.facts.publisher"
+msgstr "Publisher"
+
+msgid "plugins.themes.gcass.facts.issn"
+msgstr "ISSN"
+
+msgid "plugins.themes.gcass.facts.eissn"
+msgstr "eISSN"
+
+msgid "plugins.themes.gcass.facts.address"
+msgstr "Editorial office"
+
+msgid "plugins.themes.gcass.facts.email"
+msgstr "E-mail"
+
+msgid "plugins.themes.gcass.archiveIssues.one"
+msgstr "{$count} issue"
+
+msgid "plugins.themes.gcass.archiveIssues.few"
+msgstr "{$count} issues"
+
+msgid "plugins.themes.gcass.archiveIssues.many"
+msgstr "{$count} issues"
+
+msgid "plugins.themes.gcass.archiveExpandAll"
+msgstr "Expand all years"
+
+msgid "plugins.themes.gcass.archiveCollapse"
+msgstr "Collapse older years"
+
+msgid "plugins.themes.gcass.archiveIssueContents"
+msgstr "Table of contents"
+
+msgid "plugins.themes.gcass.archiveVolume"
+msgstr "Vol. {$volume}"
+
+# --- 1.0.7 ---
+
+msgid "plugins.themes.gcass.topbar.issnPrint"
+msgstr "ISSN {$issn} (print)"
+
+msgid "plugins.themes.gcass.topbar.issnOnline"
+msgstr "ISSN {$issn} (online)"
+
+msgid "plugins.themes.gcass.hero.kicker"
+msgstr "Peer-reviewed journal of the Botanical Garden, UPJŠ · since 1991"
+
+msgid "plugins.themes.gcass.hero.volume"
+msgstr "Volume {$volume}"
+
+msgid "plugins.themes.gcass.hero.toc"
+msgstr "Table of contents"
+
+msgid "plugins.themes.gcass.indexing.label"
+msgstr "Indexing & metrics"
+
+msgid "plugins.themes.gcass.indexing.since"
+msgstr "since {$year}"
+
+msgid "plugins.themes.gcass.indexing.sinceClarivate"
+msgstr "Clarivate, since {$year}"
+
+msgid "plugins.themes.gcass.footer.university"
+msgstr "Pavol Jozef Šafárik University in Košice"
+
+msgid "plugins.themes.gcass.footer.publisher"
+msgstr "ŠafárikPress Publishing House of the University Library, UPJŠ"
+
+msgid "plugins.themes.gcass.footer.ojs"
+msgstr "The journal runs on <a href=\"https://pkp.sfu.ca/software/ojs/\">Open Journal Systems (OJS)</a>, open-source software developed by the <a href=\"https://pkp.sfu.ca/\">Public Knowledge Project (PKP)</a>."
+
+# --- 1.1.0 ---
+
+msgid "plugins.themes.gcass.home.aboutKicker"
+msgstr "Scope"
+
+msgid "plugins.themes.gcass.home.aboutTitle"
+msgstr "About the Journal"
+
+msgid "plugins.themes.gcass.home.aboutFallback"
+msgstr "Thaiszia – Journal of Botany is an international peer-reviewed journal of botany published since 1991 by the Botanical Garden of Pavol Jozef Šafárik University in Košice."
+
+msgid "plugins.themes.gcass.home.aboutMore"
+msgstr "More about the journal"
+
+msgid "plugins.themes.gcass.home.periodicityLabel"
+msgstr "Frequency"
+
+msgid "plugins.themes.gcass.home.periodicity"
+msgstr "2 issues per year – June and December"
+
+msgid "plugins.themes.gcass.home.reviewKicker"
+msgstr "For authors"
+
+msgid "plugins.themes.gcass.home.reviewTitle"
+msgstr "Review process"
+
+msgid "plugins.themes.gcass.home.guidelines"
+msgstr "Author guidelines"
+
+msgid "plugins.themes.gcass.home.step1.title"
+msgstr "Submission"
+
+msgid "plugins.themes.gcass.home.step1.text"
+msgstr "Manuscript prepared with the template and sent to the editorial office."
+
+msgid "plugins.themes.gcass.home.step2.title"
+msgstr "Editorial check"
+
+msgid "plugins.themes.gcass.home.step2.text"
+msgstr "Check of scope and formal requirements."
+
+msgid "plugins.themes.gcass.home.step3.title"
+msgstr "Peer review"
+
+msgid "plugins.themes.gcass.home.step3.text"
+msgstr "At least two independent reviewers."
+
+msgid "plugins.themes.gcass.home.step4.title"
+msgstr "Decision"
+
+msgid "plugins.themes.gcass.home.step4.text"
+msgstr "Decision of the editor-in-chief and revisions by the authors."
+
+msgid "plugins.themes.gcass.home.step5.title"
+msgstr "Acceptance"
+
+msgid "plugins.themes.gcass.home.step5.text"
+msgstr "Final acceptance and inclusion in an issue."
+
+msgid "plugins.themes.gcass.submit"
+msgstr "Submit a manuscript"
+
+msgid "plugins.themes.gcass.issue.whole"
+msgstr "Whole issue"
+
+msgid "plugins.themes.gcass.issue.archiveButton"
+msgstr "Issue archive"
+
+msgid "plugins.themes.gcass.issue.issuedOn"
+msgstr "Published {$date}"
+
+msgid "plugins.themes.gcass.issue.contents"
+msgstr "Table of contents"
+
+msgid "plugins.themes.gcass.issue.wholePdf"
+msgstr "Whole issue (PDF)"
+
+msgid "plugins.themes.gcass.issue.facts"
+msgstr "Issue details"
+
+msgid "plugins.themes.gcass.issue.onlineIssn"
+msgstr "Online ISSN"
+
+msgid "plugins.themes.gcass.archive.stats"
+msgstr "{$volumes} volumes · {$issues} issues"
+
+msgid "plugins.themes.gcass.archive.latest"
+msgstr "Latest issues"
+
+msgid "plugins.themes.gcass.archive.current"
+msgstr "Current"
+
+msgid "plugins.themes.gcass.archive.older"
+msgstr "Earlier volumes"
+
+msgid "plugins.themes.gcass.footer.about"
+msgstr "International peer-reviewed journal of botany of the Botanical Garden, Pavol Jozef Šafárik University in Košice. Published since 1991."
+
+msgid "plugins.themes.gcass.footer.journal"
+msgstr "Journal"
+
+msgid "plugins.themes.gcass.footer.board"
+msgstr "Editorial Board"
+
+msgid "plugins.themes.gcass.footer.ethics"
+msgstr "Publication ethics"
+
+msgid "plugins.themes.gcass.footer.openAccess"
+msgstr "Open access and licence"
+
+msgid "plugins.themes.gcass.footer.privacy"
+msgstr "Privacy statement"
+
+msgid "plugins.themes.gcass.footer.authors"
+msgstr "For authors"
+
+msgid "plugins.themes.gcass.footer.review"
+msgstr "Editorial policy and peer review"
+
+msgid "plugins.themes.gcass.footer.contact"
+msgstr "Contact"
+
+msgid "plugins.themes.gcass.footer.contactPage"
+msgstr "Contact the editorial office"
+
+msgid "plugins.themes.gcass.footer.portal"
+msgstr "UPJŠ Scientific Journals Portal"
+
+msgid "plugins.themes.gcass.hero.submitKicker"
+msgstr "For authors"
+
+msgid "plugins.themes.gcass.hero.submitTitle"
+msgstr "Submit a<br>manuscript"
+
+msgid "plugins.themes.gcass.hero.submitGo"
+msgstr "Start submission"
+
+msgid "plugins.themes.gcass.facts.publisherValue"
+msgstr "Pavol Jozef Šafárik University in Košice – ŠafárikPress Publishing House of the University Library, UPJŠ"
+
+msgid "plugins.themes.gcass.footer.faculty"
+msgstr "Botanical Garden"
+
+msgid "plugins.themes.gcass.facts.faculty"
+msgstr "Published by"
+
+msgid "plugins.themes.gcass.facts.facultyValue"
+msgstr "Botanical Garden, Pavol Jozef Šafárik University in Košice"
+
+msgid "plugins.themes.gcass.address"
+msgstr "Thaiszia – Journal of Botany\nBotanical Garden, P. J. Šafárik University\nMánesova 23\n043 52 Košice\nSlovakia"
+
+msgid "plugins.themes.gcass.nav.home"
+msgstr "Home"
+
+msgid "plugins.themes.gcass.nav.submitArticle"
+msgstr "Submit an article"
+
+msgid "plugins.themes.gcass.oa.kicker"
+msgstr "Open access"
+
+msgid "plugins.themes.gcass.oa.title"
+msgstr "Open access and licence"
+
+msgid "plugins.themes.gcass.oa.text"
+msgstr "All articles in Thaiszia – Journal of Botany are freely available online from the moment of publication. Anyone can read, download, print, share and cite them free of charge and without registration. Authors retain copyright and grant the journal the right of first publication. Articles are published under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International licence (CC BY-NC-ND 4.0). What this means:"
+
+msgid "plugins.themes.gcass.oa.more"
+msgstr "Open access, licence and copyright"
+
+msgid "plugins.themes.gcass.oa.by.title"
+msgstr "Attribution"
+
+msgid "plugins.themes.gcass.oa.by.text"
+msgstr "Every use must credit the authors, the article title, the journal and a link to the source (DOI)."
+
+msgid "plugins.themes.gcass.oa.nc.title"
+msgstr "NonCommercial"
+
+msgid "plugins.themes.gcass.oa.nc.text"
+msgstr "The article may not be used for commercial purposes, such as selling it or earning money from it."
+
+msgid "plugins.themes.gcass.oa.nd.title"
+msgstr "NoDerivatives"
+
+msgid "plugins.themes.gcass.oa.nd.text"
+msgstr "The article may be shared only in its original form, without changes, translations or other derivative works."
+
+msgid "plugins.themes.gcass.oa.articleNote"
+msgstr "You may freely read, download and share the article with credit to the authors and the source, for non-commercial purposes and without changes."
+
+msgid "plugins.themes.gcass.copyrightTitle"
+msgstr "Copyright and licence"
+
+msgid "plugins.themes.gcass.copyrightLicence"
+msgstr "Articles are published in open access under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International licence (CC BY-NC-ND 4.0)."
+
+msgid "plugins.themes.gcass.privacyTitle"
+msgstr "Privacy statement"
+
+msgid "plugins.themes.gcass.privacyShort"
+msgstr "We process the personal data of authors, reviewers and users only for editorial work, peer review and publishing the journal, in accordance with the GDPR."
+
+msgid "plugins.themes.gcass.privacyMore"
+msgstr "Full privacy statement"
+
+msgid "plugins.themes.gcass.citations"
+msgstr "Citations"
+
+msgid "plugins.themes.gcass.citationsSource"
+msgstr "according to OpenAlex"
+
+msgid "plugins.themes.gcass.citedByTitle"
+msgstr "Citing publications · OpenAlex"
+
+msgid "plugins.themes.gcass.citedByNote"
+msgstr "Source: OpenAlex – an open index of scholarly works (data from Crossref and other sources)."
+
+msgid "plugins.themes.gcass.citationsSources"
+msgstr "(Crossref, DataCite, ORCID, PubMed, DOAJ, arXiv, Zenodo and institutional repositories)"
+
+msgid "plugins.themes.gcass.citedByShow"
+msgstr "Show citing works ▾"
+
+msgid "plugins.themes.gcass.citedByHide"
+msgstr "Hide citing works ▴"
+
+msgid "plugins.themes.gcTheme.name"
+msgstr "Thaiszia"
+
+msgid "plugins.themes.gcTheme.description"
+msgstr "Thaiszia – Journal of Botany: child theme built on the GC theme (same layout), Thaiszia graphics."
+
+msgid "plugins.themes.gcass.footer.subscription"
+msgstr "Subscription and exchange"
 
 msgid "plugins.themes.thaiszia.name"
 msgstr "Thaiszia"
 
 msgid "plugins.themes.thaiszia.description"
-msgstr "Thaiszia – Journal of Botany: child theme of the Default theme in the herbarium-sheet design (dark green header, numbered table of contents)."
-
-msgid "plugins.themes.thaiszia.option.scopeTitle.label"
-msgstr "Headline on the home page"
-
-msgid "plugins.themes.thaiszia.option.scopeTitle.description"
-msgstr "Short headline above the journal summary. You can use <i> for italics. Leave empty for the default text."
-
-msgid "plugins.themes.thaiszia.option.firstYear.label"
-msgstr "Year of the first volume"
-
-msgid "plugins.themes.thaiszia.option.firstYear.description"
-msgstr "Shown in the facts strip on the home page."
-
-msgid "plugins.themes.thaiszia.option.indexing.label"
-msgstr "Indexed in"
-
-msgid "plugins.themes.thaiszia.option.indexing.description"
-msgstr "Databases shown in the sidebar, separated by commas."
-
-msgid "plugins.themes.thaiszia.title"
-msgstr "Thaiszia"
-
-msgid "plugins.themes.thaiszia.subtitle"
-msgstr "Journal of Botany"
-
-msgid "plugins.themes.thaiszia.kicker"
-msgstr "Botanical Garden · Pavol Jozef Šafárik University in Košice"
-
-msgid "plugins.themes.thaiszia.university"
-msgstr "Pavol Jozef Šafárik University in Košice"
-
-msgid "plugins.themes.thaiszia.garden"
-msgstr "Botanical Garden UPJŠ"
-
-msgid "plugins.themes.thaiszia.publisher"
-msgstr "Vydavateľstvo ŠafárikPress Univerzitnej knižnice UPJŠ"
-
-msgid "plugins.themes.thaiszia.print"
-msgstr "print"
-
-msgid "plugins.themes.thaiszia.doiPrefix"
-msgstr "DOI prefix"
-
-msgid "plugins.themes.thaiszia.languages"
-msgstr "Languages"
-
-msgid "plugins.themes.thaiszia.menu"
-msgstr "Menu"
-
-msgid "plugins.themes.thaiszia.searchPlaceholder"
-msgstr "Search articles, authors, taxa…"
-
-msgid "plugins.themes.thaiszia.portal"
-msgstr "Journals portal UPJŠ"
-
-msgid "plugins.themes.thaiszia.peerReviewed"
-msgstr "Peer-reviewed since 1991"
-
-msgid "plugins.themes.thaiszia.twoIssues"
-msgstr "Two issues per year"
-
-msgid "plugins.themes.thaiszia.home.scopeKicker"
-msgstr "Scope"
-
-msgid "plugins.themes.thaiszia.home.scopeTitle"
-msgstr "Plant diversity of Central Europe and the Carpathians — <i>documented, described, shared.</i>"
-
-msgid "plugins.themes.thaiszia.home.scopeText"
-msgstr "Thaiszia publishes original papers and short communications on vascular plants, bryophytes, lichens and fungi: floristics, taxonomy, chorology, phytosociology, ecology and the history of botany, with a focus on Central and Eastern Europe."
-
-msgid "plugins.themes.thaiszia.submit"
-msgstr "Submit a manuscript"
-
-msgid "plugins.themes.thaiszia.readCurrent"
-msgstr "Read the current issue"
-
-msgid "plugins.themes.thaiszia.tag.review"
-msgstr "Double-blind peer review"
-
-msgid "plugins.themes.thaiszia.tag.noFees"
-msgstr "No author fees"
-
-msgid "plugins.themes.thaiszia.pages"
-msgstr "pp."
-
-msgid "plugins.themes.thaiszia.facts"
-msgstr "Journal in numbers"
-
-msgid "plugins.themes.thaiszia.facts.volumes"
-msgstr "Volumes since {$year}"
-
-msgid "plugins.themes.thaiszia.facts.issues"
-msgstr "Issues per year"
-
-msgid "plugins.themes.thaiszia.facts.articles"
-msgstr "Articles in the current issue"
-
-msgid "plugins.themes.thaiszia.facts.doi"
-msgstr "Crossref DOI prefix"
-
-msgid "plugins.themes.thaiszia.facts.licence"
-msgstr "Open access licence"
-
-msgid "plugins.themes.thaiszia.block.journal"
-msgstr "Journal"
-
-msgid "plugins.themes.thaiszia.block.publisher"
-msgstr "Publisher"
-
-msgid "plugins.themes.thaiszia.block.issuedBy"
-msgstr "Issued by"
-
-msgid "plugins.themes.thaiszia.block.frequency"
-msgstr "Frequency"
-
-msgid "plugins.themes.thaiszia.block.oaText"
-msgstr "All articles are freely available under the {$licence} licence."
-
-msgid "plugins.themes.thaiszia.block.indexed"
-msgstr "Indexed in"
-
-msgid "plugins.themes.thaiszia.namesake.kicker"
-msgstr "The journal's namesake"
-
-msgid "plugins.themes.thaiszia.namesake.text"
-msgstr "The founder of scientific botany in Košice. From 1907 to 1910 he headed the Košice branch of the Institute for Seed Control and studied the flora of the Abaúj-Torna district. The journal bears his name in remembrance of the work that laid the foundations of the knowledge of the flora of the region."
-
-msgid "plugins.themes.thaiszia.footer.about"
-msgstr "Journal of Botany published by the Botanical Garden of Pavol Jozef Šafárik University in Košice since 1991."
-
-msgid "plugins.themes.thaiszia.footer.journal"
-msgstr "Journal"
-
-msgid "plugins.themes.thaiszia.footer.board"
-msgstr "Editorial board"
-
-msgid "plugins.themes.thaiszia.footer.authors"
-msgstr "Authors"
-
-msgid "plugins.themes.thaiszia.footer.contact"
-msgstr "Contact"
-
-msgid "plugins.themes.thaiszia.footer.contactPage"
-msgstr "Contact page"
-
-msgid "plugins.themes.thaiszia.footer.ojs"
-msgstr "This journal uses Open Journal Systems (OJS), developed by the Public Knowledge Project (PKP)."
-
-# 1.1.0 – article and issue pages (taken over from the GC theme)
-
-msgid "plugins.themes.thaiszia.abstract"
-msgstr "Abstract"
-
-msgid "plugins.themes.thaiszia.articleMenu"
-msgstr "Article page contents"
-
-msgid "plugins.themes.thaiszia.authorArticles"
-msgstr "All articles by {$name}"
-
-msgid "plugins.themes.thaiszia.bibliographicDetails"
-msgstr "Bibliographic details"
-
-msgid "plugins.themes.thaiszia.citation"
-msgstr "How to cite"
-
-msgid "plugins.themes.thaiszia.citations"
-msgstr "Citations"
-
-msgid "plugins.themes.thaiszia.citationsSource"
-msgstr "according to OpenAlex"
-
-msgid "plugins.themes.thaiszia.citationsSources"
-msgstr "(Crossref, DataCite, ORCID, PubMed, DOAJ, arXiv, Zenodo and institutional repositories)"
-
-msgid "plugins.themes.thaiszia.cite"
-msgstr "Cite article"
-
-msgid "plugins.themes.thaiszia.citedByHide"
-msgstr "Hide citing works ▴"
-
-msgid "plugins.themes.thaiszia.citedByShow"
-msgstr "Show citing works ▾"
-
-msgid "plugins.themes.thaiszia.citedByTitle"
-msgstr "Citing publications · OpenAlex"
-
-msgid "plugins.themes.thaiszia.downloadPdf"
-msgstr "Download PDF"
-
-msgid "plugins.themes.thaiszia.exportCitation"
-msgstr "Export citation"
-
-msgid "plugins.themes.thaiszia.issue.contents"
-msgstr "Table of contents"
-
-msgid "plugins.themes.thaiszia.issue.facts"
-msgstr "Issue details"
-
-msgid "plugins.themes.thaiszia.issue.onlineIssn"
-msgstr "Online ISSN"
-
-msgid "plugins.themes.thaiszia.issue.wholePdf"
-msgstr "Whole issue (PDF)"
-
-msgid "plugins.themes.thaiszia.keywordArticles"
-msgstr "Search for articles with the keyword “{$keyword}”"
-
-msgid "plugins.themes.thaiszia.keywords"
-msgstr "Keywords"
-
-msgid "plugins.themes.thaiszia.language"
-msgstr "Language"
-
-msgid "plugins.themes.thaiszia.license"
-msgstr "Licence"
-
-msgid "plugins.themes.thaiszia.number"
-msgstr "Issue"
-
-msgid "plugins.themes.thaiszia.oa.articleNote"
-msgstr "The article is freely available. You may read, download and share it under the terms of the licence."
-
-msgid "plugins.themes.thaiszia.published"
-msgstr "Published"
-
-msgid "plugins.themes.thaiszia.references"
-msgstr "References"
-
-msgid "plugins.themes.thaiszia.relatedArticles"
-msgstr "Related articles"
-
-msgid "plugins.themes.thaiszia.volume"
-msgstr "Volume"
-
-# 1.1.3
-msgid "plugins.themes.thaiszia.namesake.more"
-msgstr "More about Lajos Thaisz"
-
-# 1.3.0
-msgid "plugins.themes.thaiszia.footer.subscription"
-msgstr "Subscription and exchange"
-
-msgid "plugins.themes.thaiszia.hero.submitKicker"
-msgstr "For authors"
-
-msgid "plugins.themes.thaiszia.hero.submitTitle"
-msgstr "Submit a manuscript"
-
-msgid "plugins.themes.thaiszia.hero.submitGo"
-msgstr "Start submission"
+msgstr "Thaiszia – Journal of Botany: child theme with the Geographia Cassoviensis (GC theme) layout and herbarium-sheet graphics (green, gold)."
