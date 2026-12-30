@@ -112,6 +112,7 @@
 				<div class="gc-masthead gc-hero">
 					<div class="gc-container gc-hero__inner">
 						<div class="gc-hero__panel">
+							<a class="thz-hero__logo" href="{$homeUrl}"><img src="{$gcThemeUrl}/images/gc-logo-light.png" width="542" height="180" alt="{$gcJournalName|escape}"></a>
 							<p class="gc-hero__kicker">{translate key="plugins.themes.gcass.hero.kicker"}</p>
 							<p class="gc-hero__title">{$gcJournalName|escape}</p>
 							{if $gcSubtitle}<p class="gc-hero__text">{$gcSubtitle|escape}</p>{/if}
