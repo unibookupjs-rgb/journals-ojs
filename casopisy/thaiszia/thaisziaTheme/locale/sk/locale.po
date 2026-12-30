@@ -414,7 +414,7 @@ msgid "plugins.themes.gcass.hero.submitTitle"
 msgstr "Odoslať<br>rukopis"
 
 msgid "plugins.themes.gcass.hero.submitGo"
-msgstr "Podať článok"
+msgstr "Odoslať príspevok"
 
 msgid "plugins.themes.gcass.facts.publisherValue"
 msgstr "Univerzita Pavla Jozefa Šafárika v Košiciach – Vydavateľstvo ŠafárikPress Univerzitnej knižnice UPJŠ"
@@ -520,3 +520,6 @@ msgstr "Thaiszia"
 
 msgid "plugins.themes.thaiszia.description"
 msgstr "Thaiszia – Journal of Botany: odvodená téma s rozložením ako Geographia Cassoviensis (téma GC) a grafikou herbárového hárku (zelená, zlatá)."
+
+msgid "plugins.themes.thaiszia.side.currentIssue"
+msgstr "Aktuálne číslo"

@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Téma | `thaisziaTheme/` – v OJS „Thaiszia“ (podradená téma k predvolenej téme OJS) |
-| Verzia na serveri | **2.7.2** |
+| Verzia na serveri | **2.9.0** |
 | Stav časopisu | vypnutý (vidia ho len administrátori) |
 | Návrh | `navrh/Thaiszia-OJS-hlavna-stranka-v6.jpg` (schválený 17. 12. 2026) |
 
@@ -53,6 +53,9 @@ Pozor: OJS má vlastný modifikátor `date_format`, ktorý používa formát PHP
 
 ## História
 
+- **2.9.0** (30. 12. 2026) – zadný herbárový lístok: okrúhle logo Botanickej záhrady (`logo-bz-round-sk.png` / `-en.png` podľa jazyka) namiesto kreslenej rastliny a štítku.
+- **2.8.0–2.8.2** (30. 12. 2026) – podstránky s pravým stĺpcom (obálka aktuálneho čísla, jedno tlačidlo „Odoslať príspevok“, ISSN, indexácia, e-mail); redakčná rada v jednom stĺpci, ľudia ako karty; texty zarovnané do bloku s delením slov; na lístku v banneri jediné tlačidlo „Odoslať príspevok →“ (EN „Make a submission“); pod aktuálnym číslom na hlavnej stránke už len „Archív čísel“.
+- **2.7.3** (30. 12. 2026) – kompaktnejší text na lístku.
 - **2.7.2** (30. 12. 2026) – banner: riadok „Recenzovaný botanický časopis…“ nad logom, väčšie logo Thaiszie (100 px), pod ním podnadpis.
 - **2.7.1** (30. 12. 2026) – herbárové lístky od seba, logo záhrady na zadnom lístku nie je prekryté; logá Thaiszie (`gc-logo.png`, `gc-logo-light.png`) prekreslené písmom Alegreya.
 - **2.7.0** (30. 12. 2026) – nadpisy v písme Alegreya (vybrala redakcia), súbory v téme.

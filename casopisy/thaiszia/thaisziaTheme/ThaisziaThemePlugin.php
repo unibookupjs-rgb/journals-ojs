@@ -65,7 +65,7 @@ class ThaisziaThemePlugin extends ThemePlugin
     ];
 
     /** 1.1.0: custom pages (Navigation menu > custom page path) shown without the sidebar */
-    public const FULL_WIDTH_PAGES = ['editorial-board', 'lajos-thaisz', 'subscription'];
+    public const FULL_WIDTH_PAGES = ['subscription'];
 
     /** 1.2.0: SCImago Journal & Country Rank id of Thaiszia – Journal of Botany (home page widget) */
     public const SCIMAGO_ID = '19600166213';
@@ -188,6 +188,19 @@ class ThaisziaThemePlugin extends ThemePlugin
             'gcMailingAddress' => $context ? $this->getMailingAddress($context) : '',
             'gcUrlBase' => $this->getUrlBase($request),
             'gcNavKey' => $this->getNavKey($request),
+        ]);
+
+        // Thaiszia 2.8.0: current issue (cover + link) for the right column of inner pages
+        $thzIssue = null;
+        try {
+            $thzIssue = $context ? Repo::issue()->getCurrent($context->getId()) : null;
+        } catch (\Throwable $e) {
+            $thzIssue = null;
+        }
+        $templateMgr->assign([
+            'thzCurrentIssueId' => $thzIssue ? $thzIssue->getBestIssueId() : null,
+            'thzCurrentIssueCover' => $thzIssue ? (string) $thzIssue->getLocalizedCoverImageUrl() : '',
+            'thzCurrentIssueTitle' => $thzIssue ? (string) $thzIssue->getIssueIdentification() : '',
         ]);
 
         // 1.0.7: current issue circle in the banner (home page) – volume in Roman numerals

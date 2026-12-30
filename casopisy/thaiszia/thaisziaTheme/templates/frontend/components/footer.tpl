@@ -23,7 +23,26 @@
 	{if empty($isFullWidth)}
 		{* 1.2.0: section menu (About the Journal / For Authors …) at the top of the right column *}
 		{capture assign="gcSectionNavCode"}{load_menu name="primary" id="gcSectionNav" path="frontend/components/gcSectionNav.tpl"}{/capture}
-		{capture assign="sidebarCode"}{$gcSectionNavCode}{call_hook name="Templates::Common::Sidebar"}{/capture}
+		{capture assign="thzFactsBox"}
+			{* Thaiszia 2.8.0: right column – current issue cover, one submit button, ISSN + indexing + contact *}
+			<div class="pkp_block thz-side">
+				{if $thzCurrentIssueId}
+					<a class="thz-side__issue" href="{url page="issue" op="view" path=$thzCurrentIssueId}">
+						{if $thzCurrentIssueCover}<img src="{$thzCurrentIssueCover|escape}" alt="">{/if}
+						<span class="thz-side__issue-label">{translate key="plugins.themes.thaiszia.side.currentIssue"}</span>
+						<span class="thz-side__issue-title">{$thzCurrentIssueTitle|escape}</span>
+					</a>
+				{/if}
+				<a class="thz-side__submit" href="{url page="submission"}">{translate key="plugins.themes.gcass.hero.submitGo"} <span aria-hidden="true">→</span></a>
+				<dl class="thz-side__facts">
+					{if $gcPrintIssn}<div><dt>ISSN</dt><dd>{$gcPrintIssn|escape}</dd></div>{/if}
+					{if $gcOnlineIssn}<div><dt>eISSN</dt><dd>{$gcOnlineIssn|escape}</dd></div>{/if}
+					{if $gcIndexing}<div><dt>{translate key="plugins.themes.gcass.indexing.label"}</dt><dd>{foreach from=$gcIndexing item=gcIdx name=gcIdxL}{$gcIdx.label|escape}{if !$smarty.foreach.gcIdxL.last}<br>{/if}{/foreach}</dd></div>{/if}
+					{if $gcContactEmail}<div><dt>E-mail</dt><dd><a href="mailto:{$gcContactEmail|escape}">{$gcContactEmail|escape}</a></dd></div>{/if}
+				</dl>
+			</div>
+		{/capture}
+		{capture assign="sidebarCode"}{$thzFactsBox}{call_hook name="Templates::Common::Sidebar"}{/capture}
 		{if $sidebarCode|strip:''}
 			<div class="pkp_structure_sidebar left" role="complementary">
 				{$sidebarCode}

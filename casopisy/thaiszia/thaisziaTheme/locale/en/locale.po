@@ -414,7 +414,7 @@ msgid "plugins.themes.gcass.hero.submitTitle"
 msgstr "Submit a<br>manuscript"
 
 msgid "plugins.themes.gcass.hero.submitGo"
-msgstr "Start submission"
+msgstr "Make a submission"
 
 msgid "plugins.themes.gcass.facts.publisherValue"
 msgstr "Pavol Jozef Šafárik University in Košice – ŠafárikPress Publishing House of the University Library, UPJŠ"
@@ -520,3 +520,6 @@ msgstr "Thaiszia"
 
 msgid "plugins.themes.thaiszia.description"
 msgstr "Thaiszia – Journal of Botany: child theme with the Geographia Cassoviensis (GC theme) layout and herbarium-sheet graphics (green, gold)."
+
+msgid "plugins.themes.thaiszia.side.currentIssue"
+msgstr "Current issue"

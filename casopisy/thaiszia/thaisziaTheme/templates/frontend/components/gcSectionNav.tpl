@@ -45,5 +45,22 @@
 				</ul>
 			</div>
 		</nav>
+	{else}
+		{* Thaiszia 2.8.0: flat menu – show the whole journal menu *}
+		<nav class="pkp_block gc-section-nav" aria-label="{$currentContext->getLocalizedName()|escape}">
+			<h2 class="title">Thaiszia</h2>
+			<div class="content">
+				<ul>
+					{foreach from=$navigationMenu->menuTree item=gcAssignment}
+						{if !$gcAssignment->navigationMenuItem->getIsDisplayed()}{continue}{/if}
+						{assign var="gcItemUrl" value=$gcAssignment->navigationMenuItem->getUrl()}
+						{if !$gcItemUrl || $gcItemUrl|strpos:$gcUrlBase !== 0}{continue}{/if}
+						{assign var="gcKey" value=$gcItemUrl|replace:$gcUrlBase:''|regex_replace:'#[?\#].*$#':''|regex_replace:'#/+$#':''}
+						{if $gcKey == '' || $gcKey == 'index'}{continue}{/if}
+						<li{if $gcKey == $gcNavKey} class="is-active"{/if}><a href="{$gcItemUrl}"{if $gcKey == $gcNavKey} aria-current="page"{/if}>{$gcAssignment->navigationMenuItem->getLocalizedTitle()}</a></li>
+					{/foreach}
+				</ul>
+			</div>
+		</nav>
 	{/if}
 {/if}

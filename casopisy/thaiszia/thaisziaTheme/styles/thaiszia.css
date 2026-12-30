@@ -349,3 +349,69 @@
 .gc-theme .thz-hero__logo { margin: 0 0 12px; }
 .gc-theme .thz-hero__logo img { height: 100px; }
 @media (max-width: 767px) { .gc-theme .thz-hero__logo img { height: 64px; } }
+
+/* 2.7.3: compact text on the "Submit" sheet */
+.gc-theme .thz-sheet-badge .gc-hero__num { font-size: 15.5px; line-height: 1.15; white-space: nowrap; margin: 0; }
+.gc-theme .thz-sheet-badge .gc-hero__line { width: 40px; height: 2px; margin: 5px auto 5px; }
+.gc-theme .thz-sheet-badge .gc-hero__go { font-size: 10.5px; margin: 0; line-height: 1.2; }
+.gc-theme .gc-hero__badge--submit.thz-sheet-badge { padding-bottom: 14px; }
+.gc-theme .thz-sheet-badge .thz-sheet-badge__plant { height: 92px; }
+/* 2.7.3: "Podať článok" as a visible orange button right under the title */
+.gc-theme .thz-sheet-badge .gc-hero__line { display: none; }
+.gc-theme .thz-sheet-badge .gc-hero__go {
+	display: inline-block; margin-top: 6px; padding: 4px 10px;
+	background: var(--thz-fill); color: #1f2b26; border: 0 !important;
+	font-size: 11px; font-weight: 600; letter-spacing: .02em; border-radius: 2px;
+}
+.gc-theme .gc-hero__badge--submit.thz-sheet-badge:hover .gc-hero__go { background: #3b5345; color: #fff; }
+
+/* ===== 2.8.0 – right column on inner pages, justified text, editorial board ===== */
+.gc-theme .thz-side { padding: 0; border: 0; background: none; }
+.gc-theme .thz-side__issue { display: block; text-decoration: none; color: var(--gc-heading); margin-bottom: 18px; }
+.gc-theme .thz-side__issue img { display: block; width: 100%; max-width: 230px; height: auto; box-shadow: 0 10px 24px -12px rgba(0,0,0,.35); border: 1px solid var(--gc-line); margin-bottom: 10px; }
+.gc-theme .thz-side__issue-label { display: block; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--gc-muted); }
+.gc-theme .thz-side__issue-title { display: block; font-family: var(--thz-serif); font-size: 18px; font-weight: 600; }
+.gc-theme .thz-side__issue:hover .thz-side__issue-title { color: #3b5345; }
+.gc-theme .thz-side__submit { display: block; text-align: center; padding: 9px 14px; margin-bottom: 22px; background: var(--thz-fill); color: #1f2b26; font-weight: 600; font-size: 15px; border-radius: 3px; text-decoration: none; }
+.gc-theme .thz-side__submit:hover { background: #3b5345; color: #fff; }
+.gc-theme .thz-side__facts { margin: 0; border-top: 3px solid #3b5345; }
+.gc-theme .thz-side__facts > div { padding: 9px 0; border-bottom: 1px solid var(--gc-line); }
+.gc-theme .thz-side__facts dt { font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--gc-muted); font-weight: 600; margin-bottom: 2px; }
+.gc-theme .thz-side__facts dd { margin: 0; font-size: 14.5px; line-height: 1.45; color: var(--gc-ink); word-break: break-word; }
+
+/* justified text (long texts), lists stay left-aligned */
+.gc-theme .pkp_structure_main .page p,
+.gc-theme .pkp_structure_main .page_about p,
+.gc-theme .obj_article_details .abstract p,
+.gc-theme .obj_article_details .item.abstract { text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+.gc-theme .pkp_structure_main .page li { text-align: left; }
+
+/* editorial board: role headings + people as cards */
+.gc-theme.pkp_page_editorial-board .page h3,
+.gc-theme .page_editorial-board h3 { margin: 28px 0 10px; padding-bottom: 6px; border-bottom: 2px solid var(--gc-accent); font-size: 19px; }
+.gc-theme.pkp_page_editorial-board .page ul {
+	display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 8px 12px;
+	list-style: none; margin: 0; padding: 0;
+}
+.gc-theme.pkp_page_editorial-board .page ul li { margin: 0; padding: 9px 12px; background: #f5f4ef; border-left: 3px solid #3b5345; font-size: 15px; line-height: 1.4; }
+.gc-theme.pkp_page_editorial-board .page h3 + p { padding: 10px 14px; background: #f5f4ef; border-left: 3px solid #3b5345; text-align: left; }
+.gc-theme.pkp_page_editorial-board .page a[href^="mailto"] { display: block; font-size: 13.5px; color: var(--gc-muted); }
+/* 2.8.0: one link on the sheet – "Odoslať príspevok →" */
+.gc-theme .thz-sheet-badge .gc-hero__num { display: none; }
+.gc-theme .thz-sheet-badge .gc-hero__go { font-size: 12px; padding: 6px 10px; white-space: nowrap; }
+/* 2.8.1: editorial board in one column next to the right column; sidebar block without frame */
+@media (min-width: 768px) {
+	.gc-theme.pkp_page_editorial-board .pkp_structure_main > .page { display: block; }
+}
+.gc-theme.pkp_page_editorial-board .page ul li,
+.gc-theme.pkp_page_editorial-board .page h3 + p,
+.gc-theme.pkp_page_editorial-board .page > div,
+.gc-theme.pkp_page_editorial-board .page > p { border-top: 0 !important; }
+.gc-theme .pkp_structure_sidebar .pkp_block.thz-side { border: 0 !important; padding: 0 !important; background: none !important; box-shadow: none !important; }
+/* 2.8.2: the button fits on the sheet */
+.gc-theme .gc-hero__badge--submit.thz-sheet-badge { width: 150px; }
+.gc-theme .thz-sheet-badge .gc-hero__go { font-size: 11px; padding: 5px 8px; letter-spacing: 0; }
+.gc-theme .thz-sheet-back { left: 140px; }
+/* 2.9.0: round Botanical Garden logo (SK/EN) on the back sheet instead of the drawn plant and the label */
+.gc-theme .thz-sheet-back svg { display: none; }
+.gc-theme .thz-sheet-back__round { position: absolute; left: 50%; top: 50%; width: 118px; height: auto; transform: translate(-50%, -46%); }

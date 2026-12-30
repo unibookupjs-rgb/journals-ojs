@@ -47,7 +47,6 @@
 			{include file="frontend/objects/gcIssueArticles.tpl" gcSectionHeading="h3" gcArticleHeading="h3"}
 			<p class="gc-buttons gc-issue__buttons">
 				<a class="gc-btn gc-btn--outline" href="{url page="issue" op="archive"}">{translate key="plugins.themes.gcass.issue.archiveButton"}</a>
-				<a class="gc-btn gc-btn--primary" href="{url page="about" op="submissions"}">{translate key="plugins.themes.gcass.submit"}</a>
 			</p>
 		</div>
 	{else}
