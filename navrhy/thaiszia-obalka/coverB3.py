@@ -12,7 +12,7 @@ def curve(x0,y0,L,ang,bend,n=40):
         pts.append((px+math.cos(a)*step, py-math.sin(a)*step))
     return pts
 def fern(x0,y0,L,ang,col,lw):
-    els=[]; pts=curve(x0,y0,L,ang,-0.95,60)
+    els=[]; pts=curve(x0,y0,L,ang,-1.5,60)
     els.append(f'<path d="{P(pts)}" stroke="{col}" stroke-width="{lw}" fill="none" stroke-linecap="round"/>')
     for i in range(6,59,2):
         t=i/60; px,py=pts[i]; nx,ny=pts[i+1]; da=math.atan2(-(ny-py),nx-px)
@@ -81,8 +81,8 @@ def grass(x0,y0,L,col,lw,n=7):
 
 def plants(w,h,col):
     els=[]
-    els+=fern(w*0.90,h*0.99,h*0.34,math.radians(122),col,3.0)
-    els+=umbel(w*0.536,h*0.99,h*0.86,col,3.9)
+    els+=fern(w*0.66,h*0.99,h*0.52,math.radians(102),col,3.2)
+    els+=umbel(w*0.4385,h*0.99,h*0.72,col,3.7)
     svg=f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}">'+''.join(els)+'</svg>'
     return svg_png(svg,w,h)
 
@@ -97,8 +97,8 @@ import numpy as _np
 _a=_np.asarray(round_logo).astype(float); _m=_np.clip((255-_a[...,0])/255*1.6,0,1)*(_a[...,3]/255)
 cream=Image.new('RGBA',round_logo.size,(243,234,216,255)); cream.putalpha(Image.fromarray((_m*255).astype('uint8')))
 lgc=cream.resize((250,250),Image.LANCZOS); img.paste(lgc,(W-110-250,250),lgc)
-pl=plants(1080,1230,'#62785b'); img.paste(pl,(40,690),pl)
-for (tx,ty,ang) in [(556,1430,-7),(548,1080,5)]:
+pl=plants(1320,1230,'#62785b'); img.paste(pl,(40,690),pl)
+for (tx,ty,ang) in [(556,1480,-7),(548,1240,5)]:
     t=Image.new('RGBA',(120,38),(227,155,95,160)).rotate(ang,expand=True); img.paste(t,(tx,ty),t)
 d=ImageDraw.Draw(img)
 lx,ly,lw_,lh=860,1660,420,200
