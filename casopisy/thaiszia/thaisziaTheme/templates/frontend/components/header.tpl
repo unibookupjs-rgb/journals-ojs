@@ -107,7 +107,7 @@
 						{if $currentContext && $requestedPage !== 'search'}
 							<form class="thz-search" action="{url page="search" op="search"}" method="get" role="search">
 								<label class="pkp_screen_reader" for="thzSearchQuery">{translate key="common.search"}</label>
-								<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.75" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+								<label class="thz-search__icon" for="thzSearchQuery" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.75" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></label>
 								<input type="search" id="thzSearchQuery" name="query" placeholder="{translate|escape key="plugins.themes.thaiszia.searchPlaceholder"}">
 							</form>
 						{/if}

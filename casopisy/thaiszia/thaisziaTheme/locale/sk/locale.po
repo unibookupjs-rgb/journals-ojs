@@ -245,3 +245,7 @@ msgstr "Ročník"
 # 1.1.3
 msgid "plugins.themes.thaiszia.namesake.more"
 msgstr "Viac o Lajosovi Thaiszovi"
+
+# 1.3.0
+msgid "plugins.themes.thaiszia.footer.subscription"
+msgstr "Predplatné a výmena"

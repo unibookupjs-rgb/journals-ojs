@@ -509,3 +509,28 @@
 .thz-theme .pkp_structure_main .thz-toc .thz-toc__section{font-family:var(--thz-sans);font-size:10.5px;line-height:1.4;letter-spacing:.26em;text-transform:uppercase;font-weight:600;color:var(--thz-sage);margin:18px 0 2px;padding:0}
 .thz-theme .pkp_structure_main .thz-toc .thz-toc__section:first-child{margin-top:0}
 .thz-theme .pkp_structure_main .thz-toc .obj_article_summary .title{font-size:16.5px;margin:0}
+/* 1.3.0 – lighter masthead and specimen sheet */
+.thz-masthead{background:#3b5345}
+.thz-brand__subtitle{color:#d2dcc8}
+.thz-brand__facts{color:#d0d6cc}
+.thz-masthead__fern{opacity:.16}
+.thz-navrow{background:#2d4034}
+.thz-sheet{background:#fff;border-color:#e8e5dc;box-shadow:0 18px 34px -30px rgba(30,36,32,.35)}
+.thz-sheet__plant{color:#7d8f71}
+.thz-sheet__tape{background:rgba(201,181,90,.28)}
+.thz-sheet__label{border-color:#e2dfd5}
+/* 1.3.1 – six menu items as on the original website: compact menu, search collapses to an icon on narrower screens */
+.thz-search__icon{display:flex;align-items:center;cursor:pointer;color:inherit;margin:0}
+@media (min-width:992px){
+	.thz-theme .thz-navrow .pkp_navigation_primary{gap:22px}
+	.thz-theme .thz-navrow .pkp_navigation_primary > li > a{font-size:14px}
+	.thz-navrow__inner{gap:20px}
+	.thz-navrow__tools{gap:14px;flex:0 0 auto}
+	.thz-theme a.thz-portal{padding:9px 13px;font-size:12.5px}
+}
+@media (min-width:992px) and (max-width:1399px){
+	.thz-search{border-bottom-color:transparent;padding:4px 2px}
+	.thz-search input{width:0;padding:4px 0;transition:width .2s}
+	.thz-search:focus-within{border-bottom-color:#8f9a90}
+	.thz-search:focus-within input{width:170px}
+}

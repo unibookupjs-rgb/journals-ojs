@@ -88,6 +88,7 @@
 				<li><a href="{url page="about"}">{translate key="about.aboutContext"}</a></li>
 				<li><a href="{url page="editorial-board"}">{translate key="plugins.themes.thaiszia.footer.board"}</a></li>
 				<li><a href="{url page="lajos-thaisz"}">Lajos Thaisz</a></li>
+				<li><a href="{url page="subscription"}">{translate key="plugins.themes.thaiszia.footer.subscription"}</a></li>
 				<li><a href="{url page="issue" op="current"}">{translate key="journal.currentIssue"}</a></li>
 				<li><a href="{url page="issue" op="archive"}">{translate key="navigation.archives"}</a></li>
 				<li><a href="{url page="announcement"}">{translate key="announcement.announcements"}</a></li>
