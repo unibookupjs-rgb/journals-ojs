@@ -442,3 +442,35 @@
 }
 .gc-theme .page_submissions .cmp_notification a { color: #2f5340; text-decoration: underline !important; text-underline-offset: 3px; }
 .gc-theme .page_submissions .cmp_notification a:hover { color: #1f2b26; }
+
+/* ===== 2.9.3 ===== */
+/* footer: large line-drawn plants as in the banner, text may overlap them */
+.gc-theme .pkp_structure_footer_wrapper.gc-footer-wrap {
+	background-color: #dddbd2;
+	background-image: url("../images/footer-plants.jpg") !important;
+	background-repeat: repeat-x !important;
+	background-position: center bottom !important;
+	background-size: auto 100% !important;
+}
+.gc-theme .gc-footer-cols.pkp_structure_footer { padding-bottom: 40px; }
+
+/* one hover everywhere: text links → orange, buttons → green with white text */
+.gc-theme a:not(.gc-btn):not(.obj_galley_link):not(.thz-side__submit):not(.gc-hero__badge):not([href^="https://journals.upjs.sk"]):hover,
+.gc-theme a:not(.gc-btn):not(.obj_galley_link):not(.thz-side__submit):not(.gc-hero__badge):not([href^="https://journals.upjs.sk"]):focus {
+	color: #e39b5f !important; text-decoration: none !important;
+}
+.gc-theme .pkp_structure_main a:not(.gc-btn):not(.obj_galley_link):not(.thz-side__submit):hover .title,
+.gc-theme .obj_article_summary .title a:hover { color: #e39b5f !important; }
+.gc-theme .gc-btn:hover, .gc-theme .gc-btn:focus,
+.gc-theme .obj_galley_link:hover, .gc-theme .obj_galley_link:focus,
+.gc-theme .thz-side__submit:hover, .gc-theme .thz-side__submit:focus,
+.gc-theme .thz-topsearch button:hover,
+.gc-theme .gc-brandbar .gc-nav .pkp_navigation_primary > li > a[href^="https://journals.upjs.sk"]:not([href*="index.php"]):hover {
+	background: #3b5345 !important; border-color: #3b5345 !important; color: #fff !important; text-decoration: none !important;
+}
+.gc-theme .gc-hero__badge--submit.thz-sheet-badge:hover .gc-hero__go { background: #3b5345 !important; color: #fff !important; }
+/* portal button sits on the green menu row: hover = white with green text */
+.gc-theme .gc-brandbar .gc-nav .pkp_navigation_primary > li > a[href^="https://journals.upjs.sk"]:not([href*="index.php"]):hover,
+.gc-theme .gc-brandbar .gc-nav .pkp_navigation_primary > li > a[href^="https://journals.upjs.sk"]:not([href*="index.php"]):focus {
+	background: #fff !important; border-color: #fff !important; color: #2d4034 !important;
+}
