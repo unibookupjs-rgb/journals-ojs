@@ -35,6 +35,14 @@
 						{if $gcContactEmail}<a class="gc-topbar__item gc-topbar__mail" href="mailto:{$gcContactEmail|escape}">{$gcContactEmail|escape}</a>{/if}
 					</p>
 					<div class="gc-topbar__tools">
+						{if $currentContext}
+							{* Thaiszia 2.2.0: visible search field in the top bar *}
+							<form class="thz-topsearch" action="{url page="search" op="search"}" method="get" role="search">
+								<label class="pkp_screen_reader" for="thzTopSearch">{translate key="plugins.themes.gcass.search"}</label>
+								<input id="thzTopSearch" type="search" name="query" placeholder="{translate|escape key="plugins.themes.gcass.searchPlaceholder"}">
+								<button type="submit"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.75" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.5 15.5 21 21" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><span class="pkp_screen_reader">{translate key="plugins.themes.gcass.search"}</span></button>
+							</form>
+						{/if}
 						{if $gcLanguages && count($gcLanguages) > 1}
 							<nav class="gc-lang" aria-label="{translate|escape key="plugins.themes.gcass.languages"}">
 								<ul>
@@ -56,6 +64,8 @@
 				</div>
 			</div>
 
+			{* Thaiszia 2.2.0: brand row (logo + menu + search) is rendered under the banner *}
+			{capture assign="thzBrandbar"}
 			{* Brand row (1.0.7): logo left · primary navigation and search right *}
 			{capture assign="primaryMenu"}
 				{load_menu name="primary" id="navigationPrimary" ulClass="pkp_navigation_primary" path="frontend/components/gcPrimaryMenu.tpl"}
@@ -91,16 +101,10 @@
 							</div>
 						</div>
 					</nav>
-					{if $currentContext}
-						<div class="pkp_navigation_search_wrapper gc-search">
-							<a href="{url page="search"}" class="pkp_search pkp_search_desktop gc-search__link">
-								<svg class="gc-icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.75" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-								<span class="pkp_screen_reader">{translate key="plugins.themes.gcass.search"}</span>
-							</a>
-						</div>
-					{/if}
 				</div>
 			</div>
+
+			{/capture}
 
 			{* Banner (1.0.7): map from the journal cover. Home page: journal panel + submit-manuscript circle, then indexing strip. Other pages: narrow map band. *}
 			{if (!$requestedPage || $requestedPage === 'index') && $currentContext}
@@ -123,6 +127,7 @@
 						</a>
 					</div>
 				</div>
+				{$thzBrandbar}
 				{if $gcIndexing}
 					<div class="gc-indexing">
 						<div class="gc-container gc-indexing__inner">
@@ -142,6 +147,7 @@
 				{/if}
 			{else}
 				<div class="gc-masthead gc-band" aria-hidden="true"></div>
+				{$thzBrandbar}
 			{/if}
 		</header><!-- .pkp_structure_head -->
 

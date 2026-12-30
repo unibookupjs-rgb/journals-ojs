@@ -133,7 +133,7 @@ html:has(> body.gc-theme) {
 	flex: 0 0 auto;
 	width: 30px;
 	height: 4px;
-	background: var(--gc-accent);
+	background: var(--thz-fill, var(--gc-accent));
 }
 
 /* Shared: section heading with short accent line above */
@@ -157,7 +157,7 @@ html:has(> body.gc-theme) {
 	left: 0;
 	width: 30px;
 	height: 4px;
-	background: var(--gc-accent);
+	background: var(--thz-fill, var(--gc-accent));
 }
 
 /* Shared: buttons */
@@ -191,7 +191,7 @@ html:has(> body.gc-theme) {
 .gc-theme .cmp_form .buttons .submit,
 .gc-theme .page_search .submit button,
 .gc-theme .pkp_button.submit {
-	background: var(--gc-accent);
+	background: var(--thz-fill, var(--gc-accent));
 	border-color: var(--gc-accent);
 	color: var(--gc-heading);
 }
@@ -321,7 +321,7 @@ html:has(> body.gc-theme) {
 	height: 1.4em;
 	margin-left: 4px;
 	border-radius: 999px;
-	background: var(--gc-accent);
+	background: var(--thz-fill, var(--gc-accent));
 	color: var(--gc-heading);
 	font-size: 12px;
 	line-height: 1.4em;
@@ -436,7 +436,7 @@ html:has(> body.gc-theme) {
 	width: 40px;
 	height: 4px;
 	margin: 16px 0 12px;
-	background: var(--gc-accent);
+	background: var(--thz-fill, var(--gc-accent));
 }
 .gc-theme .gc-masthead__subtitle {
 	max-width: 36em;
@@ -774,7 +774,7 @@ html:has(> body.gc-theme) {
 	left: 0;
 	width: 30px;
 	height: 4px;
-	background: var(--gc-accent);
+	background: var(--thz-fill, var(--gc-accent));
 }
 .gc-theme .pkp_structure_sidebar .pkp_block .title.pkp_screen_reader { padding: 0; }
 .gc-theme .pkp_structure_sidebar .pkp_block .title.pkp_screen_reader::before { display: none; }
@@ -1380,7 +1380,7 @@ html:has(> body.gc-theme) {
 	left: 0;
 	width: 30px;
 	height: 4px;
-	background: var(--gc-accent);
+	background: var(--thz-fill, var(--gc-accent));
 }
 .gc-theme .obj_article_details .entry_details .sub_item { margin: 0; padding: 0; }
 
@@ -1531,7 +1531,7 @@ html:has(> body.gc-theme) {
 	left: 0;
 	width: 30px;
 	height: 4px;
-	background: var(--gc-accent);
+	background: var(--thz-fill, var(--gc-accent));
 }
 .gc-theme .obj_article_details .main_entry .item.abstract p,
 .gc-theme .obj_article_details .main_entry .item.abstract {
@@ -1673,7 +1673,7 @@ html:has(> body.gc-theme) {
 	clip: auto;
 	margin-left: 8px;
 	padding: 0 16px;
-	background: var(--gc-accent);
+	background: var(--thz-fill, var(--gc-accent));
 	border: 0;
 	font-weight: 600;
 }
@@ -1730,7 +1730,7 @@ html:has(> body.gc-theme) {
 	content: "";
 	flex: 1 1 auto;
 	height: 2px;
-	background: var(--gc-accent);
+	background: var(--thz-fill, var(--gc-accent));
 }
 .gc-theme .page_issue_archive .issues_archive.gc-archive__grid {
 	display: grid;
@@ -2480,7 +2480,7 @@ html:has(> body.gc-theme) {
 	letter-spacing: .04em;
 }
 .gc-theme .gc-lang a:hover { color: var(--gc-accent); text-decoration: none; }
-.gc-theme .gc-lang a.is-current { background: var(--gc-accent); color: var(--gc-navy); }
+.gc-theme .gc-lang a.is-current { background: var(--thz-fill, var(--gc-accent)); color: var(--gc-navy); }
 .gc-theme .gc-topbar .pkp_navigation_user > li > a,
 .gc-theme .gc-topbar .pkp_navigation_user > li > a:hover,
 .gc-theme .gc-topbar .pkp_navigation_user > li > a:focus { color: #fff; font-size: 13px; }
@@ -2578,7 +2578,7 @@ html:has(> body.gc-theme) {
 
 /* ---- menu: "Portál časopisov UPJŠ" as a visible button ---- */
 .gc-theme .gc-nav .pkp_navigation_primary > li > a[href^="https://journals.upjs.sk"]:not([href*="index.php"]) {
-	background: var(--gc-accent);
+	background: var(--thz-fill, var(--gc-accent));
 	color: var(--gc-navy);
 	font-weight: 600;
 	text-decoration: none;
@@ -2668,7 +2668,7 @@ html:has(> body.gc-theme) {
 	width: 124px;
 	height: 124px;
 	border-radius: 50%;
-	background: var(--gc-accent);
+	background: var(--thz-fill, var(--gc-accent));
 	box-shadow: 0 8px 22px rgba(0, 0, 0, .22);
 	font-family: var(--thz-sans);
 	text-align: center;
@@ -2781,7 +2781,7 @@ html:has(> body.gc-theme) {
 	padding: 12px 22px;
 	border: 2px solid var(--gc-accent);
 	border-radius: 0;
-	background: var(--gc-accent);
+	background: var(--thz-fill, var(--gc-accent));
 	box-shadow: none;
 	font-family: var(--thz-sans);
 	font-size: 13.8px;
@@ -2804,7 +2804,7 @@ html:has(> body.gc-theme) {
 	display: inline-block;
 	margin-top: 6px;
 	padding: 2px 8px;
-	background: var(--gc-accent);
+	background: var(--thz-fill, var(--gc-accent));
 	font-family: var(--thz-sans);
 	font-size: 11.2px;
 	font-weight: 600;
@@ -2957,7 +2957,7 @@ html:has(> body.gc-theme) {
 	color: var(--gc-navy);
 	text-decoration: none;
 }
-.gc-theme .obj_article_summary .galleys_links .obj_galley_link:not(.gc-btn):hover { background: var(--gc-accent); border-color: var(--gc-accent); color: var(--gc-navy); }
+.gc-theme .obj_article_summary .galleys_links .obj_galley_link:not(.gc-btn):hover { background: var(--thz-fill, var(--gc-accent)); border-color: var(--gc-accent); color: var(--gc-navy); }
 .gc-theme .pkp_structure_main .gc-articles__section {
 	margin: 26px 0 4px;
 	padding: 0 0 6px;
@@ -3123,7 +3123,7 @@ html:has(> body.gc-theme) {
 	width: 26%;
 	aspect-ratio: 1;
 	border-radius: 50%;
-	background: var(--gc-accent);
+	background: var(--thz-fill, var(--gc-accent));
 	font-family: var(--thz-sans);
 	font-size: clamp(8px, .8vw, 13px);
 	line-height: 1.1;

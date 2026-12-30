@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Téma | `thaisziaTheme/` – v OJS „Thaiszia“ (podradená téma k predvolenej téme OJS) |
-| Verzia na serveri | **2.1.1** |
+| Verzia na serveri | **2.2.2** |
 | Stav časopisu | vypnutý (vidia ho len administrátori) |
 | Návrh | `navrh/Thaiszia-OJS-hlavna-stranka-v6.jpg` (schválený 17. 12. 2026) |
 
@@ -53,6 +53,9 @@ Pozor: OJS má vlastný modifikátor `date_format`, ktorý používa formát PHP
 
 ## História
 
+- **2.2.2** (30. 12. 2026) – podstránky: nadpis stránky už neprekrýva pás (menu je pod ním), nižší pás.
+- **2.2.1** (30. 12. 2026) – tlačidlá vo svetlejšej hnedooranžovej (#e9ad78, `--thz-fill`) s tmavozeleným písmom; čiary a čísla ostávajú #c97d40.
+- **2.2.0** (30. 12. 2026) – riadok s logom a menu presunutý pod banner; vyhľadávacie pole v hornej lište (namiesto lupy v menu); odkazy bez podčiarknutia, pri prejdení myšou sa mení len farba.
 - **2.1.1** (30. 12. 2026) – téma prestavaná na šablóny a rozloženie témy GC (gcTheme 1.3.1): horná lišta s ISSN a jazykmi, biely riadok s logom a menu (Domov + položky + tlačidlo Portál časopisov UPJŠ), pás s názvom, podnadpisom a herbárovým hárkom „Odoslať rukopis“, pás indexácie, aktuálne číslo, O časopise s údajmi, posudzovanie v 5 krokoch, otvorený prístup, päta v štyroch stĺpcoch. Grafika Thaiszie: zelená + hnedooranžová (#c97d40), písmo Crimson Text + Inter, herbárový vzor v hlavičke, papraďová silueta v päte, logo T | THAISZIA. Štýl GC je súčasťou témy (`styles/gc-base.css`), farby a písmo v `styles/thaiszia.css`. Oprava: nikdy neuložená voľba témy (getLocalizedOption) už nezastaví priradenie premenných šablón. Skripty prestavby a test v `overenie/gc-test/`.
 - **1.4.0** (30. 12. 2026) – herbárový hárok presunutý do hlavičky ako výzva „Pre autorov · Odoslať rukopis · Podať článok →“ (ako kruh v GC, len na hlavnej stránke); úvod hlavnej stránky bez hárku, jeden stĺpec.
 - **1.3.1** (30. 12. 2026) – šesť položiek menu sa zmestí: kompaktnejšie menu, na obrazovkách užších ako 1400 px sa vyhľadávanie

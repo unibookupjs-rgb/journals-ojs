@@ -11,6 +11,7 @@
 	--gc-sans: var(--thz-sans);
 	--gc-cond: var(--thz-sans);
 	--gc-accent: #c97d40;
+	--thz-fill: #e9ad78; /* 2.2.1: lighter brown-orange for filled buttons, dark text stays readable */
 	--gc-navy: #3b5345;
 	--gc-ink: #1f2420;
 	--gc-heading: #1f2b26;
@@ -81,3 +82,58 @@
 	.gc-theme .gc-brandbar .gc-nav .pkp_navigation_primary > li > a[href^="https://journals.upjs.sk"]:not([href*="index.php"]) { padding-left: 10px; padding-right: 10px; }
 	.gc-theme .gc-brand__logo { max-width: 140px; }
 }
+
+/* 2.2.0: links are never underlined – only the colour changes (hover: brown-orange) */
+.gc-theme a,
+.gc-theme a:hover,
+.gc-theme a:focus,
+.gc-theme .gc-brandbar .gc-nav .pkp_navigation_primary > li > a:hover,
+.gc-theme .gc-brandbar .gc-nav .pkp_navigation_primary > li > a:focus,
+.gc-theme .gc-brandbar .gc-nav .pkp_navigation_primary > li > a[aria-current="page"],
+.gc-theme .gc-nav .pkp_navigation_primary .dropdown-menu a:hover { text-decoration: none !important; }
+.gc-theme a:hover,
+.gc-theme a:focus,
+.gc-theme .gc-brandbar .gc-nav .pkp_navigation_primary > li > a:hover,
+.gc-theme .gc-brandbar .gc-nav .pkp_navigation_primary > li > a:focus,
+.gc-theme .gc-brandbar .gc-nav .pkp_navigation_primary > li > a[aria-current="page"],
+.gc-theme .gc-footer-col a:hover { color: #b0682f; }
+.gc-theme .gc-link-line,
+.gc-theme .gc-link-line:hover,
+.gc-theme .gc-hero__go { border-bottom: 0 !important; }
+/* buttons keep their own colours on hover */
+.gc-theme a.gc-btn:hover, .gc-theme a.gc-btn:focus,
+.gc-theme .gc-brandbar .gc-nav .pkp_navigation_primary > li > a[href^="https://journals.upjs.sk"]:not([href*="index.php"]):hover { color: inherit; }
+.gc-theme a.gc-btn--primary:hover, .gc-theme a.gc-btn--primary:focus { color: #1f2b26; }
+
+/* 2.2.0: menu row under the banner – accent line on top, thin line below */
+.gc-theme .gc-brandbar.gc-navbar { border-top: 3px solid var(--gc-accent); border-bottom: 1px solid var(--gc-line); }
+.gc-theme .gc-brandbar__inner.gc-navbar__inner { min-height: 76px; }
+
+/* 2.2.0: search field in the top bar */
+.gc-theme .gc-topbar__tools { display: flex; align-items: center; gap: 18px; }
+.gc-theme .thz-topsearch { display: flex; align-items: center; margin: 0; background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.28); }
+.gc-theme .thz-topsearch input { width: 210px; height: 26px; padding: 0 10px; border: 0; background: transparent; color: #fff; font: 13px var(--thz-sans); outline: 0; box-shadow: none; }
+.gc-theme .thz-topsearch input::placeholder { color: rgba(255,255,255,.7); }
+.gc-theme .thz-topsearch:focus-within { background: #fff; border-color: #fff; }
+.gc-theme .thz-topsearch:focus-within input { color: #1f2420; }
+.gc-theme .thz-topsearch:focus-within input::placeholder { color: #8a8d86; }
+.gc-theme .thz-topsearch button { display: flex; align-items: center; justify-content: center; width: 30px; height: 26px; padding: 0; border: 0; background: var(--thz-fill); color: #1f2b26; cursor: pointer; }
+@media (max-width: 767px) { .gc-theme .thz-topsearch input { width: 120px; } }
+
+/* 2.2.1: buttons on the lighter brown-orange: dark green text, hover a shade darker */
+.gc-theme a.gc-btn--primary:hover, .gc-theme a.gc-btn--primary:focus,
+.gc-theme .gc-brandbar .gc-nav .pkp_navigation_primary > li > a[href^="https://journals.upjs.sk"]:not([href*="index.php"]):hover { background: #dd9659; color: #1f2b26; }
+
+/* 2.2.2: menu is under the band – the GC page-title "tab" no longer overlaps the band */
+@media (min-width: 768px) {
+	.gc-theme:not(.pkp_page_index):not(.pkp_page_article) .pkp_structure_main .cmp_breadcrumbs {
+		width: auto; margin: 0; padding: 30px 0 4px; background: transparent;
+	}
+	.gc-theme:not(.pkp_page_index):not(.pkp_page_article) .pkp_structure_main .page > .cmp_breadcrumbs + h1,
+	.gc-theme:not(.pkp_page_index):not(.pkp_page_article) .pkp_structure_main .cmp_breadcrumbs + .page > h1:first-child,
+	.gc-theme:not(.pkp_page_index):not(.pkp_page_article) .pkp_structure_main .cmp_breadcrumbs + .page > .page_title:first-child {
+		width: auto; margin: 0 0 26px; padding: 2px 0 0; background: transparent;
+	}
+}
+.gc-theme .gc-masthead.gc-band { height: 72px; }
+.gc-theme.pkp_page_article .gc-masthead.gc-band { height: 48px; }
