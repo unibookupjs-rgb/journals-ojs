@@ -118,9 +118,8 @@
 						{* 1.1.1: circle = call to submit a manuscript (instead of current issue) *}
 						{* Thaiszia 2.0.0: the circle is a herbarium sheet (tape, sprig, label) *}
 						<a class="gc-hero__badge gc-hero__badge--submit thz-sheet-badge" href="{url router=PKP\core\PKPApplication::ROUTE_PAGE page="about" op="submissions"}">
-							<span class="thz-sheet-badge__tape thz-sheet-badge__tape--l" aria-hidden="true"></span><span class="thz-sheet-badge__tape thz-sheet-badge__tape--r" aria-hidden="true"></span>
+							<span class="thz-sheet-back" aria-hidden="true"><span class="thz-sheet-badge__tape thz-sheet-badge__tape--l"></span><svg viewBox="0 0 120 160" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M60 156 C58 120 62 90 58 58 C56 40 60 26 62 14"/><circle cx="62" cy="12" r="6"/><path d="M62 6 L62 1 M56 9 L52 6 M68 9 L72 6 M56 15 L52 18 M68 15 L72 18"/><path d="M59 128 C44 122 34 110 30 96 C44 98 54 108 59 128 Z M60 106 C76 100 86 88 90 74 C76 76 66 86 60 106 Z M58 84 C46 78 40 68 38 56 C50 60 56 70 58 84 Z M59 62 C70 58 76 50 79 40 C69 42 62 50 59 62 Z"/><path d="M59 128 L36 100 M60 106 L84 78 M58 84 L42 60 M59 62 L76 44" stroke-width="1"/></svg><img class="thz-sheet-back__logo" src="{$gcThemeUrl}/images/logo-bz.png" width="527" height="120" alt=""></span><span class="thz-sheet-badge__tape thz-sheet-badge__tape--l" aria-hidden="true"></span><span class="thz-sheet-badge__tape thz-sheet-badge__tape--r" aria-hidden="true"></span>
 							<svg class="thz-sheet-badge__plant" viewBox="160 30 210 430" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M260 455 C258 380 250 300 262 210 C270 150 268 100 262 40" stroke-width="3.2"/><path d="M262 360 C230 350 200 330 170 300 M262 360 C292 352 322 334 352 306 M261 290 C232 280 206 262 182 236 M261 290 C290 282 316 266 340 240 M263 225 C240 216 220 200 202 178 M263 225 C286 218 306 204 324 182 M265 165 C248 158 234 146 222 130 M265 165 C282 159 296 148 308 132 M264 110 C252 104 244 96 236 84 M264 110 C276 105 286 96 294 84"/></svg>
-							<span class="gc-hero__vol">{translate key="plugins.themes.gcass.hero.submitKicker"}</span>
 							<span class="gc-hero__num">{translate key="plugins.themes.gcass.hero.submitTitle"}</span>
 							<span class="gc-hero__line" aria-hidden="true"></span>
 							<span class="gc-hero__go">{translate key="plugins.themes.gcass.hero.submitGo"} <span aria-hidden="true">→</span></span>
@@ -147,7 +146,7 @@
 				{* 2.3.0: menu under the indexing strip *}
 				{$thzBrandbar}
 			{else}
-				<div class="gc-masthead gc-band" aria-hidden="true"></div>
+				<div class="gc-masthead gc-band"><div class="gc-container thz-band__inner"><a class="thz-bz thz-bz--band" href="https://www.upjs.sk/pracoviska/botanicka-zahrada/" target="_blank" rel="noopener"><img src="{$gcThemeUrl}/images/logo-bz-light.png" width="527" height="120" alt="{if $gcLang == 'en'}Botanical Garden, Pavol Jozef Šafárik University in Košice{else}Botanická záhrada Univerzity Pavla Jozefa Šafárika v Košiciach{/if}"></a></div></div>
 				{$thzBrandbar}
 			{/if}
 		</header><!-- .pkp_structure_head -->

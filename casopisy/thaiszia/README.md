@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Téma | `thaisziaTheme/` – v OJS „Thaiszia“ (podradená téma k predvolenej téme OJS) |
-| Verzia na serveri | **2.3.0** |
+| Verzia na serveri | **2.4.1** |
 | Stav časopisu | vypnutý (vidia ho len administrátori) |
 | Návrh | `navrh/Thaiszia-OJS-hlavna-stranka-v6.jpg` (schválený 17. 12. 2026) |
 
@@ -53,6 +53,7 @@ Pozor: OJS má vlastný modifikátor `date_format`, ktorý používa formát PHP
 
 ## História
 
+- **2.4.1** (30. 12. 2026) – dva prekrývajúce sa herbárové lístky v banneri: predný „Odoslať rukopis · Podať článok →“ (bez „Pre autorov“), zadný s inou rastlinou a logom Botanickej záhrady UPJŠ ako herbárovým štítkom (`images/logo-bz.png`, biela verzia `logo-bz-light.png` v páse podstránok); menu zarovnané doľava, logo Thaiszie vpravo. Na serveri: položka Predplatné odstránená z menu (stránka ostáva v päte), predvolený jazyk časopisu angličtina.
 - **2.3.0** (30. 12. 2026) – horná lišta biela, pás indexácie biely, riadok s logom a menu zelený (#2d4034) pod indexáciou (na podstránkach pod pásom), svetlá verzia loga `images/gc-logo-light.png`.
 - **2.2.2** (30. 12. 2026) – podstránky: nadpis stránky už neprekrýva pás (menu je pod ním), nižší pás.
 - **2.2.1** (30. 12. 2026) – tlačidlá vo svetlejšej hnedooranžovej (#e9ad78, `--thz-fill`) s tmavozeleným písmom; čiary a čísla ostávajú #c97d40.
