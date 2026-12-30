@@ -84,7 +84,7 @@
 								</a>
 							{else}
 								<a href="{$homeUrl}" class="gc-brand gc-brand--logo-only">
-									<img class="gc-brand__logo" src="{$gcThemeUrl}/images/gc-logo.png" width="271" height="90" alt="{$gcJournalName|escape}">
+									<img class="gc-brand__logo" src="{$gcThemeUrl}/images/gc-logo-light.png" width="271" height="90" alt="{$gcJournalName|escape}">
 								</a>
 							{/if}
 						</div>
@@ -127,7 +127,6 @@
 						</a>
 					</div>
 				</div>
-				{$thzBrandbar}
 				{if $gcIndexing}
 					<div class="gc-indexing">
 						<div class="gc-container gc-indexing__inner">
@@ -145,6 +144,8 @@
 						</div>
 					</div>
 				{/if}
+				{* 2.3.0: menu under the indexing strip *}
+				{$thzBrandbar}
 			{else}
 				<div class="gc-masthead gc-band" aria-hidden="true"></div>
 				{$thzBrandbar}

@@ -137,3 +137,48 @@
 }
 .gc-theme .gc-masthead.gc-band { height: 72px; }
 .gc-theme.pkp_page_article .gc-masthead.gc-band { height: 48px; }
+
+/* ===== 2.3.0 – white top bar, white indexing strip, green menu row under the indexing ===== */
+/* top bar: white */
+.gc-theme .gc-topbar { background: #fff !important; color: var(--gc-heading) !important; border-bottom: 1px solid var(--gc-line); }
+.gc-theme .gc-topbar a,
+.gc-theme .gc-topbar .gc-topbar__info,
+.gc-theme .gc-topbar .gc-topbar__info span,
+.gc-theme .gc-topbar .pkp_navigation_user > li > a,
+.gc-theme .gc-topbar .gc-lang a,
+.gc-theme .gc-topbar .gc-lang__sep { color: var(--gc-heading) !important; }
+.gc-theme .gc-topbar a:hover,
+.gc-theme .gc-topbar .gc-lang a:hover { color: #b0682f !important; }
+.gc-theme .gc-topbar .gc-lang a.is-current { background: var(--thz-fill); color: #1f2b26 !important; }
+.gc-theme .thz-topsearch { background: #fff; border: 1px solid var(--gc-line-strong, #c5c2b6); }
+.gc-theme .thz-topsearch input { color: #1f2420; }
+.gc-theme .thz-topsearch input::placeholder { color: #8a8d86; }
+.gc-theme .thz-topsearch:focus-within { border-color: #3b5345; }
+
+/* indexing strip: white */
+.gc-theme .gc-indexing { background: #fff; color: var(--gc-heading); border-bottom: 1px solid var(--gc-line); }
+.gc-theme .gc-indexing__label { color: var(--gc-muted) !important; }
+.gc-theme .gc-indexing__item { border-left-color: var(--gc-line); }
+.gc-theme .gc-indexing__item a { color: var(--gc-heading); }
+.gc-theme .gc-indexing__item a:hover .gc-indexing__name { color: #b0682f; }
+.gc-theme .gc-indexing__item--metric .gc-indexing__name { color: #b0682f; }
+.gc-theme .gc-indexing__note { color: var(--gc-muted); }
+
+/* menu row: green (#2d4034), white links, light logo */
+.gc-theme .gc-brandbar.gc-navbar { background: #2d4034; border-top: 0; border-bottom: 3px solid var(--gc-accent); }
+.gc-theme .gc-brandbar .gc-nav .pkp_navigation_primary > li > a,
+.gc-theme .gc-brandbar .pkp_site_name a,
+.gc-theme .gc-brandbar .gc-brand { color: #fff; }
+.gc-theme .gc-brandbar .gc-nav .pkp_navigation_primary > li > a:hover,
+.gc-theme .gc-brandbar .gc-nav .pkp_navigation_primary > li > a:focus,
+.gc-theme .gc-brandbar .gc-nav .pkp_navigation_primary > li > a[aria-current="page"] { color: #e9ad78; }
+.gc-theme .gc-brandbar .gc-nav .pkp_navigation_primary > li > a[href^="https://journals.upjs.sk"]:not([href*="index.php"]),
+.gc-theme .gc-brandbar .gc-nav .pkp_navigation_primary > li > a[href^="https://journals.upjs.sk"]:not([href*="index.php"]):hover { color: #1f2b26; }
+.gc-theme .gc-brandbar .gc-menu-toggle,
+.gc-theme .gc-brandbar .gc-menu-toggle.pkp_site_nav_toggle { color: #fff; border-color: rgba(255,255,255,.5); }
+.gc-theme .gc-brandbar .gc-nav .pkp_navigation_primary .dropdown-menu a { color: var(--gc-heading); }
+@media (max-width: 991px) {
+	.gc-theme .gc-brandbar .gc-nav.pkp_site_nav_menu { background: #2d4034; }
+}
+/* banner: accent line only on top of the menu row; hero bottom flush */
+.gc-theme .gc-masthead.gc-hero, .gc-theme .gc-masthead.gc-band { border-top: 0; }
