@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Téma | `thaisziaTheme/` – v OJS „Thaiszia“ (podradená téma k predvolenej téme OJS) |
-| Verzia na serveri | **1.1.3** |
+| Verzia na serveri | **1.2.1** |
 | Stav časopisu | vypnutý (vidia ho len administrátori) |
 | Návrh | `navrh/Thaiszia-OJS-hlavna-stranka-v6.jpg` (schválený 17. 12. 2026) |
 
@@ -53,6 +53,10 @@ Pozor: OJS má vlastný modifikátor `date_format`, ktorý používa formát PHP
 
 ## História
 
+- **1.2.1** (30. 12. 2026) – obsah zarovnaný s hlavičkou (rovnaký okraj), malé nadpisy rubrík v zozname článkov na titulke.
+- **1.2.0** (30. 12. 2026) – kompaktnejší vzhľad podľa GC: nižšia hlavička (názov 62 px namiesto 96 px), menšie nadpisy
+  (stránka 32 px, sekcie 24 px, podnadpisy 19 px, názov článku 30 px), menšie medzery medzi odsekmi a sekciami,
+  užšia titulka (zameranie, hárok, pás s údajmi), obsah široký 1184 px ako pri GC.
 - **1.1.3** (30. 12. 2026) – päta: Redakčná rada vedie na vlastnú stránku `editorial-board`, pribudol odkaz na stránku
   `lajos-thaisz`; pás o Lajosovi Thaiszovi s opraveným textom podľa článku V. Mikoláša (Thaiszia 1, 1991) a odkazom
   „Viac o Lajosovi Thaiszovi“; predvolená indexácia podľa obálky 2026 (Web of Science/BIOSIS, Scopus, CAB International,
