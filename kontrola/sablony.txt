@@ -23,3 +23,9 @@ gcTheme | frontend/pages/submissions.tpl | pkp-lib | templates/frontend/pages/su
 thaisziaTheme | frontend/components/footer.tpl | pkp-lib | templates/frontend/components/footer.tpl
 thaisziaTheme | frontend/components/header.tpl | pkp-lib | templates/frontend/components/header.tpl
 thaisziaTheme | frontend/pages/indexJournal.tpl | ojs | templates/frontend/pages/indexJournal.tpl
+thaisziaTheme | frontend/pages/article.tpl | ojs | templates/frontend/pages/article.tpl
+thaisziaTheme | frontend/objects/article_details.tpl | ojs | templates/frontend/objects/article_details.tpl
+thaisziaTheme | frontend/objects/galley_link.tpl | ojs | templates/frontend/objects/galley_link.tpl
+thaisziaTheme | frontend/pages/issue.tpl | ojs | templates/frontend/pages/issue.tpl
+thaisziaTheme | frontend/objects/issue_toc.tpl | ojs | templates/frontend/objects/issue_toc.tpl
+thaisziaTheme | plugins/generic/citationStyleLanguage/templates/citationblock.tpl | citationStyleLanguage | templates/citationblock.tpl

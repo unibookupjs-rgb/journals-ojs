@@ -155,3 +155,89 @@ msgstr "Contact page"
 
 msgid "plugins.themes.thaiszia.footer.ojs"
 msgstr "This journal uses Open Journal Systems (OJS), developed by the Public Knowledge Project (PKP)."
+
+# 1.1.0 – article and issue pages (taken over from the GC theme)
+
+msgid "plugins.themes.thaiszia.abstract"
+msgstr "Abstract"
+
+msgid "plugins.themes.thaiszia.articleMenu"
+msgstr "Article page contents"
+
+msgid "plugins.themes.thaiszia.authorArticles"
+msgstr "All articles by {$name}"
+
+msgid "plugins.themes.thaiszia.bibliographicDetails"
+msgstr "Bibliographic details"
+
+msgid "plugins.themes.thaiszia.citation"
+msgstr "How to cite"
+
+msgid "plugins.themes.thaiszia.citations"
+msgstr "Citations"
+
+msgid "plugins.themes.thaiszia.citationsSource"
+msgstr "according to OpenAlex"
+
+msgid "plugins.themes.thaiszia.citationsSources"
+msgstr "(Crossref, DataCite, ORCID, PubMed, DOAJ, arXiv, Zenodo and institutional repositories)"
+
+msgid "plugins.themes.thaiszia.cite"
+msgstr "Cite article"
+
+msgid "plugins.themes.thaiszia.citedByHide"
+msgstr "Hide citing works ▴"
+
+msgid "plugins.themes.thaiszia.citedByShow"
+msgstr "Show citing works ▾"
+
+msgid "plugins.themes.thaiszia.citedByTitle"
+msgstr "Citing publications · OpenAlex"
+
+msgid "plugins.themes.thaiszia.downloadPdf"
+msgstr "Download PDF"
+
+msgid "plugins.themes.thaiszia.exportCitation"
+msgstr "Export citation"
+
+msgid "plugins.themes.thaiszia.issue.contents"
+msgstr "Table of contents"
+
+msgid "plugins.themes.thaiszia.issue.facts"
+msgstr "Issue details"
+
+msgid "plugins.themes.thaiszia.issue.onlineIssn"
+msgstr "Online ISSN"
+
+msgid "plugins.themes.thaiszia.issue.wholePdf"
+msgstr "Whole issue (PDF)"
+
+msgid "plugins.themes.thaiszia.keywordArticles"
+msgstr "Search for articles with the keyword “{$keyword}”"
+
+msgid "plugins.themes.thaiszia.keywords"
+msgstr "Keywords"
+
+msgid "plugins.themes.thaiszia.language"
+msgstr "Language"
+
+msgid "plugins.themes.thaiszia.license"
+msgstr "Licence"
+
+msgid "plugins.themes.thaiszia.number"
+msgstr "Issue"
+
+msgid "plugins.themes.thaiszia.oa.articleNote"
+msgstr "The article is freely available. You may read, download and share it under the terms of the licence."
+
+msgid "plugins.themes.thaiszia.published"
+msgstr "Published"
+
+msgid "plugins.themes.thaiszia.references"
+msgstr "References"
+
+msgid "plugins.themes.thaiszia.relatedArticles"
+msgstr "Related articles"
+
+msgid "plugins.themes.thaiszia.volume"
+msgstr "Volume"

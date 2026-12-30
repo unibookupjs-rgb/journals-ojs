@@ -13,7 +13,10 @@
  *  - dark footer with journal links, contact, publisher and the OJS/PKP notice
  *
  * Overridden templates: frontend/components/header.tpl, frontend/components/footer.tpl,
- * frontend/pages/indexJournal.tpl. All other pages use the Default theme templates.
+ * frontend/pages/indexJournal.tpl; 1.1.0: article page (pages/article.tpl, objects/article_details.tpl,
+ * objects/galley_link.tpl, citation block of the Citation Style Language plugin) and issue page
+ * (pages/issue.tpl, objects/issue_toc.tpl) with the layout of the GC theme. Article, issue and
+ * archive pages are shown without the OJS sidebar. Other pages use the Default theme templates.
  */
 
 namespace APP\plugins\themes\thaisziaTheme;
@@ -28,6 +31,16 @@ class ThaisziaThemePlugin extends ThemePlugin
 {
     /** Year of the first volume (facts strip on the home page) */
     public const DEFAULT_FIRST_YEAR = '1991';
+
+    /**
+     * 1.1.0: pages shown without the OJS sidebar (as in the GC theme). The article and issue pages
+     * have their own right column; the archive is a grid of issues over the full width.
+     */
+    public const FULL_WIDTH_TEMPLATES = [
+        'frontend/pages/article.tpl',
+        'frontend/pages/issue.tpl',
+        'frontend/pages/issueArchive.tpl',
+    ];
 
     /** Databases shown in the "Indexed in" block (editable in the theme options) */
     public const DEFAULT_INDEXING = 'BIOSIS, CAB Abstracts, Excerpta Botanica, Kew Record, Crossref';
@@ -101,6 +114,20 @@ class ThaisziaThemePlugin extends ThemePlugin
             'thzIndexing' => $this->getIndexing(),
         ]);
 
+        // 1.1.0: no sidebar on the article, issue and archive pages
+        if ($templateMgr->getTemplateVars('isFullWidth') === null) {
+            $templateMgr->assign('isFullWidth', in_array($template, self::FULL_WIDTH_TEMPLATES, true));
+        }
+
+        // 1.1.0: article page – authors with numbered affiliations, language of the article
+        if ($template === 'frontend/pages/article.tpl') {
+            $publication = $templateMgr->getTemplateVars('publication');
+            if ($publication) {
+                $templateMgr->assign($this->getAuthorData($publication));
+                $templateMgr->assign('thzPublicationLanguage', $this->getLanguageName((string) $publication->getData('locale')));
+            }
+        }
+
         if ($template === 'frontend/pages/indexJournal.tpl' && $context) {
             $issue = $templateMgr->getTemplateVars('issue');
             $sections = $templateMgr->getTemplateVars('publishedSubmissions');
@@ -123,6 +150,50 @@ class ThaisziaThemePlugin extends ThemePlugin
         $request = Application::get()->getRequest();
         $locales = $context ? $context->getSupportedLocales() : ($request ? $request->getSite()->getSupportedLocales() : []);
         return Locale::getFormattedDisplayNames($locales, Locale::getLocales(), LocaleMetadata::LANGUAGE_LOCALE_ONLY);
+    }
+
+    /** 1.1.0: name of the article language ("English") */
+    protected function getLanguageName(string $locale): string
+    {
+        if ($locale === '') {
+            return '';
+        }
+        $names = Locale::getSubmissionLocaleDisplayNames([$locale]);
+        return (string) ($names[$locale] ?? $locale);
+    }
+
+    /**
+     * 1.1.0: authors with the numbers of their affiliations; each affiliation is listed once
+     * (taken over from the GC theme). Numbers are shown only with more than one affiliation.
+     *
+     * @return array{thzAuthors: array, thzAffiliations: array, thzNumberAffiliations: bool}
+     */
+    public function getAuthorData($publication): array
+    {
+        $affiliations = [];
+        $authors = [];
+        foreach ($publication->getData('authors') ?? [] as $author) {
+            $indexes = [];
+            foreach ($author->getAffiliations() ?? [] as $affiliation) {
+                $name = trim((string) $affiliation->getLocalizedName());
+                if ($name === '') {
+                    continue;
+                }
+                $key = array_search($name, array_column($affiliations, 'name'), true);
+                if ($key === false) {
+                    $affiliations[] = ['name' => $name, 'ror' => (string) $affiliation->getRor()];
+                    $key = count($affiliations) - 1;
+                }
+                $indexes[] = $key + 1;
+            }
+            $authors[] = ['author' => $author, 'affiliationIndexes' => array_values(array_unique($indexes))];
+        }
+
+        return [
+            'thzAuthors' => $authors,
+            'thzAffiliations' => $affiliations,
+            'thzNumberAffiliations' => count($affiliations) > 1,
+        ];
     }
 
     /** "CC BY 4.0" from https://creativecommons.org/licenses/by/4.0/ */

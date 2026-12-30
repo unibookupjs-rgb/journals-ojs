@@ -155,3 +155,89 @@ msgstr "Kontaktná stránka"
 
 msgid "plugins.themes.thaiszia.footer.ojs"
 msgstr "Časopis používa systém Open Journal Systems (OJS), ktorý vyvíja Public Knowledge Project (PKP)."
+
+# 1.1.0 – article and issue pages (taken over from the GC theme)
+
+msgid "plugins.themes.thaiszia.abstract"
+msgstr "Abstrakt"
+
+msgid "plugins.themes.thaiszia.articleMenu"
+msgstr "Obsah stránky článku"
+
+msgid "plugins.themes.thaiszia.authorArticles"
+msgstr "Všetky články autora {$name}"
+
+msgid "plugins.themes.thaiszia.bibliographicDetails"
+msgstr "Bibliografické údaje"
+
+msgid "plugins.themes.thaiszia.citation"
+msgstr "Citácia článku"
+
+msgid "plugins.themes.thaiszia.citations"
+msgstr "Citácie"
+
+msgid "plugins.themes.thaiszia.citationsSource"
+msgstr "podľa databázy OpenAlex"
+
+msgid "plugins.themes.thaiszia.citationsSources"
+msgstr "(Crossref, DataCite, ORCID, PubMed, DOAJ, arXiv, Zenodo a inštitucionálne repozitáre)"
+
+msgid "plugins.themes.thaiszia.cite"
+msgstr "Citovať článok"
+
+msgid "plugins.themes.thaiszia.citedByHide"
+msgstr "Skryť citujúce práce ▴"
+
+msgid "plugins.themes.thaiszia.citedByShow"
+msgstr "Zobraziť citujúce práce ▾"
+
+msgid "plugins.themes.thaiszia.citedByTitle"
+msgstr "Citujúce publikácie · OpenAlex"
+
+msgid "plugins.themes.thaiszia.downloadPdf"
+msgstr "Stiahnuť PDF"
+
+msgid "plugins.themes.thaiszia.exportCitation"
+msgstr "Exportovať citáciu"
+
+msgid "plugins.themes.thaiszia.issue.contents"
+msgstr "Obsah čísla"
+
+msgid "plugins.themes.thaiszia.issue.facts"
+msgstr "Údaje o čísle"
+
+msgid "plugins.themes.thaiszia.issue.onlineIssn"
+msgstr "ISSN online"
+
+msgid "plugins.themes.thaiszia.issue.wholePdf"
+msgstr "Celé číslo (PDF)"
+
+msgid "plugins.themes.thaiszia.keywordArticles"
+msgstr "Vyhľadať články s kľúčovým slovom „{$keyword}“"
+
+msgid "plugins.themes.thaiszia.keywords"
+msgstr "Kľúčové slová"
+
+msgid "plugins.themes.thaiszia.language"
+msgstr "Jazyk"
+
+msgid "plugins.themes.thaiszia.license"
+msgstr "Licencia"
+
+msgid "plugins.themes.thaiszia.number"
+msgstr "Číslo"
+
+msgid "plugins.themes.thaiszia.oa.articleNote"
+msgstr "Článok je voľne dostupný. Môžete ho čítať, sťahovať a šíriť za podmienok uvedenej licencie."
+
+msgid "plugins.themes.thaiszia.published"
+msgstr "Publikované"
+
+msgid "plugins.themes.thaiszia.references"
+msgstr "Referencie"
+
+msgid "plugins.themes.thaiszia.relatedArticles"
+msgstr "Súvisiace články"
+
+msgid "plugins.themes.thaiszia.volume"
+msgstr "Ročník"

@@ -6,7 +6,7 @@ $s = new Smarty();
 $s->setCompileDir(sys_get_temp_dir() . '/thz_c'); $s->setCacheDir(sys_get_temp_dir() . '/thz_cache');
 $dummy = function () { return ''; };
 foreach (['url', 'translate', 'load_menu', 'call_hook', 'load_script', 'load_header', 'load_stylesheet'] as $f) { $s->registerPlugin('function', $f, $dummy); }
-foreach (['strip_unsafe_html', 'escape'] as $m) { $s->registerPlugin('modifier', $m, fn ($v) => $v); }
+foreach (['strip_unsafe_html', 'escape', 'to_array'] as $m) { $s->registerPlugin('modifier', $m, fn ($v) => $v); }
 $fail = 0;
 $it = new RecursiveIteratorIterator(new RecursiveDirectoryIterator($argv[2] . '/templates'));
 foreach ($it as $f) {

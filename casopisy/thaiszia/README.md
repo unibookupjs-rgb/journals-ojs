@@ -19,8 +19,11 @@
 - písma Crimson Text a Inter sú priamo v téme (`fonts/`, licencia OFL), nič sa nenačítava z Google.
 
 Prepisuje šablóny jadra: `frontend/components/header.tpl`, `frontend/components/footer.tpl`,
-`frontend/pages/indexJournal.tpl` (zapísané v `kontrola/sablony.txt`). Ostatné stránky
-(číslo, článok, archív, vyhľadávanie…) používajú šablóny predvolenej témy, len so štýlom Thaiszie.
+`frontend/pages/indexJournal.tpl`, od 1.1.0 aj stránku článku (`pages/article.tpl`,
+`objects/article_details.tpl`, `objects/galley_link.tpl`, citačný blok pluginu Citation Style Language)
+a stránku čísla (`pages/issue.tpl`, `objects/issue_toc.tpl`) – všetko zapísané v `kontrola/sablony.txt`.
+Článok, číslo a archív sú bez bočného panela (rozloženie ako v téme GC). Ostatné stránky
+(O časopise, vyhľadávanie…) používajú šablóny predvolenej témy so štýlom Thaiszie a bočným panelom.
 
 ## Čo sa berie z nastavení časopisu
 
@@ -49,6 +52,13 @@ zoznam indexácií (BIOSIS, CAB Abstracts, Excerpta Botanica, Kew Record, Crossr
 Pozor: OJS má vlastný modifikátor `date_format`, ktorý používa formát PHP `date()` (`Y`), nie `%Y`.
 
 ## História
+
+- **1.1.0** (30. 12. 2026, pripravená, zatiaľ nenahratá na server) – podstránky usporiadané ako v GC:
+  stránka článku bez bočného panela (nadpis, autori s afiliáciami, riadok s údajmi publikované / strany /
+  jazyk / DOI, citácie z OpenAlex; vľavo abstrakt, kľúčové slová a referencie, vpravo tlačidlá PDF a Citovať,
+  citácia, bibliografické údaje a licencia), stránka čísla (číslovaný obsah vľavo, obálka a údaje o čísle
+  vpravo) a archív ako mriežka čísel na celú šírku. Predtým mal článok tri úzke stĺpce
+  (dva stĺpce predvolenej šablóny článku + bočný panel).
 
 - **1.0.2** (17. 12. 2026) – oprava: na titulke chýbal popis časopisu, údaje o čísle a štítok na hárku.
   `getLocalizedOption()` v OJS 3.5 padá, keď voľba témy ešte nebola uložená, a OJS výnimku v háčiku
