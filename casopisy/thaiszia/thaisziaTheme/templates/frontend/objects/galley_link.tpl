@@ -78,7 +78,7 @@
 		</span>
 	{/if}
 
-	{if $gcLabel}{$gcLabel}{else}{$galley->getGalleyLabel()|escape}{/if}
+	{if $gcLabel}{$gcLabel}{else}{$galley->getLabel()|escape}{/if}
 
 	{if $restricted && $purchaseFee && $purchaseCurrency}
 		<span class="purchase_cost">

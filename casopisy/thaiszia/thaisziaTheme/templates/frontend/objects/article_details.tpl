@@ -84,14 +84,7 @@
 							{if $authorUserGroup && $authorUserGroup->showTitle}
 								<span class="userGroup">{$authorUserGroup->getLocalizedData('name')|escape}</span>
 							{/if}
-							{if $author->getData('orcid')}
-								<span class="orcid">
-									{if $author->hasVerifiedOrcid()}{$orcidIcon}{else}{$orcidUnauthenticatedIcon}{/if}
-									<a href="{$author->getData('orcid')|escape}" target="_blank" rel="noopener">
-										{$author->getOrcidDisplayValue()|escape}
-									</a>
-								</span>
-							{/if}
+							{* Thaiszia 2.5.0: ORCID not shown in the author list (as in GC) *}
 						</li>
 					{/foreach}
 				</ul>

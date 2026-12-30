@@ -83,8 +83,9 @@
 									{if !$gcLogoOnly}<span class="is_text gc-brand__title">{$gcJournalName|escape}</span>{/if}
 								</a>
 							{else}
-								<a href="{$homeUrl}" class="gc-brand gc-brand--logo-only">
-									<img class="gc-brand__logo" src="{$gcThemeUrl}/images/gc-logo-light.png" width="271" height="90" alt="{$gcJournalName|escape}">
+								{* 2.5.0: Botanical Garden logo at the end of the menu row *}
+								<a href="https://www.upjs.sk/pracoviska/botanicka-zahrada/" class="gc-brand gc-brand--logo-only thz-brand-bz" target="_blank" rel="noopener">
+									<img class="gc-brand__logo" src="{$gcThemeUrl}/images/logo-bz-light.png" width="527" height="120" alt="{if $gcLang == 'en'}Botanical Garden, Pavol Jozef Šafárik University in Košice{else}Botanická záhrada Univerzity Pavla Jozefa Šafárika v Košiciach{/if}">
 								</a>
 							{/if}
 						</div>
@@ -146,7 +147,7 @@
 				{* 2.3.0: menu under the indexing strip *}
 				{$thzBrandbar}
 			{else}
-				<div class="gc-masthead gc-band"><div class="gc-container thz-band__inner"><a class="thz-bz thz-bz--band" href="https://www.upjs.sk/pracoviska/botanicka-zahrada/" target="_blank" rel="noopener"><img src="{$gcThemeUrl}/images/logo-bz-light.png" width="527" height="120" alt="{if $gcLang == 'en'}Botanical Garden, Pavol Jozef Šafárik University in Košice{else}Botanická záhrada Univerzity Pavla Jozefa Šafárika v Košiciach{/if}"></a></div></div>
+				<div class="gc-masthead gc-band"><div class="gc-container thz-band__inner"><a class="thz-band__brand" href="{$homeUrl}"><img src="{$gcThemeUrl}/images/gc-logo-light.png" width="542" height="180" alt="{$gcJournalName|escape}"></a></div></div>
 				{$thzBrandbar}
 			{/if}
 		</header><!-- .pkp_structure_head -->
