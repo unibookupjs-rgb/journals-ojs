@@ -249,3 +249,12 @@ msgstr "More about Lajos Thaisz"
 # 1.3.0
 msgid "plugins.themes.thaiszia.footer.subscription"
 msgstr "Subscription and exchange"
+
+msgid "plugins.themes.thaiszia.hero.submitKicker"
+msgstr "For authors"
+
+msgid "plugins.themes.thaiszia.hero.submitTitle"
+msgstr "Submit a manuscript"
+
+msgid "plugins.themes.thaiszia.hero.submitGo"
+msgstr "Start submission"

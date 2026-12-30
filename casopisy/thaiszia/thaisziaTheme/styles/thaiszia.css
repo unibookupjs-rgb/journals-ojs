@@ -534,3 +534,23 @@
 	.thz-search:focus-within{border-bottom-color:#8f9a90}
 	.thz-search:focus-within input{width:170px}
 }
+
+/* ===== 1.4.0 – herbárový hárok v hlavičke ako výzva „Podať článok“ (ako kruh v GC); úvod bez hárku ===== */
+.thz-masthead__inner{align-items:center}
+.thz-brand{flex:1 1 auto;min-width:0}
+.thz-specimen{position:relative;flex:none;display:block;width:148px;height:176px;margin:6px 8px 0 0;background:#fff;border:1px solid #e6e2d6;box-shadow:0 16px 28px -14px rgba(0,0,0,.45);transform:rotate(-2.5deg);transition:transform .2s ease,box-shadow .2s ease;color:var(--thz-ink);text-decoration:none;box-sizing:border-box}
+.thz-specimen:hover,.thz-specimen:focus{transform:rotate(0) scale(1.04);box-shadow:0 20px 34px -14px rgba(0,0,0,.5);color:var(--thz-ink);text-decoration:none}
+.thz-specimen:focus-visible{outline:3px solid #fff;outline-offset:4px}
+.thz-specimen__tape{position:absolute;top:-7px;width:44px;height:14px;background:rgba(201,181,90,.45)}
+.thz-specimen__tape--l{left:14px;transform:rotate(-8deg)}
+.thz-specimen__tape--r{right:16px;transform:rotate(7deg)}
+.thz-specimen__plant{position:absolute;left:50%;top:10px;height:104px;width:auto;transform:translateX(-34%);color:#8a9a7e}
+.thz-specimen__label{position:absolute;left:10px;right:10px;bottom:10px;background:#fff;border:1px solid #dcd8cc;padding:7px 9px 8px;display:block;text-align:left}
+.thz-specimen__label>span{display:block}
+.thz-specimen__kicker{font-size:8.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--thz-mute);border-bottom:1px solid #e4e1d7;padding-bottom:3px;margin-bottom:4px}
+.thz-specimen__title{font-family:var(--thz-serif);font-size:16px;line-height:1.1;color:var(--thz-ink)}
+.thz-specimen__go{display:inline-block !important;margin-top:5px;font-size:11px;font-weight:600;color:#3b5345;border-bottom:2px solid var(--thz-gold)}
+@media (max-width:991px){.thz-specimen{width:120px;height:146px}.thz-specimen__plant{height:82px}.thz-specimen__title{font-size:14px}}
+@media (max-width:767px){.thz-specimen{display:none}}
+.thz-intro__inner--single{grid-template-columns:1fr !important;padding-top:40px;padding-bottom:40px}
+.thz-intro__inner--single .thz-intro__text{max-width:900px}

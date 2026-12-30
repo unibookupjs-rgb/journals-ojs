@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Téma | `thaisziaTheme/` – v OJS „Thaiszia“ (podradená téma k predvolenej téme OJS) |
-| Verzia na serveri | **1.3.1** |
+| Verzia na serveri | **1.4.0** |
 | Stav časopisu | vypnutý (vidia ho len administrátori) |
 | Návrh | `navrh/Thaiszia-OJS-hlavna-stranka-v6.jpg` (schválený 17. 12. 2026) |
 
@@ -53,6 +53,7 @@ Pozor: OJS má vlastný modifikátor `date_format`, ktorý používa formát PHP
 
 ## História
 
+- **1.4.0** (30. 12. 2026) – herbárový hárok presunutý do hlavičky ako výzva „Pre autorov · Odoslať rukopis · Podať článok →“ (ako kruh v GC, len na hlavnej stránke); úvod hlavnej stránky bez hárku, jeden stĺpec.
 - **1.3.1** (30. 12. 2026) – šesť položiek menu sa zmestí: kompaktnejšie menu, na obrazovkách užších ako 1400 px sa vyhľadávanie
   zbalí na ikonu lupy (po kliknutí sa pole rozbalí).
 - **1.3.0** (30. 12. 2026) – svetlejšia hlavička (#3b5345) a herbárový hárok (biely, svetlejšia kresba), v päte odkaz na stránku

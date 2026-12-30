@@ -77,6 +77,21 @@
 							</p>
 						{/if}
 					</div>
+					{* 1.4.0: herbarium sheet in the masthead = call to submit a manuscript (as the circle in GC) *}
+					{if $thzIsHome}
+						<a class="thz-specimen" href="{url router=PKP\core\PKPApplication::ROUTE_PAGE page="about" op="submissions"}">
+							<span class="thz-specimen__tape thz-specimen__tape--l" aria-hidden="true"></span><span class="thz-specimen__tape thz-specimen__tape--r" aria-hidden="true"></span>
+							<svg class="thz-specimen__plant" viewBox="160 30 210 430" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true" focusable="false">
+								<path d="M260 455 C258 380 250 300 262 210 C270 150 268 100 262 40" stroke-width="3"/>
+								<path d="M262 360 C230 350 200 330 170 300 M262 360 C292 352 322 334 352 306 M261 290 C232 280 206 262 182 236 M261 290 C290 282 316 266 340 240 M263 225 C240 216 220 200 202 178 M263 225 C286 218 306 204 324 182 M265 165 C248 158 234 146 222 130 M265 165 C282 159 296 148 308 132 M264 110 C252 104 244 96 236 84 M264 110 C276 105 286 96 294 84"/>
+							</svg>
+							<span class="thz-specimen__label">
+								<span class="thz-specimen__kicker">{translate key="plugins.themes.thaiszia.hero.submitKicker"}</span>
+								<span class="thz-specimen__title">{translate key="plugins.themes.thaiszia.hero.submitTitle"}</span>
+								<span class="thz-specimen__go">{translate key="plugins.themes.thaiszia.hero.submitGo"} <span aria-hidden="true">→</span></span>
+							</span>
+						</a>
+					{/if}
 					<div class="thz-masthead__logos">
 						{if $displayPageHeaderLogo}
 							<a href="{$homeUrl}" class="thz-logo thz-logo--journal"><img src="{$publicFilesDir}/{$displayPageHeaderLogo.uploadName|escape:"url"}"{if $displayPageHeaderLogo.width} width="{$displayPageHeaderLogo.width|escape}" height="{$displayPageHeaderLogo.height|escape}"{/if} alt="{$displayPageHeaderLogo.altText|default:$thzJournalName|escape}"></a>
@@ -119,7 +134,7 @@
 			{if $thzIsHome}
 				{* Home page: scope + specimen sheet *}
 				<section class="thz-intro">
-					<div class="thz-wrap thz-intro__inner">
+					<div class="thz-wrap thz-intro__inner thz-intro__inner--single">
 						<div class="thz-intro__text">
 							<p class="thz-kicker">{translate key="plugins.themes.thaiszia.home.scopeKicker"}</p>
 							<h2 class="thz-intro__title">{$thzScopeTitle|strip_unsafe_html}</h2>
@@ -141,28 +156,6 @@
 								<li>{translate key="plugins.themes.thaiszia.tag.noFees"}</li>
 							</ul>
 						</div>
-						<figure class="thz-sheet" aria-hidden="true">
-							<span class="thz-sheet__tape thz-sheet__tape--l"></span><span class="thz-sheet__tape thz-sheet__tape--r"></span>
-							<svg class="thz-sheet__plant" viewBox="40 20 520 450" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" focusable="false">
-								<path d="M260 455 C258 380 250 300 262 210 C270 150 268 100 262 40" stroke-width="2"/>
-								<path d="M262 360 C230 350 200 330 170 300 M200 330 c-6 -12 -2 -22 8 -26 M185 316 c-8 -10 -6 -22 4 -26 M215 342 c-4 -12 2 -22 12 -24"/>
-								<path d="M262 360 C292 352 322 334 352 306 M322 334 c6 -12 2 -22 -8 -26 M337 320 c8 -10 6 -22 -4 -26 M307 344 c4 -12 -2 -22 -12 -24"/>
-								<path d="M261 290 C232 280 206 262 182 236 M206 262 c-6 -11 -2 -20 8 -24 M192 248 c-7 -10 -5 -20 4 -23 M222 273 c-4 -11 2 -20 11 -22"/>
-								<path d="M261 290 C290 282 316 266 340 240 M316 266 c6 -11 2 -20 -8 -24 M330 252 c7 -10 5 -20 -4 -23 M300 276 c4 -11 -2 -20 -11 -22"/>
-								<path d="M263 225 C240 216 220 200 202 178 M220 200 c-5 -10 -1 -18 7 -21 M209 189 c-6 -9 -4 -18 4 -20"/>
-								<path d="M263 225 C286 218 306 204 324 182 M306 204 c5 -10 1 -18 -7 -21 M317 193 c6 -9 4 -18 -4 -20"/>
-								<path d="M265 165 C248 158 234 146 222 130 M234 146 c-4 -8 0 -15 6 -17 M265 165 C282 159 296 148 308 132 M296 148 c4 -8 0 -15 -6 -17"/>
-								<path d="M264 110 C252 104 244 96 236 84 M264 110 C276 105 286 96 294 84 M262 40 c-8 6 -10 16 -4 24 M262 40 c8 6 10 16 4 24"/>
-								<path d="M262 455 c-20 4 -40 2 -56 -6 M262 455 c18 6 38 6 54 -2 M258 450 c-10 8 -14 14 -16 20" stroke-width="1"/>
-							</svg>
-							{if $issue && $thzFeatured}
-								<figcaption class="thz-sheet__label">
-									<span class="thz-sheet__label-head">{$issue->getIssueIdentification()|escape}</span>
-									<span class="thz-sheet__label-title">{$thzFeatured.title|strip_unsafe_html}</span>
-									<span>{$thzFeatured.authors|escape}{if $thzFeatured.pages}, {translate key="plugins.themes.thaiszia.pages"} {$thzFeatured.pages|escape}{/if}</span>
-								</figcaption>
-							{/if}
-						</figure>
 					</div>
 				</section>
 
