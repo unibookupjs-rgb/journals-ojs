@@ -2,7 +2,7 @@
  * plugins/themes/sicJournalTheme/templates/frontend/components/header.tpl
  *
  * SIC site header (overrides lib/pkp/templates/frontend/components/header.tpl).
- * Home page: top bar · banner (journal name, facade drawing, submission card with the seal of the
+ * Home page: top bar · banner (journal name, header photo, submission card with the seal of the
  * Faculty of Law) · databases · menu. Other pages: top bar · low banner · menu.
  * Keeps all native hooks/IDs used by OJS: skip links, #siteNav, #navigationPrimary, #navigationUser,
  * .pkp_site_nav_toggle / .pkp_site_nav_menu (Default theme JS), #pkp_content_main.

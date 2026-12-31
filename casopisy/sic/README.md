@@ -35,5 +35,5 @@
 
 ## História
 
-- **1.0.1** (31. 12. 2026) – nižšia hlavička: názov v jednom riadku, menšia karta na zaslanie príspevku, databázy v jednom úzkom riadku, nižšie menu a pás podstránok.
+- **1.0.1** (31. 12. 2026) – nižšia hlavička: názov v jednom riadku, menšia karta na zaslanie príspevku, databázy v jednom úzkom riadku, nižšie menu a pás podstránok; v pozadí hlavičky fotografia z webu sic.pravo.upjs.sk namiesto kresby budovy, päta bez kresby.
 - **1.0.0** (31. 12. 2026) – prvá verzia podľa schváleného návrhu.

@@ -199,7 +199,7 @@ msgid "plugins.themes.sicJournal.name"
 msgstr "SIC"
 
 msgid "plugins.themes.sicJournal.description"
-msgstr "STUDIA IURIDICA Cassoviensia: child theme with the layout of the GC and Thaiszia themes and SIC graphics (light grey, purple, drawing of the faculty building)."
+msgstr "STUDIA IURIDICA Cassoviensia: child theme with the layout of the GC and Thaiszia themes and SIC graphics (light grey, purple, header photo)."
 
 msgid "plugins.themes.sicJournal.kicker"
 msgstr "Electronic scientific journal"

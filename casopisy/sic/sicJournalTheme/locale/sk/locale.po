@@ -199,7 +199,7 @@ msgid "plugins.themes.sicJournal.name"
 msgstr "SIC"
 
 msgid "plugins.themes.sicJournal.description"
-msgstr "STUDIA IURIDICA Cassoviensia: odvodená téma s rozložením ako GC a Thaiszia a grafikou SIC (svetlosivá, fialová, kresba budovy fakulty)."
+msgstr "STUDIA IURIDICA Cassoviensia: odvodená téma s rozložením ako GC a Thaiszia a grafikou SIC (svetlosivá, fialová, fotografia v hlavičke)."
 
 msgid "plugins.themes.sicJournal.kicker"
 msgstr "Elektronický vedecký časopis"

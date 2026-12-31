@@ -37,8 +37,8 @@
 
 /* ---------- banner ---------- */
 .sic .sic-hero { position: relative; overflow: hidden; background: var(--sic-g); }
-.sic .sic-hero::before { content: ""; position: absolute; inset: 0; background: url("../images/facade.svg") calc(50%) bottom / 2880px 340px no-repeat; opacity: .36;
-	-webkit-mask-image: linear-gradient(90deg, rgba(0,0,0,.13) 0, rgba(0,0,0,.13) calc(50% - 80px), #000 calc(50% + 130px)); mask-image: linear-gradient(90deg, rgba(0,0,0,.13) 0, rgba(0,0,0,.13) calc(50% - 80px), #000 calc(50% + 130px)); }
+/* photo from the header of sic.pravo.upjs.sk, already faded into the light grey on both sides (images/hlavicka.jpg) */
+.sic .sic-hero::before { content: ""; position: absolute; inset: 0; background: url("../images/hlavicka.jpg") calc(50% + 150px) -108px / 1200px 348px no-repeat; }
 .sic .sic-hero__inner { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 40px; min-height: 176px; }
 .sic .sic-hero__title { margin: 0; font: 500 50px/1 var(--sic-serif); letter-spacing: .015em; }
 .sic .sic-hero__title a, .sic .sic-hero__title a:hover { color: var(--sic-p); }
@@ -218,7 +218,6 @@
 
 /* ---------- footer ---------- */
 .sic .sic-foot { position: relative; width: 100%; max-width: none; margin: 0; padding: 0; background: var(--sic-g); overflow: hidden; }
-.sic .sic-foot::before { content: ""; position: absolute; inset: 0 0 60px; background: url("../images/facade.svg") center bottom / 2880px 340px no-repeat; opacity: .07; }
 .sic .sic-foot__inner { position: relative; display: grid; grid-template-columns: 1.35fr .95fr .9fr 1.15fr; gap: 44px; padding-top: 46px; padding-bottom: 50px; font-size: 16px; }
 .sic .sic-foot__inner p { margin: 0 0 10px; line-height: 1.6; }
 .sic .sic-foot__inner ul { margin: 0; padding: 0; list-style: none; }
@@ -260,7 +259,7 @@
 	.sic .gc-topbar__inner { display: block; padding-top: 8px; padding-bottom: 8px; }
 	.sic .gc-topbar__info { display: none; }
 	.sic .gc-topbar__tools { flex-wrap: wrap; justify-content: space-between; gap: 8px 10px; } .sic .sic-search { flex: 1 1 150px; } .sic .sic-search { flex: 1 1 auto; } .sic .sic-search input { width: 100%; min-width: 0; }
-	.sic .sic-hero::before { opacity: .12; -webkit-mask-image: none; mask-image: none; }
+	.sic .sic-hero::before { background-position: 52% bottom; background-size: auto 100%; opacity: .45; }
 	.sic .sic-hero__inner { min-height: 0; padding-top: 24px; padding-bottom: 24px; } .sic .sic-hero__title { font-size: 32px; } .sic .sic-hero__title em { display: block; }
 	.sic .sic-hero__sub { margin-top: 10px; font-size: 17px; } .sic .sic-hero__seal img { width: 72px; height: 72px; }
 	.sic .sic-hero--home .sic-hero__inner { display: block; min-height: 0; padding-top: 30px; padding-bottom: 32px; }
@@ -339,3 +338,4 @@
 	.sic .sic-idx__inner { padding-top: 12px; padding-bottom: 12px; } .sic .sic-idx__label { margin-bottom: 6px; font-size: 14px; }
 	.sic .sic-idx__list { gap: 6px 0; } .sic .sic-idx__list a { padding-left: 10px; } .sic .sic-idx__name { font-size: 18px; }
 }
+@media (min-width: 768px) { .sic .sic-hero:not(.sic-hero--home)::before { background-position: calc(50% + 150px) -150px; } }
