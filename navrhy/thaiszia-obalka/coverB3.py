@@ -124,8 +124,10 @@ sh=Image.new('RGBA',(lw_+40,lh+40),(0,0,0,0)); ImageDraw.Draw(sh).rectangle([20,
 d=ImageDraw.Draw(img)
 d.rectangle([lx,ly,lx+lw_,ly+lh],fill='#ffffff',outline='#cfc9b8',width=2)
 text(d,(lx+30,ly+84),'eISSN 2644-5441','alegreya','600','normal',46,INK)
-_u=Image.open('/home/claude/journals-ojs/casopisy/thaiszia/thaisziaTheme/images/logo-upjs-en.png').convert('RGBA')
-_ug=Image.new('RGBA',_u.size,(59,83,69,255)); _ug.putalpha(_u.split()[3])
-_ug=_ug.resize((460,int(460*_u.size[1]/_u.size[0])),Image.LANCZOS); img.paste(_ug,(90,1745),_ug)
+import numpy as _np2
+_r=_np2.asarray(Image.open('/home/claude/obalka/in/upjs-round.jpg').convert('L')).astype(float)
+_m=_np2.clip((255-_r)/255*1.9,0,1)
+_ug=Image.new('RGBA',(_r.shape[1],_r.shape[0]),(59,83,69,255)); _ug.putalpha(Image.fromarray((_m*255).astype('uint8')))
+_ug=_ug.resize((250,250),Image.LANCZOS); img.paste(_ug,(110,1640),_ug)
 img.save('/home/claude/nahlady/Thaiszia-obalka-navrh-B.jpg',quality=90)
 img.resize((700,1000)).save('/tmp/b2.jpg')
