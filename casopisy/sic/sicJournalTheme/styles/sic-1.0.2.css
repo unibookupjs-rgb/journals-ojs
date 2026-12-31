@@ -1,5 +1,5 @@
 /* =============================================================================
-   STUDIA IURIDICA Cassoviensia · 1.0.1 (2026-12-31)
+   STUDIA IURIDICA Cassoviensia · 1.0.2 (2026-12-31)
    Graphics approved on 2026-12-31: white and light grey surfaces, purple of the Faculty of Law,
    dark menu, bronze numbering. Layout helpers of article/search pages: styles/gc-base.css.
    Every rule is scoped to .sic, so nothing here can affect other journals.
@@ -339,3 +339,11 @@
 	.sic .sic-idx__list { gap: 6px 0; } .sic .sic-idx__list a { padding-left: 10px; } .sic .sic-idx__name { font-size: 18px; }
 }
 @media (min-width: 768px) { .sic .sic-hero:not(.sic-hero--home)::before { background-position: calc(50% + 150px) -150px; } }
+
+/* ===== 1.0.2 – hover: links only change colour, no underline appears ===== */
+.sic a:hover, .sic a:hover *, .sic a:focus:not(:focus-visible), .sic a:focus:not(:focus-visible) * { text-decoration: none !important; }
+/* links inside running text are underlined permanently, hover leaves them as they are */
+.sic .sic-num a:hover:not(.sic-btn), .sic .pkp_structure_main .page > p a:hover:not(.sic-btn), .sic .page_about p a:hover:not(.sic-btn) { text-decoration: underline !important; }
+.sic .gc-topbar .pkp_navigation_user > li > a:hover, .sic .sic-idx__list .is-main a:hover .sic-idx__name { color: var(--sic-b) !important; }
+.sic .sic-hero__title a:hover { color: var(--sic-d); }
+.sic .obj_article_details .value a:hover, .sic .obj_article_details .value a:hover * { color: var(--sic-b) !important; }

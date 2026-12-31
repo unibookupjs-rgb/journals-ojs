@@ -8,7 +8,7 @@
  * 1.0.0 (2026-12-31): built on the Thaiszia theme 2.9.4 (layout of the GC theme): same helpers, article,
  * search and archive data; own header, home page, issue page, archive, section menu and footer
  * according to the design approved on 2026-12-31. The layout style sheet (styles/gc-base.css)
- * and the SIC graphics (styles/sic-1.0.1.css) are shipped with the theme.
+ * and the SIC graphics (styles/sic-1.0.2.css) are shipped with the theme.
  */
 
 namespace APP\plugins\themes\sicJournalTheme;
@@ -56,7 +56,7 @@ class SicJournalThemePlugin extends ThemePlugin
 
         $this->addStyle('gcass-fonts', 'styles/fonts.css');
         $this->addStyle('sic-base', 'styles/gc-base.css');
-        $this->addStyle('sic-skin', 'styles/sic-1.0.1.css');
+        $this->addStyle('sic-skin', 'styles/sic-1.0.2.css');
         $this->addScript('sic', 'js/gcass.js');
 
         Hook::add('TemplateManager::display', $this->assignTemplateData(...));

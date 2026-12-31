@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Téma | `sicJournalTheme/` – v OJS „SIC“ (podradená téma k predvolenej téme OJS) |
-| Verzia na serveri | **1.0.1** |
+| Verzia na serveri | **1.0.2** |
 | Záloha | pôvodná téma `sicTheme` („Studia Iuridica Cassoviensia“, november 2026) ostáva na serveri nainštalovaná |
 | Návrh | `navrh/` (schválený 31. 12. 2026) |
 
@@ -35,5 +35,6 @@
 
 ## História
 
+- **1.0.2** (31. 12. 2026) – odkazy sa pri prejdení myšou nepodčiarkujú, mení sa len farba.
 - **1.0.1** (31. 12. 2026) – nižšia hlavička: názov v jednom riadku, menšia karta na zaslanie príspevku, databázy v jednom úzkom riadku, nižšie menu a pás podstránok; v pozadí hlavičky fotografia z webu sic.pravo.upjs.sk namiesto kresby budovy, päta bez kresby.
 - **1.0.0** (31. 12. 2026) – prvá verzia podľa schváleného návrhu.
