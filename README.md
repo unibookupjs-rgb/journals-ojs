@@ -38,7 +38,7 @@ Každý priečinok má vlastný `README.md` s verziou, postupom nasadenia a hist
 | Geographia Cassoviensis | `casopisy/gc/gcassTheme/` | Geographia Cassoviensis (záloha, vypnutá) | 1.3.0 |
 | Geographia Cassoviensis | `casopisy/gc/archiv/gc2/` | GC2 – Geographia Cassoviensis (archív, vypnutá) | 1.0.0 |
 | Thaiszia – Journal of Botany | `casopisy/thaiszia/thaisziaTheme/` | **Thaiszia** (aktívna; časopis zatiaľ vypnutý) | 1.0.2 |
-| Studia Iuridica Cassoviensia | `casopisy/sic/sicJournalTheme/` | **SIC** (aktívna) | 1.0.0 |
+| Studia Iuridica Cassoviensia | `casopisy/sic/sicJournalTheme/` | **SIC** (aktívna) | 1.0.1 |
 
 ## Pravidlá
 

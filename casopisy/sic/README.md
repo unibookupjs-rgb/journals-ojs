@@ -5,14 +5,14 @@
 | | |
 |---|---|
 | Téma | `sicJournalTheme/` – v OJS „SIC“ (podradená téma k predvolenej téme OJS) |
-| Verzia na serveri | **1.0.0** |
+| Verzia na serveri | **1.0.1** |
 | Záloha | pôvodná téma `sicTheme` („Studia Iuridica Cassoviensia“, november 2026) ostáva na serveri nainštalovaná |
 | Návrh | `navrh/` (schválený 31. 12. 2026) |
 
 ## Priečinky
 
 - `sicJournalTheme/` – téma. Rozloženie a pomocné funkcie z témy Thaiszia 2.9.4 (tá vychádza z GC); vlastná hlavička, titulka,
-  stránka čísla, archív, ľavé menu podstránok a päta. Štýl: `styles/gc-base.css` (rozloženie), `styles/sic.css` (grafika SIC).
+  stránka čísla, archív, ľavé menu podstránok a päta. Štýl: `styles/gc-base.css` (rozloženie), `styles/sic-X.Y.Z.css` (grafika SIC; názov súboru meniť s verziou, aby prehliadače nezobrazovali starý štýl).
 - `obsah/obsah.py` → `obsah.json` – texty z webu SIC (SK, EN), ktoré sú v nastaveniach OJS a na vlastných stránkach
   `redakcia`, `redakcna-rada`, `licencne-podmienky`, `zasielanie-prispevku`.
 - `import/` – import Special issue 2026 (Native XML). PDF sú odkazy na pôvodný web, kým sa nenahrajú do OJS.
@@ -35,4 +35,5 @@
 
 ## História
 
+- **1.0.1** (31. 12. 2026) – nižšia hlavička: názov v jednom riadku, menšia karta na zaslanie príspevku, databázy v jednom úzkom riadku, nižšie menu a pás podstránok.
 - **1.0.0** (31. 12. 2026) – prvá verzia podľa schváleného návrhu.

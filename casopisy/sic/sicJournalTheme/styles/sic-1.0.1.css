@@ -1,5 +1,5 @@
 /* =============================================================================
-   STUDIA IURIDICA Cassoviensia · 1.0.0 (2026-12-31)
+   STUDIA IURIDICA Cassoviensia · 1.0.1 (2026-12-31)
    Graphics approved on 2026-12-31: white and light grey surfaces, purple of the Faculty of Law,
    dark menu, bronze numbering. Layout helpers of article/search pages: styles/gc-base.css.
    Every rule is scoped to .sic, so nothing here can affect other journals.
@@ -157,7 +157,7 @@
 .sic .gc-summary .obj_galley_link:hover, .sic .gc-summary .obj_galley_link:focus { background: var(--sic-p); color: #fff; }
 
 /* ---------- home page ---------- */
-.sic .sic-current { display: grid; grid-template-columns: 270px minmax(0, 1fr); gap: 60px; padding: 64px 0 60px; }
+.sic .sic-current { display: grid; grid-template-columns: 270px minmax(0, 1fr); gap: 60px; padding: 44px 0 56px; }
 .sic .gc-cover, .sic .gc-cover img { display: block; width: 100%; height: auto; border: 0; aspect-ratio: auto; }
 .sic .gc-cover { box-shadow: 0 12px 30px rgba(44,37,48,.24); background: none; }
 .sic .sic-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; padding-bottom: 14px; border-bottom: 2px solid var(--sic-p); }
@@ -288,3 +288,54 @@
 .sic .pkp_structure_main .gc-cites button { background: none !important; border: 0 !important; color: var(--sic-t) !important; }
 .sic .citation_formats_button.label { background: #fff !important; color: var(--sic-p) !important; font: 600 15.5px/1.4 var(--sic-sans) !important; }
 .sic .gc-oa-badge { border-color: var(--sic-b); color: var(--sic-b); }
+
+/* ===== 1.0.1 – lower header: one-line name, compact submission card, databases in one narrow row =====
+   (the file name carries the version, so browsers never keep the old style after an update) */
+.sic .gc-topbar__inner { min-height: 38px; }
+.sic .sic-search input, .sic .sic-search button { height: 26px; }
+@media (min-width: 768px) {
+	.sic .sic-hero__inner { min-height: 104px; }
+	.sic .sic-hero__title { font-size: 40px; }
+	.sic .sic-hero__sub { margin-top: 6px; font-size: 18px; }
+	.sic .sic-hero__seal img { width: 84px; height: 84px; }
+	.sic .sic-hero--home .sic-hero__inner { min-height: 176px; }
+	.sic .sic-hero__kicker { margin-bottom: 8px; }
+	.sic .sic-hero--home .sic-hero__title { margin-left: -2px; font-size: 54px; line-height: 1; white-space: nowrap; }
+	.sic .sic-hero--home .sic-hero__title em { display: inline; font-size: 1em; }
+	.sic .sic-hero--home .sic-hero__sub { margin-top: 8px; font-size: 20px; }
+	.sic .sic-card { flex-basis: 262px; min-height: 0; padding: 16px 18px 16px 76px; }
+	.sic .sic-card__seal { left: -56px; top: 50%; margin-top: -58px; }
+	.sic .sic-card__seal img { width: 116px; height: 116px; }
+	.sic .sic-card__title { margin-bottom: 4px; font-size: 21px; white-space: nowrap; }
+	.sic .sic-card__text { margin-bottom: 12px; font-size: 14.5px; line-height: 1.35; }
+	.sic .sic-card .sic-btn { position: static; display: block; padding: 6px; font-size: 15px; }
+}
+@media (min-width: 768px) and (max-width: 1239px) {
+	.sic .sic-hero--home .sic-hero__title { font-size: clamp(30px, 4vw, 46px); }
+	.sic .sic-hero__title { font-size: 34px; }
+}
+@media (min-width: 992px) {
+	.sic .sic-idx__inner { grid-template-columns: auto 1fr; gap: 28px; min-height: 48px; }
+	.sic .sic-idx__label { max-width: none; font-size: 14.5px; white-space: nowrap; }
+	.sic .sic-idx__list { display: flex; justify-content: space-between; }
+	.sic .sic-idx__list a { display: flex; align-items: baseline; gap: 7px; padding-left: 16px; white-space: nowrap; }
+	.sic .sic-idx__name { font-size: 19px; }
+	.sic .sic-idx__note { font-size: 13px; }
+}
+@media (min-width: 992px) and (max-width: 1239px) {
+	.sic .sic-idx__inner { gap: 14px; } .sic .sic-idx__label { font-size: 13px; }
+	.sic .sic-idx__name { font-size: 16.5px; } .sic .sic-idx__list a { padding-left: 9px; gap: 5px; } .sic .sic-idx__note { font-size: 12px; }
+}
+@media (min-width: 1120px) { .sic .sic-menu { min-height: 50px; } .sic .sic-menu > li.sic-menu__portal > a { padding: 3px 12px; } }
+@media (max-width: 767px) {
+	.sic .sic-hero--home .sic-hero__inner { padding-top: 20px; padding-bottom: 22px; }
+	.sic .sic-hero__kicker { margin-bottom: 8px; }
+	.sic .sic-hero--home .sic-hero__title { font-size: clamp(30px, 9.4vw, 48px); }
+	.sic .sic-hero--home .sic-hero__sub { margin-top: 8px; font-size: 17px; }
+	.sic .sic-card { margin-top: 16px; padding: 14px 16px 14px 100px; }
+	.sic .sic-card__seal { left: 14px; top: 16px; } .sic .sic-card__seal img { width: 72px; height: 72px; }
+	.sic .sic-card__title { margin-bottom: 2px; font-size: 21px; } .sic .sic-card__text { margin-bottom: 10px; font-size: 14.5px; }
+	.sic .sic-card .sic-btn { position: static; display: block; padding: 6px; }
+	.sic .sic-idx__inner { padding-top: 12px; padding-bottom: 12px; } .sic .sic-idx__label { margin-bottom: 6px; font-size: 14px; }
+	.sic .sic-idx__list { gap: 6px 0; } .sic .sic-idx__list a { padding-left: 10px; } .sic .sic-idx__name { font-size: 18px; }
+}
