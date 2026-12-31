@@ -1,0 +1,299 @@
+msgid ""
+msgstr ""
+"Language: sk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+
+msgid "plugins.themes.gcass.languages"
+msgstr "Jazyk"
+
+msgid "plugins.themes.gcass.menu"
+msgstr "Menu"
+
+msgid "plugins.themes.gcass.search"
+msgstr "Hľadať"
+
+msgid "plugins.themes.gcass.home"
+msgstr "Domov"
+
+msgid "plugins.themes.gcass.archive"
+msgstr "Archív"
+
+msgid "plugins.themes.gcass.article"
+msgstr "Článok"
+
+msgid "plugins.themes.gcass.currentIssue"
+msgstr "Aktuálne číslo"
+
+msgid "plugins.themes.gcass.viewIssue"
+msgstr "Zobraziť číslo"
+
+msgid "plugins.themes.gcass.volume"
+msgstr "Ročník"
+
+msgid "plugins.themes.gcass.number"
+msgstr "Číslo"
+
+msgid "plugins.themes.gcass.published"
+msgstr "Publikované"
+
+msgid "plugins.themes.gcass.pages"
+msgstr "Strany"
+
+msgid "plugins.themes.gcass.language"
+msgstr "Jazyk"
+
+msgid "plugins.themes.gcass.downloadPdf"
+msgstr "Stiahnuť PDF"
+
+msgid "plugins.themes.gcass.cite"
+msgstr "Citovať článok"
+
+msgid "plugins.themes.gcass.articleMenu"
+msgstr "Obsah stránky článku"
+
+msgid "plugins.themes.gcass.bibliographicDetails"
+msgstr "Bibliografické údaje"
+
+msgid "plugins.themes.gcass.license"
+msgstr "Licencia"
+
+msgid "plugins.themes.gcass.relatedArticles"
+msgstr "Súvisiace články"
+
+msgid "plugins.themes.gcass.citation"
+msgstr "Citácia článku"
+
+msgid "plugins.themes.gcass.exportCitation"
+msgstr "Exportovať citáciu"
+
+msgid "plugins.themes.gcass.abstract"
+msgstr "Abstrakt"
+
+msgid "plugins.themes.gcass.keywords"
+msgstr "Kľúčové slová"
+
+msgid "plugins.themes.gcass.references"
+msgstr "Referencie"
+
+msgid "plugins.themes.gcass.authorArticles"
+msgstr "Všetky články autora {$name}"
+
+msgid "plugins.themes.gcass.keywordArticles"
+msgstr "Články s kľúčovým slovom „{$keyword}“"
+
+msgid "plugins.themes.gcass.searchTitle"
+msgstr "Vyhľadávanie"
+
+msgid "plugins.themes.gcass.searchResultsFor"
+msgstr "Výsledky vyhľadávania: „{$term}“"
+
+msgid "plugins.themes.gcass.searchFor"
+msgstr "Hľadať výraz"
+
+msgid "plugins.themes.gcass.searchPlaceholder"
+msgstr "Meno autora, kľúčové slovo"
+
+msgid "plugins.themes.gcass.advancedFilters"
+msgstr "Rozšírené vyhľadávanie"
+
+msgid "plugins.themes.gcass.dateFrom"
+msgstr "Publikované od"
+
+msgid "plugins.themes.gcass.dateTo"
+msgstr "Publikované do"
+
+msgid "plugins.themes.gcass.year"
+msgstr "Rok"
+
+msgid "plugins.themes.gcass.month"
+msgstr "Mesiac"
+
+msgid "plugins.themes.gcass.day"
+msgstr "Deň"
+
+msgid "plugins.themes.gcass.searchAuthor"
+msgstr "Autor"
+
+msgid "plugins.themes.gcass.searchResults"
+msgstr "Výsledky vyhľadávania"
+
+msgid "plugins.themes.gcass.resultsFound"
+msgstr "Nájdené články: {$count}"
+
+msgid "plugins.themes.gcass.noResults"
+msgstr "Nenašli sa žiadne články."
+
+msgid "plugins.themes.gcass.facts.address"
+msgstr "Adresa redakcie"
+
+msgid "plugins.themes.gcass.archiveIssues.one"
+msgstr "{$count} číslo"
+
+msgid "plugins.themes.gcass.archiveIssues.few"
+msgstr "{$count} čísla"
+
+msgid "plugins.themes.gcass.archiveIssues.many"
+msgstr "{$count} čísel"
+
+msgid "plugins.themes.gcass.archiveIssueContents"
+msgstr "Obsah čísla"
+
+msgid "plugins.themes.gcass.topbar.issnPrint"
+msgstr "ISSN {$issn} (print)"
+
+msgid "plugins.themes.gcass.indexing.since"
+msgstr "od roku {$year}"
+
+msgid "plugins.themes.gcass.footer.ojs"
+msgstr "Časopis využíva systém <a href=\"https://pkp.sfu.ca/software/ojs/\">Open Journal Systems (OJS)</a>, otvorený softvér vyvinutý organizáciou <a href=\"https://pkp.sfu.ca/\">Public Knowledge Project (PKP)</a>."
+
+msgid "plugins.themes.gcass.home.aboutTitle"
+msgstr "O časopise"
+
+msgid "plugins.themes.gcass.home.guidelines"
+msgstr "Pokyny pre autorov"
+
+msgid "plugins.themes.gcass.issue.whole"
+msgstr "Celé číslo"
+
+msgid "plugins.themes.gcass.footer.journal"
+msgstr "Časopis"
+
+msgid "plugins.themes.gcass.footer.privacy"
+msgstr "Ochrana osobných údajov"
+
+msgid "plugins.themes.gcass.footer.authors"
+msgstr "Pre autorov"
+
+msgid "plugins.themes.gcass.footer.portal"
+msgstr "Portál vedeckých časopisov UPJŠ"
+
+msgid "plugins.themes.gcass.address"
+msgstr "UPJŠ v Košiciach, Právnická fakulta\nKováčska 26, P. O. Box A-45\n040 75 Košice\nSlovenská republika"
+
+msgid "plugins.themes.gcass.oa.articleNote"
+msgstr "Článok môžete voľne čítať, sťahovať a šíriť s uvedením autorov a zdroja, nie na komerčné účely a bez úprav."
+
+msgid "plugins.themes.gcass.citations"
+msgstr "Citácie"
+
+msgid "plugins.themes.gcass.citationsSource"
+msgstr "podľa databázy OpenAlex"
+
+msgid "plugins.themes.gcass.citedByTitle"
+msgstr "Citujúce publikácie · OpenAlex"
+
+msgid "plugins.themes.gcass.citationsSources"
+msgstr "(Crossref, DataCite, ORCID, PubMed, DOAJ, arXiv, Zenodo a inštitucionálne repozitáre)"
+
+msgid "plugins.themes.gcass.citedByShow"
+msgstr "Zobraziť citujúce práce ▾"
+
+msgid "plugins.themes.gcass.citedByHide"
+msgstr "Skryť citujúce práce ▴"
+
+msgid "plugins.themes.sicJournal.name"
+msgstr "SIC"
+
+msgid "plugins.themes.sicJournal.description"
+msgstr "STUDIA IURIDICA Cassoviensia: odvodená téma s rozložením ako GC a Thaiszia a grafikou SIC (svetlosivá, fialová, kresba budovy fakulty)."
+
+msgid "plugins.themes.sicJournal.kicker"
+msgstr "Elektronický vedecký časopis"
+
+msgid "plugins.themes.sicJournal.publishedBy"
+msgstr "vydáva Právnická fakulta UPJŠ v Košiciach"
+
+msgid "plugins.themes.sicJournal.tagline"
+msgstr "Elektronický vedecký časopis, vydáva Právnická fakulta UPJŠ v Košiciach"
+
+msgid "plugins.themes.sicJournal.faculty"
+msgstr "Právnická fakulta Univerzity P. J. Šafárika v Košiciach"
+
+msgid "plugins.themes.sicJournal.card.title"
+msgstr "Zasielanie príspevku"
+
+msgid "plugins.themes.sicJournal.card.text"
+msgstr "V slovenskom, českom a anglickom jazyku"
+
+msgid "plugins.themes.sicJournal.submit"
+msgstr "Zaslať príspevok"
+
+msgid "plugins.themes.sicJournal.indexing"
+msgstr "Časopis registrovaný v databázach"
+
+msgid "plugins.themes.sicJournal.publishedOn"
+msgstr "publikované {$date}"
+
+msgid "plugins.themes.sicJournal.dateOfPublication"
+msgstr "Dátum publikácie"
+
+msgid "plugins.themes.sicJournal.moreInfo"
+msgstr "Viac informácií"
+
+msgid "plugins.themes.sicJournal.terms"
+msgstr "Podmienky publikácie"
+
+msgid "plugins.themes.sicJournal.licenceTerms"
+msgstr "Licenčné podmienky"
+
+msgid "plugins.themes.sicJournal.dates.title"
+msgstr "Termíny"
+
+msgid "plugins.themes.sicJournal.dates.spring"
+msgstr "Jarné číslo"
+
+msgid "plugins.themes.sicJournal.dates.spring.value"
+msgstr "marec"
+
+msgid "plugins.themes.sicJournal.dates.autumn"
+msgstr "Jesenné číslo"
+
+msgid "plugins.themes.sicJournal.dates.autumn.value"
+msgstr "september"
+
+msgid "plugins.themes.sicJournal.dates.special"
+msgstr "Špeciálne číslo"
+
+msgid "plugins.themes.sicJournal.dates.special.value"
+msgstr "december"
+
+msgid "plugins.themes.sicJournal.dates.periodicity"
+msgstr "Periodicita"
+
+msgid "plugins.themes.sicJournal.dates.periodicity.value"
+msgstr "2x ročne"
+
+msgid "plugins.themes.sicJournal.dates.price"
+msgstr "Cena"
+
+msgid "plugins.themes.sicJournal.dates.price.value"
+msgstr "bezplatne"
+
+msgid "plugins.themes.sicJournal.home.guidelines"
+msgstr "Z vedeckého zamerania elektronického časopisu vyplýva požiadavka, aby zasielané autorské články spĺňali formálne, štrukturálne a obsahové náležitosti. Tieto náležitosti ako aj postup recenzného konania a následnej publikácie sú upravené v podmienkach publikácie."
+
+msgid "plugins.themes.sicJournal.home.archiveTitle"
+msgstr "Archív časopisu"
+
+msgid "plugins.themes.sicJournal.home.archive"
+msgstr "Na webovej stránke nájdete prístupné, okrem aktuálneho čísla, aj archívne vydania. V jednotlivých článkoch môžete vyhľadávať na základe kľúčových slov – výsledky sú následne zobrazené v prehľadnom zozname. Články sú voľne prístupné v PDF súboroch, čo umožňuje bezproblémové čítanie a tlač."
+
+msgid "plugins.themes.sicJournal.office"
+msgstr "Redakcia SIC"
+
+msgid "plugins.themes.sicJournal.articleNo"
+msgstr "Čl. {$no}"
+
+msgid "plugins.themes.sicJournal.foot.periodicity"
+msgstr "Periodicita: 2x ročne"
+
+msgid "plugins.themes.sicJournal.foot.price"
+msgstr "Cena: bezplatne"
+
+msgid "plugins.themes.sicJournal.foot.publisher"
+msgstr "<strong>Univerzita Pavla Jozefa Šafárika v Košiciach, Právnická fakulta</strong>, Šrobárova 2, 040 80 Košice, SR, IČO: 00397768"
+

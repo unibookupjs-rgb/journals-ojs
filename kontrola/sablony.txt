@@ -29,3 +29,21 @@ thaisziaTheme | frontend/objects/galley_link.tpl | ojs | templates/frontend/obje
 thaisziaTheme | frontend/pages/issue.tpl | ojs | templates/frontend/pages/issue.tpl
 thaisziaTheme | frontend/objects/issue_toc.tpl | ojs | templates/frontend/objects/issue_toc.tpl
 thaisziaTheme | plugins/generic/citationStyleLanguage/templates/citationblock.tpl | citationStyleLanguage | templates/citationblock.tpl
+sicJournalTheme | frontend/components/breadcrumbs.tpl | pkp-lib | templates/frontend/components/breadcrumbs.tpl
+sicJournalTheme | frontend/components/breadcrumbs_article.tpl | ojs | templates/frontend/components/breadcrumbs_article.tpl
+sicJournalTheme | frontend/components/breadcrumbs_issue.tpl | ojs | templates/frontend/components/breadcrumbs_issue.tpl
+sicJournalTheme | frontend/components/footer.tpl | pkp-lib | templates/frontend/components/footer.tpl
+sicJournalTheme | frontend/components/header.tpl | pkp-lib | templates/frontend/components/header.tpl
+sicJournalTheme | frontend/objects/article_details.tpl | ojs | templates/frontend/objects/article_details.tpl | 0a7927900ea77f816374ad80ae9b07ff7627b28e
+sicJournalTheme | frontend/objects/article_summary.tpl | ojs | templates/frontend/objects/article_summary.tpl | 0a7927900ea77f816374ad80ae9b07ff7627b28e
+sicJournalTheme | frontend/objects/galley_link.tpl | ojs | templates/frontend/objects/galley_link.tpl | 0a7927900ea77f816374ad80ae9b07ff7627b28e
+sicJournalTheme | frontend/objects/issue_summary.tpl | ojs | templates/frontend/objects/issue_summary.tpl
+sicJournalTheme | frontend/objects/issue_toc.tpl | ojs | templates/frontend/objects/issue_toc.tpl
+sicJournalTheme | frontend/pages/article.tpl | ojs | templates/frontend/pages/article.tpl
+sicJournalTheme | frontend/pages/indexJournal.tpl | ojs | templates/frontend/pages/indexJournal.tpl
+sicJournalTheme | frontend/pages/issue.tpl | ojs | templates/frontend/pages/issue.tpl
+sicJournalTheme | frontend/pages/issueArchive.tpl | ojs | templates/frontend/pages/issueArchive.tpl
+sicJournalTheme | frontend/pages/search.tpl | ojs | templates/frontend/pages/search.tpl
+sicJournalTheme | plugins/generic/citationStyleLanguage/templates/citationblock.tpl | citationStyleLanguage | templates/citationblock.tpl
+sicJournalTheme | frontend/pages/submissions.tpl | ojs | templates/frontend/pages/submissions.tpl
+sicJournalTheme | frontend/pages/submissions.tpl | pkp-lib | templates/frontend/pages/submissions.tpl

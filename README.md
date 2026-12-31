@@ -19,11 +19,14 @@ casopisy/                   jeden priečinok na každý časopis s vlastnou tém
     thaisziaTheme/          AKTÍVNA téma „Thaiszia“
     navrh/                  schválený návrh titulky
     overenie/               testy
+  sic/                      Studia Iuridica Cassoviensia
+    sicJournalTheme/        AKTÍVNA téma „SIC“
+    obsah/, import/         texty a import čísla z pôvodného webu
 kontrola/                   týždenná automatická kontrola zmien v OJS (pre všetky témy)
 .github/workflows/          spúšťač kontroly
 ```
 
-Ďalší časopis (napr. Studia Iuridica Cassoviensia) dostane vlastný priečinok `casopisy/sic/` s rovnakým členením.
+Ďalší časopis dostane vlastný priečinok s rovnakým členením.
 Každý priečinok má vlastný `README.md` s verziou, postupom nasadenia a históriou zmien.
 
 ## Prehľad tém
@@ -35,6 +38,7 @@ Každý priečinok má vlastný `README.md` s verziou, postupom nasadenia a hist
 | Geographia Cassoviensis | `casopisy/gc/gcassTheme/` | Geographia Cassoviensis (záloha, vypnutá) | 1.3.0 |
 | Geographia Cassoviensis | `casopisy/gc/archiv/gc2/` | GC2 – Geographia Cassoviensis (archív, vypnutá) | 1.0.0 |
 | Thaiszia – Journal of Botany | `casopisy/thaiszia/thaisziaTheme/` | **Thaiszia** (aktívna; časopis zatiaľ vypnutý) | 1.0.2 |
+| Studia Iuridica Cassoviensia | `casopisy/sic/sicJournalTheme/` | **SIC** (aktívna) | 1.0.0 |
 
 ## Pravidlá
 
