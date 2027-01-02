@@ -1,5 +1,5 @@
 /* =============================================================================
-   Ateroskleróza · 1.0.1 (2027-01-02)
+   Ateroskleróza · 1.0.2 (2027-01-02)
    Design variant 4 approved on 2026-12-15: ivory surfaces, plum masthead band and footer,
    champagne accents, dusty raspberry links, fine-line arterial tree. Lora + Source Sans 3.
    Layout helpers of article/search pages: styles/gc-base.css.
@@ -317,3 +317,13 @@
 .ats a:hover, .ats a:hover *, .ats a:focus:not(:focus-visible), .ats a:focus:not(:focus-visible) * { text-decoration: none !important; }
 .ats .ats-num a:hover:not(.ats-btn), .ats .pkp_structure_main .page > p a:hover:not(.ats-btn), .ats .page_about p a:hover:not(.ats-btn) { text-decoration: underline !important; }
 .ats .obj_article_details .value a:hover, .ats .obj_article_details .value a:hover * { color: var(--ats-a) !important; }
+
+/* ===== 1.0.2 – journal details table on the About page (<dl class="ats-num ats-data">) ===== */
+.ats .ats-num.ats-data { grid-template-columns: 240px minmax(0, 1fr); max-width: 900px; margin-top: 6px; border-top: 1px solid var(--ats-l); }
+.ats .ats-data dt, .ats .ats-data dd { margin: 0; padding: 11px 0; border-bottom: 1px solid var(--ats-l); }
+.ats .ats-data dt { padding-right: 20px; font: 400 16px/1.5 var(--ats-sans); color: var(--ats-m); }
+.ats .ats-data dd { font-size: 16.5px; line-height: 1.5; }
+@media (max-width: 767px) {
+	.ats .ats-num.ats-data { grid-template-columns: 1fr; }
+	.ats .ats-data dt { padding-bottom: 0; border-bottom: 0; }
+}

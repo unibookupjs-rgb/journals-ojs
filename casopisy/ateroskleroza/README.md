@@ -6,7 +6,7 @@ Pôvodný web: https://www.upjs.sk/lekarska-fakulta/fakulta/casopisy-vydavane-lf
 | | |
 |---|---|
 | Téma | `atsJournalTheme/` – v OJS „Ateroskleróza“ (podradená téma k predvolenej téme OJS) |
-| Verzia na serveri | **1.0.1** |
+| Verzia na serveri | **1.0.2** |
 | Návrh | `navrh/` – variant 4 (slivková, šampanská, motív cievneho stromu), schválený 15. 12. 2026 |
 | Stav časopisu | nastavený, zatiaľ **vypnutý** (neverejný) |
 
@@ -41,5 +41,6 @@ Pôvodný web: https://www.upjs.sk/lekarska-fakulta/fakulta/casopisy-vydavane-lf
 
 ## História
 
+- **1.0.2** (2. 1. 2027) – tabuľka údajov na stránke O časopise (popisy sa prekrývali).
 - **1.0.1** (2. 1. 2027) – tabuľka „Základné údaje“ na titulke, odkaz na archív na pôvodnom webe, väčšie nadpisy rubrík.
 - **1.0.0** (2. 1. 2027) – prvá verzia podľa schváleného návrhu (variant 4), nainštalovaná a zapnutá v časopise.

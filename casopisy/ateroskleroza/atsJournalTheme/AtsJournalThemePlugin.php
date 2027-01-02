@@ -9,7 +9,7 @@
  * 1.0.0 (2027-01-02): built on the SIC theme 1.0.2 (layout of the GC and Thaiszia themes): same helpers,
  * article, search and archive data; own masthead, plum banner with journal facts, home page and footer
  * according to design variant 4 approved on 2026-12-15 (plum, champagne, arterial tree).
- * Layout: styles/gc-base.css, graphics: styles/ats-1.0.1.css (the file name carries the version).
+ * Layout: styles/gc-base.css, graphics: styles/ats-1.0.2.css (the file name carries the version).
  */
 
 namespace APP\plugins\themes\atsJournalTheme;
@@ -57,7 +57,7 @@ class AtsJournalThemePlugin extends ThemePlugin
 
         $this->addStyle('gcass-fonts', 'styles/fonts.css');
         $this->addStyle('ats-base', 'styles/gc-base.css');
-        $this->addStyle('ats-skin', 'styles/ats-1.0.1.css');
+        $this->addStyle('ats-skin', 'styles/ats-1.0.2.css');
         $this->addScript('ats', 'js/gcass.js');
 
         Hook::add('TemplateManager::display', $this->assignTemplateData(...));
