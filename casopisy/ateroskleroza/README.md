@@ -31,10 +31,11 @@ Pôvodný web: https://www.upjs.sk/lekarska-fakulta/fakulta/casopisy-vydavane-lf
   Na titulke sú prvé 4 články (`HOME_ARTICLES`).
 - Databázy, údaje v banneri a tabuľka „Základné údaje“ sú v téme (`INDEXING`, `locale/`).
 - Číslo 30 (2026) 3–4: autori sú zatiaľ tak ako na pôvodnom webe (priezvisko a iniciála, bez pracovísk a e-mailov); abstrakty, kľúčové slová a strany chýbajú.
-- Číslo 30 (2026) 1–2 (2. 1. 2027): dva kompletné články zo Zenoda (komunita UPJŠ) – Grešová a kol. (10.33542/ATE2026-12-1)
-  a Šlebodová a kol. (10.33542/ATE2026-12-4). Mená, ORCID a DOI zo Zenoda, pracoviská, abstrakty, kľúčové slová a literatúra
-  z PDF (pdf.js v prehliadači, import Native XML s PDF vloženým v XML – pod limitom 1 MB). Dátum publikovania podľa Zenoda (10. 6. 2026).
-  Anglické názvy pracovísk sú preklad. Ďalších 6 článkov tohto čísla je na Zenode s DOI 10.33542/ATE2026-12-2 až -8.
+- Číslo 30 (2026) 1–2 (2. 1. 2027): všetkých 8 článkov zo Zenoda (komunita UPJŠ, DOI 10.33542/ATE2026-12-1 až -8),
+  rubriky Pôvodné články a Prehľadové články (rubrika PR založená 2. 1. 2027). Mená, ORCID a DOI zo Zenoda, pracoviská, abstrakty, kľúčové slová a literatúra
+  z PDF (pdf.js v prehliadači, import Native XML). PDF do ~640 kB sú vložené v XML (12-1, 12-4, 12-6), väčšie sú zatiaľ odkazy
+  na súbor na Zenode (limit nahrávania servera ~1 MB). Dátum publikovania podľa Zenoda (10. 6., resp. 15. 6. 2026).
+  Anglické názvy pracovísk sú preklad.
 
 ## Nasadenie
 
