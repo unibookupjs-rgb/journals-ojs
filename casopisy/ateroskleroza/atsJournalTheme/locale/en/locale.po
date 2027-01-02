@@ -1,0 +1,325 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+msgid "plugins.themes.gcass.languages"
+msgstr "Language"
+
+msgid "plugins.themes.gcass.menu"
+msgstr "Menu"
+
+msgid "plugins.themes.gcass.search"
+msgstr "Search"
+
+msgid "plugins.themes.gcass.home"
+msgstr "Home"
+
+msgid "plugins.themes.gcass.archive"
+msgstr "Archives"
+
+msgid "plugins.themes.gcass.article"
+msgstr "Article"
+
+msgid "plugins.themes.gcass.currentIssue"
+msgstr "Current issue"
+
+msgid "plugins.themes.gcass.viewIssue"
+msgstr "View issue"
+
+msgid "plugins.themes.gcass.volume"
+msgstr "Volume"
+
+msgid "plugins.themes.gcass.number"
+msgstr "Issue"
+
+msgid "plugins.themes.gcass.published"
+msgstr "Published"
+
+msgid "plugins.themes.gcass.pages"
+msgstr "Pages"
+
+msgid "plugins.themes.gcass.language"
+msgstr "Language"
+
+msgid "plugins.themes.gcass.downloadPdf"
+msgstr "Download PDF"
+
+msgid "plugins.themes.gcass.cite"
+msgstr "Cite article"
+
+msgid "plugins.themes.gcass.articleMenu"
+msgstr "Article page contents"
+
+msgid "plugins.themes.gcass.bibliographicDetails"
+msgstr "Bibliographic details"
+
+msgid "plugins.themes.gcass.license"
+msgstr "Licence"
+
+msgid "plugins.themes.gcass.relatedArticles"
+msgstr "Related articles"
+
+msgid "plugins.themes.gcass.citation"
+msgstr "How to cite"
+
+msgid "plugins.themes.gcass.exportCitation"
+msgstr "Export citation"
+
+msgid "plugins.themes.gcass.abstract"
+msgstr "Abstract"
+
+msgid "plugins.themes.gcass.keywords"
+msgstr "Keywords"
+
+msgid "plugins.themes.gcass.references"
+msgstr "References"
+
+msgid "plugins.themes.gcass.authorArticles"
+msgstr "All articles by {$name}"
+
+msgid "plugins.themes.gcass.keywordArticles"
+msgstr "Articles with the keyword “{$keyword}”"
+
+msgid "plugins.themes.gcass.searchTitle"
+msgstr "Search"
+
+msgid "plugins.themes.gcass.searchResultsFor"
+msgstr "Search results: “{$term}”"
+
+msgid "plugins.themes.gcass.searchFor"
+msgstr "Search for"
+
+msgid "plugins.themes.gcass.searchPlaceholder"
+msgstr "Author name, keyword"
+
+msgid "plugins.themes.gcass.advancedFilters"
+msgstr "Advanced search"
+
+msgid "plugins.themes.gcass.dateFrom"
+msgstr "Published after"
+
+msgid "plugins.themes.gcass.dateTo"
+msgstr "Published before"
+
+msgid "plugins.themes.gcass.year"
+msgstr "Year"
+
+msgid "plugins.themes.gcass.month"
+msgstr "Month"
+
+msgid "plugins.themes.gcass.day"
+msgstr "Day"
+
+msgid "plugins.themes.gcass.searchAuthor"
+msgstr "Author"
+
+msgid "plugins.themes.gcass.searchResults"
+msgstr "Search results"
+
+msgid "plugins.themes.gcass.resultsFound"
+msgstr "Articles found: {$count}"
+
+msgid "plugins.themes.gcass.noResults"
+msgstr "No articles found."
+
+msgid "plugins.themes.gcass.facts.address"
+msgstr "Editorial office"
+
+msgid "plugins.themes.gcass.archiveIssues.one"
+msgstr "{$count} issue"
+
+msgid "plugins.themes.gcass.archiveIssues.few"
+msgstr "{$count} issues"
+
+msgid "plugins.themes.gcass.archiveIssues.many"
+msgstr "{$count} issues"
+
+msgid "plugins.themes.gcass.archiveIssueContents"
+msgstr "Table of contents"
+
+msgid "plugins.themes.gcass.topbar.issnPrint"
+msgstr "ISSN {$issn} (print)"
+
+msgid "plugins.themes.gcass.indexing.since"
+msgstr "since {$year}"
+
+msgid "plugins.themes.gcass.footer.ojs"
+msgstr "The journal runs on <a href=\"https://pkp.sfu.ca/software/ojs/\">Open Journal Systems (OJS)</a>, open-source software developed by the <a href=\"https://pkp.sfu.ca/\">Public Knowledge Project (PKP)</a>."
+
+msgid "plugins.themes.gcass.home.aboutTitle"
+msgstr "About the Journal"
+
+msgid "plugins.themes.gcass.home.guidelines"
+msgstr "Author guidelines"
+
+msgid "plugins.themes.gcass.issue.whole"
+msgstr "Whole issue"
+
+msgid "plugins.themes.gcass.footer.journal"
+msgstr "Journal"
+
+msgid "plugins.themes.gcass.footer.privacy"
+msgstr "Privacy statement"
+
+msgid "plugins.themes.gcass.footer.authors"
+msgstr "For authors"
+
+msgid "plugins.themes.gcass.footer.portal"
+msgstr "UPJŠ Scientific Journals Portal"
+
+msgid "plugins.themes.gcass.address"
+msgstr "Faculty of Medicine, UPJŠ\nTrieda SNP 1\n040 11 Košice\nSlovakia"
+
+msgid "plugins.themes.gcass.oa.articleNote"
+msgstr "You may freely read, download and share the article with credit to the authors and the source, for non-commercial purposes and without changes."
+
+msgid "plugins.themes.gcass.citations"
+msgstr "Citations"
+
+msgid "plugins.themes.gcass.citationsSource"
+msgstr "according to OpenAlex"
+
+msgid "plugins.themes.gcass.citedByTitle"
+msgstr "Citing publications · OpenAlex"
+
+msgid "plugins.themes.gcass.citationsSources"
+msgstr "(Crossref, DataCite, ORCID, PubMed, DOAJ, arXiv, Zenodo and institutional repositories)"
+
+msgid "plugins.themes.gcass.citedByShow"
+msgstr "Show citing works ▾"
+
+msgid "plugins.themes.gcass.citedByHide"
+msgstr "Hide citing works ▴"
+
+msgid "plugins.themes.atsJournal.name"
+msgstr "Ateroskleróza"
+
+msgid "plugins.themes.atsJournal.description"
+msgstr "Ateroskleróza: child theme with the layout of the GC, Thaiszia and SIC themes and the journal graphics (plum, champagne, arterial tree motif)."
+
+msgid "plugins.themes.atsJournal.tagline"
+msgstr "Metabolism, Clinical Aspects and Treatment · Faculty of Medicine, UPJŠ in Košice"
+
+msgid "plugins.themes.atsJournal.since"
+msgstr "Published since <strong>1997</strong>"
+
+msgid "plugins.themes.atsJournal.kicker"
+msgstr "Etiology · Pathogenesis · Clinical aspects · Treatment"
+
+msgid "plugins.themes.atsJournal.lead"
+msgstr "Scientific knowledge of atherosclerosis and its risk factors since 1997"
+
+msgid "plugins.themes.atsJournal.leadText"
+msgstr "The journal publishes peer-reviewed original and review papers from basic and applied research – from clinical, theoretical and experimental perspectives."
+
+msgid "plugins.themes.atsJournal.submit"
+msgstr "Submit a paper"
+
+msgid "plugins.themes.atsJournal.review"
+msgstr "Peer review"
+
+msgid "plugins.themes.atsJournal.fact.freq"
+msgstr "2×"
+
+msgid "plugins.themes.atsJournal.fact.freq.note"
+msgstr "a year, double issues"
+
+msgid "plugins.themes.atsJournal.fact.since"
+msgstr "1997"
+
+msgid "plugins.themes.atsJournal.fact.since.note"
+msgstr "published continuously"
+
+msgid "plugins.themes.atsJournal.fact.publisher"
+msgstr "LF UPJŠ"
+
+msgid "plugins.themes.atsJournal.fact.publisher.note"
+msgstr "publisher since 2003"
+
+msgid "plugins.themes.atsJournal.fact.guarantor"
+msgstr "SSKB"
+
+msgid "plugins.themes.atsJournal.fact.guarantor.note"
+msgstr "Atherosclerosis Section, professional co-guarantor"
+
+msgid "plugins.themes.atsJournal.indexing"
+msgstr "The journal is indexed in"
+
+msgid "plugins.themes.atsJournal.publishedOn"
+msgstr "published {$date}"
+
+msgid "plugins.themes.atsJournal.dateOfPublication"
+msgstr "Date of publication"
+
+msgid "plugins.themes.atsJournal.moreInfo"
+msgstr "More about the journal"
+
+msgid "plugins.themes.atsJournal.terms"
+msgstr "Author guidelines"
+
+msgid "plugins.themes.atsJournal.dates.title"
+msgstr "Journal details"
+
+msgid "plugins.themes.atsJournal.dates.publisher"
+msgstr "Publisher"
+
+msgid "plugins.themes.atsJournal.dates.publisher.value"
+msgstr "Faculty of Medicine, Pavol Jozef Šafárik University in Košice (since 2003)"
+
+msgid "plugins.themes.atsJournal.dates.guarantor"
+msgstr "Co-guarantor"
+
+msgid "plugins.themes.atsJournal.dates.guarantor.value"
+msgstr "Atherosclerosis Section of the Slovak Society of Clinical Biochemistry (SSKB), Slovak Medical Association"
+
+msgid "plugins.themes.atsJournal.dates.periodicity"
+msgstr "Frequency"
+
+msgid "plugins.themes.atsJournal.dates.periodicity.value"
+msgstr "twice a year as double issues (1–2, 3–4)"
+
+msgid "plugins.themes.atsJournal.dates.abbrev"
+msgstr "Citation abbreviation"
+
+msgid "plugins.themes.atsJournal.dates.abbrev.value"
+msgstr "Ateroskleroza"
+
+msgid "plugins.themes.atsJournal.dates.registration"
+msgstr "Registration"
+
+msgid "plugins.themes.atsJournal.dates.registration.value"
+msgstr "EV 709/08 (Ministry of Culture of the Slovak Republic)"
+
+msgid "plugins.themes.atsJournal.dates.price"
+msgstr "Price of a printed issue"
+
+msgid "plugins.themes.atsJournal.dates.price.value"
+msgstr "EUR 8.00 (plus postage)"
+
+msgid "plugins.themes.atsJournal.home.guidelines"
+msgstr "Manuscripts of original and review articles, case reports and other contributions must meet the formal requirements set out in the author guidelines. Every article is peer reviewed; the review is double-blind."
+
+msgid "plugins.themes.atsJournal.home.archiveTitle"
+msgstr "Journal archive"
+
+msgid "plugins.themes.atsJournal.home.archive"
+msgstr "The journal has been published continuously since 1997. Contents of older issues and selected full-text articles are, for now, on the original journal page on the website of the Faculty of Medicine, UPJŠ."
+
+msgid "plugins.themes.atsJournal.oldArchive"
+msgstr "Archive on the original website"
+
+msgid "plugins.themes.atsJournal.office"
+msgstr "Editorial office of Ateroskleróza"
+
+msgid "plugins.themes.atsJournal.foot.about"
+msgstr "Peer-reviewed scientific journal of the Faculty of Medicine, Pavol Jozef Šafárik University in Košice."
+
+msgid "plugins.themes.atsJournal.foot.periodicity"
+msgstr "Published twice a year"
+
+msgid "plugins.themes.atsJournal.foot.publisher"
+msgstr "<strong>Pavol Jozef Šafárik University in Košice, Faculty of Medicine</strong>, Trieda SNP 1, 040 11 Košice, Slovakia"

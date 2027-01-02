@@ -22,6 +22,9 @@ casopisy/                   jeden priečinok na každý časopis s vlastnou tém
   sic/                      Studia Iuridica Cassoviensia
     sicJournalTheme/        AKTÍVNA téma „SIC“
     obsah/, import/         texty a import čísla z pôvodného webu
+  ateroskleroza/            Ateroskleróza
+    atsJournalTheme/        AKTÍVNA téma „Ateroskleróza“
+    obsah/, import/, navrh/ texty, import čísla 30 (2026) 3–4, schválený návrh
 kontrola/                   týždenná automatická kontrola zmien v OJS (pre všetky témy)
 .github/workflows/          spúšťač kontroly
 ```
@@ -39,6 +42,7 @@ Každý priečinok má vlastný `README.md` s verziou, postupom nasadenia a hist
 | Geographia Cassoviensis | `casopisy/gc/archiv/gc2/` | GC2 – Geographia Cassoviensis (archív, vypnutá) | 1.0.0 |
 | Thaiszia – Journal of Botany | `casopisy/thaiszia/thaisziaTheme/` | **Thaiszia** (aktívna; časopis zatiaľ vypnutý) | 1.0.2 |
 | Studia Iuridica Cassoviensia | `casopisy/sic/sicJournalTheme/` | **SIC** (aktívna) | 1.0.2 |
+| Ateroskleróza | `casopisy/ateroskleroza/atsJournalTheme/` | **Ateroskleróza** (aktívna; časopis zatiaľ vypnutý) | 1.0.1 |
 
 ## Pravidlá
 

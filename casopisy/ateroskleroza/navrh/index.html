@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="sk"><head><meta charset="utf-8">
+<style>
+:root{--navy:#172d55;--gold:#c9b55a;--wine:#8a2f3c;--wine-soft:#f4e9ea;--bg:#f7f5f1;--ink:#1f2633;--mut:#6b7280;--line:#e4e0d8}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Source Sans 3",Inter,sans-serif;color:var(--ink);background:var(--bg);font-size:17px;line-height:1.55}
+.serif{font-family:Lora,serif}
+.wrap{max-width:1240px;margin:0 auto;padding:0 40px}
+/* top strip */
+.top{background:var(--navy);color:#dfe4ee;font-size:14px}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;height:40px}
+.top a{color:#dfe4ee;text-decoration:none;margin-left:22px}
+.top .lang b{color:var(--gold)}
+/* masthead */
+.mast{background:#fff;border-bottom:1px solid var(--line)}
+.mast .wrap{display:flex;align-items:center;gap:26px;padding-top:30px;padding-bottom:28px}
+.mark{width:68px;height:68px;flex:none}
+.title h1{font-family:Lora,serif;font-weight:600;font-size:46px;letter-spacing:.5px;color:var(--navy);line-height:1}
+.title h1 span{color:var(--wine)}
+.title p{color:var(--mut);font-size:16px;margin-top:8px;letter-spacing:.2px}
+.mast .issn{margin-left:auto;text-align:right;font-size:14px;color:var(--mut);line-height:1.6}
+.mast .issn b{color:var(--navy);font-weight:600}
+/* nav */
+nav{background:#fff;border-bottom:3px solid var(--wine)}
+nav .wrap{display:flex;gap:34px;height:54px;align-items:center;font-size:16px;font-weight:600}
+nav a{color:var(--navy);text-decoration:none}
+nav a.on{color:var(--wine)}
+nav .search{margin-left:auto;display:flex;align-items:center;gap:8px;color:var(--mut);font-weight:400;border:1px solid var(--line);padding:6px 14px;border-radius:20px;font-size:15px}
+/* hero */
+.hero{background:linear-gradient(100deg,var(--navy) 0%,#1f3a68 55%,#5b2d45 100%);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.25fr 1fr;gap:60px;padding-top:64px;padding-bottom:64px;position:relative;z-index:2}
+.hero .k{color:var(--gold);font-size:14px;letter-spacing:2.5px;text-transform:uppercase;font-weight:600}
+.hero h2{font-family:Lora,serif;font-weight:500;font-size:36px;line-height:1.25;margin:14px 0 18px}
+.hero p{color:#d6dcea;font-size:18px;max-width:600px}
+.btns{display:flex;gap:14px;margin-top:30px}
+.btn{padding:12px 24px;border-radius:3px;font-weight:600;font-size:16px;text-decoration:none}
+.btn.p{background:var(--gold);color:var(--navy)}
+.btn.s{border:1px solid rgba(255,255,255,.5);color:#fff}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(255,255,255,.15);align-self:center;border:1px solid rgba(255,255,255,.15)}
+.facts div{background:rgba(23,45,85,.55);padding:22px 24px}
+.facts b{display:block;font-family:Lora,serif;font-size:30px;font-weight:500;color:#fff}
+.facts span{font-size:14px;color:#c4cbdb}
+.hero svg.bgart{position:absolute;right:-80px;top:-60px;opacity:.10;z-index:1}
+/* main */
+main .wrap{display:grid;grid-template-columns:1fr 330px;gap:56px;padding-top:56px;padding-bottom:64px}
+.sec-h{display:flex;align-items:baseline;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:26px}
+.sec-h h3{font-family:Lora,serif;font-weight:600;font-size:26px;color:var(--navy)}
+.sec-h a{color:var(--wine);font-weight:600;text-decoration:none;font-size:15px}
+.issue{display:grid;grid-template-columns:210px 1fr;gap:34px;margin-bottom:40px}
+.cover{width:210px;height:297px;background:#fff;box-shadow:0 10px 30px rgba(23,45,85,.18);position:relative;overflow:hidden}
+.issue .meta .k{color:var(--wine);font-weight:600;font-size:14px;letter-spacing:1.5px;text-transform:uppercase}
+.issue .meta h4{font-family:Lora,serif;font-size:28px;color:var(--navy);font-weight:500;margin:6px 0 10px}
+.issue .meta p{color:var(--mut)}
+.issue .meta .row{display:flex;gap:12px;margin-top:20px}
+.tag{font-size:14px;padding:6px 14px;border:1px solid var(--line);border-radius:3px;color:var(--navy);background:#fff;font-weight:600}
+.sect{font-size:13px;letter-spacing:1.8px;text-transform:uppercase;color:var(--mut);font-weight:600;margin:28px 0 6px}
+.art{background:#fff;border:1px solid var(--line);border-left:3px solid var(--wine);padding:18px 22px;margin-bottom:12px;display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center}
+.art h5{font-family:Lora,serif;font-size:19px;font-weight:500;color:var(--navy);line-height:1.35}
+.art .au{color:var(--mut);font-size:15px;margin-top:4px}
+.art .pg{font-size:14px;color:var(--mut);text-align:right;white-space:nowrap}
+.art .pdf{display:inline-block;margin-top:6px;font-size:13px;font-weight:700;color:var(--wine);border:1px solid var(--wine);padding:2px 10px;border-radius:2px}
+aside .box{background:#fff;border:1px solid var(--line);padding:24px;margin-bottom:22px}
+aside .box.sub{background:var(--wine);border:none;color:#fff}
+aside .box.sub h6{color:#fff}
+aside .box.sub p{color:#f1dfe2}
+aside .box.sub a{display:block;text-align:center;background:#fff;color:var(--wine);font-weight:700;padding:11px;margin-top:16px;text-decoration:none;border-radius:3px}
+aside h6{font-family:Lora,serif;font-size:19px;font-weight:600;color:var(--navy);margin-bottom:12px}
+aside ul{list-style:none}
+aside li{padding:8px 0;border-bottom:1px solid var(--line);font-size:16px;color:var(--navy);display:flex;justify-content:space-between}
+aside li:last-child{border:none}
+aside li span{color:var(--gold)}
+aside dl{font-size:15px}
+aside dt{color:var(--mut);font-size:13px;text-transform:uppercase;letter-spacing:1px;margin-top:10px}
+aside dd{color:var(--ink)}
+footer{background:var(--navy);color:#c4cbdb;font-size:15px}
+footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:50px;padding-top:46px;padding-bottom:40px}
+footer h6{color:#fff;font-family:Lora,serif;font-size:18px;font-weight:500;margin-bottom:10px}
+footer .bar{border-top:2px solid var(--gold);background:#11223f;font-size:13px;color:#98a3ba}
+footer .bar .wrap{display:flex;justify-content:space-between;padding-top:14px;padding-bottom:14px;grid-template-columns:none}
+.ph{display:inline-block;font-size:11px;background:#fff3c4;color:#7a5d00;padding:1px 6px;border-radius:2px;margin-left:6px;vertical-align:middle;font-weight:600;letter-spacing:.5px}
+/* mobile */
+@media(max-width:600px){
+ body{font-size:16px}.wrap{padding:0 20px}
+ .top .wrap{font-size:13px}.top .links{display:none}
+ .mast .wrap{gap:14px;padding-top:20px;padding-bottom:18px}.mark{width:48px;height:48px}
+ .title h1{font-size:31px}.title p{font-size:13px}.mast .issn{display:none}
+ nav .wrap{gap:18px;overflow:hidden;font-size:15px;white-space:nowrap}nav .search{display:none}
+ .hero .wrap{grid-template-columns:1fr;gap:30px;padding-top:40px;padding-bottom:40px}
+ .btn{white-space:nowrap;padding:11px 16px;font-size:15px}.btns{gap:10px}
+ .hero h2{font-size:26px}.hero p{font-size:16px}
+ .facts b{font-size:24px}.facts div{padding:16px}
+ main .wrap{grid-template-columns:1fr;gap:20px;padding-top:36px}
+ .issue{grid-template-columns:1fr;gap:20px}.cover{margin:0 auto}
+ .art{grid-template-columns:1fr}.art .pg{text-align:left}
+ footer .wrap{grid-template-columns:1fr;gap:26px}
+ footer .bar .wrap{flex-direction:column;gap:4px}
+ .sec-h h3{font-size:22px}
+}
+</style></head><body>
+
+<div class="top"><div class="wrap">
+ <div>Portál vedeckých časopisov UPJŠ &nbsp;·&nbsp; Lekárska fakulta</div>
+ <div><span class="links"><a href="#">Prihlásiť sa</a><a href="#">Registrácia</a></span><span class="lang" style="margin-left:22px"><b>SK</b> &nbsp;|&nbsp; EN</span></div>
+</div></div>
+
+<div class="mast"><div class="wrap">
+ <svg class="mark" viewBox="0 0 68 68">
+  <circle cx="34" cy="34" r="32" fill="none" stroke="#172d55" stroke-width="3"/>
+  <circle cx="34" cy="34" r="24" fill="#f4e9ea"/>
+  <path d="M34 10 a24 24 0 0 1 24 24 a24 24 0 0 1 -9 18.7 C44 45 40 41 34 41 C26 41 22 36 21 30 C20 22 26 16 34 10Z" fill="#c9b55a" opacity=".85"/>
+  <circle cx="34" cy="34" r="24" fill="none" stroke="#8a2f3c" stroke-width="3.5"/>
+  <circle cx="30" cy="30" r="5" fill="#8a2f3c"/>
+ </svg>
+ <div class="title">
+  <h1>Ateroskleróza</h1>
+  <p>Recenzovaný vedecký časopis · Lekárska fakulta UPJŠ v Košiciach</p>
+ </div>
+ <div class="issn">Vychádza od roku <b>1997</b><br>ISSN <b>xxxx-xxxx</b><span class="ph">DOPLNIŤ</span></div>
+</div></div>
+
+<nav><div class="wrap">
+ <a class="on" href="#">Aktuálne číslo</a><a href="#">Archív</a><a href="#">O časopise</a><a href="#">Pokyny pre autorov</a><a href="#">Redakčná rada</a><a href="#">Recenzné konanie</a><a href="#">Kontakt</a>
+ <div class="search">⌕ Hľadať v časopise</div>
+</div></nav>
+
+<section class="hero">
+ <svg class="bgart" width="620" height="620" viewBox="0 0 620 620"><g fill="none" stroke="#fff">
+  <circle cx="310" cy="310" r="300" stroke-width="2"/><circle cx="310" cy="310" r="250" stroke-width="40"/><circle cx="310" cy="310" r="180" stroke-width="2"/>
+  <path d="M310 130 a180 180 0 0 1 150 280 C420 360 380 330 310 330 C230 330 190 280 180 230 C200 180 250 145 310 130Z" fill="#fff"/></g></svg>
+ <div class="wrap">
+  <div>
+   <div class="k">Etiológia · Patogenéza · Klinika · Liečba</div>
+   <h2>Vedecké poznatky o ateroskleróze a jej rizikových faktoroch od roku 1997</h2>
+   <p>Časopis uverejňuje recenzované pôvodné práce, prehľadové články a ďalšie príspevky zo základného aj aplikovaného výskumu – z klinického, teoretického a experimentálneho pohľadu.</p>
+   <div class="btns"><a class="btn p" href="#">Podať príspevok</a><a class="btn s" href="#">Pokyny pre autorov</a></div>
+  </div>
+  <div class="facts">
+   <div><b>2×</b><span>ročne, dvojčísla</span></div>
+   <div><b>1997</b><span>nepretržite vychádza</span></div>
+   <div><b>LF UPJŠ</b><span>vydavateľ od roku 2003</span></div>
+   <div><b>SSKB</b><span>Sekcia pre aterosklerózu, spolugarant</span></div>
+  </div>
+ </div>
+</section>
+
+<main><div class="wrap">
+ <div>
+  <div class="sec-h"><h3>Aktuálne číslo</h3><a href="#">Všetky čísla v archíve →</a></div>
+  <div class="issue">
+   <div class="cover">
+    <svg width="210" height="297" viewBox="0 0 210 297">
+     <rect width="210" height="297" fill="#fff"/>
+     <rect width="210" height="10" fill="#8a2f3c"/>
+     <text x="18" y="50" font-family="Lora" font-size="23" fill="#172d55" font-weight="600">Ateroskleróza</text>
+     <text x="18" y="68" font-family="Source Sans 3" font-size="8.5" fill="#6b7280" letter-spacing="1.2">ROČNÍK 30 · 2026 · ČÍSLO 1–2</text>
+     <g transform="translate(105 165)">
+      <circle r="62" fill="#f4e9ea"/><circle r="62" fill="none" stroke="#8a2f3c" stroke-width="7"/>
+      <circle r="72" fill="none" stroke="#172d55" stroke-width="2"/>
+      <path d="M0 -62 a62 62 0 0 1 50 98 C38 22 22 14 0 14 C-26 14 -40 0 -44 -18 C-38 -40 -20 -56 0 -62Z" fill="#c9b55a" opacity=".85"/>
+      <circle cx="-10" cy="-10" r="12" fill="#8a2f3c"/>
+     </g>
+     <rect y="262" width="210" height="35" fill="#172d55"/>
+     <text x="18" y="284" font-family="Source Sans 3" font-size="8.5" fill="#fff" letter-spacing=".8">LEKÁRSKA FAKULTA UPJŠ V KOŠICIACH</text>
+    </svg>
+   </div>
+   <div class="meta">
+    <div class="k">Ročník 30 · 2026</div>
+    <h4>Číslo 1–2</h4>
+    <p>Dvojčíslo prináša pôvodné práce a prehľadové články o metabolizme lipidov, kardiovaskulárnom riziku a liečbe aterosklerózy.</p>
+    <div class="row"><span class="tag">Obsah čísla (PDF)</span><span class="tag">Celé číslo (PDF)</span></div>
+    <div class="sect">Pôvodné práce</div>
+    <div class="art"><div><h5>Názov pôvodnej práce – ukážka dĺžky dvojriadkového nadpisu článku v aktuálnom čísle</h5><div class="au">Priezvisko A., Priezvisko B., Priezvisko C.</div></div><div class="pg">s. 5–14<br><span class="pdf">PDF</span></div></div>
+    <div class="art"><div><h5>Názov druhého článku s kratším nadpisom</h5><div class="au">Priezvisko D., Priezvisko E.</div></div><div class="pg">s. 15–22<br><span class="pdf">PDF</span></div></div>
+    <div class="sect">Prehľadové články</div>
+    <div class="art"><div><h5>Názov prehľadového článku</h5><div class="au">Priezvisko F.</div></div><div class="pg">s. 23–31<br><span class="pdf">PDF</span></div></div>
+   </div>
+  </div>
+ </div>
+
+ <aside>
+  <div class="box sub"><h6>Publikujte v časopise</h6><p>Prijímame pôvodné práce, prehľadové články a kazuistiky z oblasti aterosklerózy.</p><a href="#">Online podanie príspevku</a></div>
+  <div class="box"><h6>Pre autorov</h6><ul>
+   <li>Pokyny pre autorov <span>›</span></li><li>Recenzné konanie <span>›</span></li><li>Publikačná etika <span>›</span></li><li>Šablóna rukopisu <span>›</span></li></ul></div>
+  <div class="box"><h6>O časopise</h6><dl>
+   <dt>Vydavateľ</dt><dd>Lekárska fakulta UPJŠ v Košiciach</dd>
+   <dt>Spolugarant</dt><dd>Sekcia pre aterosklerózu SSKB, o. z. SLS</dd>
+   <dt>Periodicita</dt><dd>2× ročne (dvojčísla)</dd>
+   <dt>ISSN</dt><dd>xxxx-xxxx <span class="ph">DOPLNIŤ</span></dd></dl></div>
+ </aside>
+</div></main>
+
+<footer>
+ <div class="wrap">
+  <div><h6>Ateroskleróza</h6>Recenzovaný vedecký časopis Lekárskej fakulty Univerzity Pavla Jozefa Šafárika v Košiciach.</div>
+  <div><h6>Redakcia</h6>Lekárska fakulta UPJŠ<br>Trieda SNP 1, 040 11 Košice<br>e-mail redakcie <span class="ph">DOPLNIŤ</span></div>
+  <div><h6>Odkazy</h6>Portál časopisov UPJŠ<br>Lekárska fakulta UPJŠ<br>ŠafárikPress</div>
+ </div>
+ <div class="bar"><div class="wrap"><span>© 2026 Lekárska fakulta UPJŠ v Košiciach</span><span>Platforma Open Journal Systems · Univerzitná knižnica – ŠafárikPress</span></div></div>
+</footer>
+</body></html>
